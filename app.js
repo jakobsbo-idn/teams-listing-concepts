@@ -174,8 +174,8 @@ function lightbox() {
   const c = C(), s = c.shots[shot];
   $('#lbwf').innerHTML = wf(s);
   $('#lbnote').innerHTML = `<div><b>What it should communicate</b>${esc(s.say)}</div><div><b>Notice first</b>${esc(s.see)}</div>`;
-  if (s.details) $('#lbnote').insertAdjacentHTML('beforeend',
-    `<details><summary>Full buyer checklist · review only</summary><ul>${s.details.map(t => `<li>${esc(t)}</li>`).join('')}</ul></details>`);
+  if (s.kind === 'check') $('#lbnote').insertAdjacentHTML('beforeend',
+    `<details><summary>Read the full checklist</summary><ul>${s.rows.map(t => `<li>${esc(t)}</li>`).join('')}</ul></details>`);
   $('#lbc').textContent = `${c.name} · ${shot + 1} of ${c.shots.length}`;
 }
 
