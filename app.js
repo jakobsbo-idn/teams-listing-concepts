@@ -34,10 +34,12 @@ const layouts = {
   board: (s) => `<div class="colz">${s.cols.map((c) => `<div class="col"><span>${esc(c.n)}</span>${c.cards.map((k) => (k ? `<div class="b hl">${esc(k)}</div>` : '<div class="b">&nbsp;</div>')).join('')}</div>`).join('')}</div>${s.note ? `<div class="row">${an(s.note)}</div>` : ''}`,
   stats: (s) => `<div class="tiles">${s.tiles.map((t, i) => `<div class="b${i === (s.hl ?? -1) ? ' hl' : ''}"><strong>${esc(t[0])}</strong>${esc(t[1])}</div>`).join('')}</div>${s.rows ? s.rows.map((r) => `<div class="row"><div class="b grow">${esc(r)}</div></div>`).join('') : lines(3)}${s.note ? `<div class="row">${an(s.note)}</div>` : ''}`,
   flow: (s) => s.steps.map((t) => `<div class="row"><span class="chip k" style="min-width:9cqw;text-align:center">${esc(t[0])}</span><div class="b grow${t[2] ? ' hl' : ''}">${esc(t[1])}</div>${t[2] ? an(s.note) : ''}</div>`).join(''),
+  pipe: (s) => `<div class="tiles">${s.tiles.map((t, i) => `<div class="b${i === s.hl ? ' hl' : ''}" style="padding:.4cqw 1cqw"><strong style="font-size:3.4cqw">${esc(t[0])}</strong>${esc(t[1])}</div>`).join('')}</div>${layouts.board(s)}`,
+  check: (s) => { const half = Math.ceil(s.rows.length / 2), col = (r) => `<div class="ck"><div class="ckr ckh"><span></span><span>Others</span><span>Ideanote</span></div>${r.map((t) => `<div class="ckr"><span>${esc(t)}</span><span>–</span><span class="y">✓</span></div>`).join('')}</div>`; return `<div class="row grow" style="gap:3cqw">${col(s.rows.slice(0, half))}${col(s.rows.slice(half))}</div>`; },
   phones: (s) => `<div class="row grow" style="justify-content:center;height:100%">${s.screens.map((p) => (typeof p === 'string' ? `<div class="ph"><b>${esc(p)}</b>${lines(3)}</div>` : `<div class="ph wide"><b>${esc(p.t)}</b>${p.items.map((i) => `<div class="b${i[0] === '*' ? ' hl' : ''}">${esc(i.replace(/^\*/, ''))}</div>`).join('')}</div>`)).join('')}</div>`,
 };
 function wf(s) {
-  return `<figure class="wf${s.kind === 'phones' ? ' m' : ''}"><div class="wf-h">${esc(s.h)}</div><div class="wf-win"><div class="wf-rail"><i></i><i></i><i class="on"></i><i></i></div><div class="wf-main"><div class="wf-bar">${inline(s.bar || '')}</div><div class="wf-body">${layouts[s.kind](s)}</div></div></div></figure>`;
+  return `<figure class="wf${s.kind === 'phones' || s.kind === 'check' ? ' m' : ''}"><div class="wf-h">${esc(s.h)}</div><div class="wf-win"><div class="wf-rail"><i></i><i></i><i class="on"></i><i></i></div><div class="wf-main"><div class="wf-bar">${inline(s.bar || '')}</div><div class="wf-body">${layouts[s.kind](s)}</div></div></div></figure>`;
 }
 
 // ---- state ----
