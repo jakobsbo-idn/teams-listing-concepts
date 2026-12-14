@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ideanote · Teams Store listing concepts</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Design review · <span id="date"></span> · Prototype only, nothing here is published</p>
+    <h1>Three ways Ideanote could introduce itself in the Teams Store</h1>
+    <p class="lede" id="lede"></p>
+  </div>
+</header>
+
+<nav class="bar" aria-label="Concepts">
+  <div class="wrap bar-in">
+    <div class="seg" id="seg" role="tablist"></div>
+    <div class="jump">
+      <a href="#listing">Listing</a><a href="#search">Search preview</a><a href="#compare">Compare</a><a href="#rec">Recommendation</a><a href="#research">Research</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section id="listing">
+    <div class="cols">
+      <div>
+        <p class="label">Store listing preview <span class="ill">Illustrative layout</span></p>
+        <div id="store"></div>
+      </div>
+      <aside id="side"></aside>
+    </div>
+  </section>
+
+  <section id="search">
+    <h2>Before the click</h2>
+    <p class="sub">What someone sees of this concept before opening the listing. Layouts and the AI excerpt are illustrative: Microsoft does not document truncation points, and no assistant's output can be predicted.</p>
+    <div id="serp" class="serp"></div>
+  </section>
+
+  <section id="compare">
+    <h2>Side by side</h2>
+    <p class="sub">Title, short description, opening and first screenshot. Select a column to open that concept.</p>
+    <div id="cmp" class="cmp"></div>
+  </section>
+
+  <section id="rec">
+    <h2>What to test first</h2>
+    <div id="recbody" class="prose"></div>
+  </section>
+
+  <section id="research">
+    <h2>Research and rationale</h2>
+    <p class="sub">Each finding is marked as documented by Microsoft, observed on 14 December 2026, a hypothesis, or unknown.</p>
+    <div id="res"></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Wireframes are deliberately unfinished. They decide what each screenshot says and shows; real screenshots must show the actual Ideanote UI inside Microsoft Teams. Search and AI previews are illustrative. This page is not affiliated with Microsoft.</p>
+</footer>
+
+<dialog id="lb" aria-label="Screenshot concept">
+  <div class="lb-in">
+    <button class="x" id="lbx" aria-label="Close">Close</button>
+    <div id="lbwf"></div>
+    <div id="lbnote" class="lbnote"></div>
+    <div class="lbnav"><button id="lbp">← Previous</button><span id="lbc"></span><button id="lbn">Next →</button></div>
+  </div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
