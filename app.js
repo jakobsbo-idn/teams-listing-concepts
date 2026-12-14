@@ -36,10 +36,33 @@ const layouts = {
   flow: (s) => s.steps.map((t) => `<div class="row"><span class="chip k" style="min-width:9cqw;text-align:center">${esc(t[0])}</span><div class="b grow${t[2] ? ' hl' : ''}">${esc(t[1])}</div>${t[2] ? an(s.note) : ''}</div>`).join(''),
   pipe: (s) => `<div class="tiles">${s.tiles.map((t, i) => `<div class="b${i === s.hl ? ' hl' : ''}" style="padding:.4cqw 1cqw"><strong style="font-size:3.4cqw">${esc(t[0])}</strong>${esc(t[1])}</div>`).join('')}</div>${layouts.board(s)}`,
   check: (s) => `<div class="ck"><div class="ckr ckh"><span></span><span class="o1"></span><span class="o2"></span><span class="me">${MARK.replace('class="wf-mark"', '')}Ideanote</span></div><div class="ckb">${s.rows.map((t) => `<div class="ckr"><span>${esc(t)}</span><span class="o1"><i class="no"></i></span><span class="o2"><i class="no"></i></span><span class="me"><i class="yes">✓</i></span></div>`).join('')}</div></div>`,
-  channel: (s) => `<div class="scene">
-    <div class="strip">Operations <span>Posts</span><strong>${esc(s.collection)}</strong> ＋</div>
-    <div class="ask">${esc(s.question)}<b>＋ Add idea</b></div>
-    <div class="focus"><small>Maya Chen</small>${esc(s.idea)}<span>♡ 21</span></div></div>`,
+  home: (s) => {
+    const banner = `<div class="workspace-cover"><b>${esc(s.brand)}</b><span>Idea Hub</span></div>`;
+    const cards = s.collections.map(([title, count, cover]) =>
+      `<div class="collection"><img src="assets/${esc(cover)}.svg" alt=""><b>${esc(title)}</b><span>${count} ideas</span></div>`);
+    const pointer = id => `<div class="participant" aria-hidden="true">
+      <svg viewBox="0 0 32 32"><path d="M3 3 29 14 17 17 14 29Z" fill="currentColor" stroke="white" stroke-width="2.2" stroke-linejoin="round"/></svg>
+      <img src="assets/face-${id}.webp" alt=""></div>`;
+    return `<div class="devices">
+      <div class="desktop">
+        <div class="teams-top"><b>Microsoft Teams</b><span>⌕　 Search</span><i>MC</i></div>
+        <div class="teams-rail">
+          <svg viewBox="0 0 24 24"><path d="M3 17c4-5 0-13 9-13s5 8 9 13zM10 20q2 3 4 0M12 2v2"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M4 17a10 10 0 1 1 4 4l-6 1zM8 10h8m-8 4h5"/></svg>
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>
+          <div>${MARK}Ideanote</div>•••
+        </div>
+        <div class="teams-tabs"><b>Ideanote</b><strong>Home</strong>Feed　 Ideas　 Analytics　 •••</div>
+        <div class="catalog">${banner}<div class="collections">${cards.join('')}</div></div>
+      </div>
+      <div class="handset">
+        <div class="notch"></div><div class="phone-title">‹　${MARK} Ideanote</div>
+        ${banner}${cards[0]}
+        <div class="home-bar"></div>
+      </div>
+      ${pointer('02')}${pointer('04')}
+    </div>`;
+  },
   reply: (s) => `<div class="mobile"><b>Microsoft Teams</b>
     <div class="alert">${MARK} Ideanote</div>Priya commented on your idea<b>${esc(s.idea)}</b></div>
     <div class="focus response"><small>${esc(s.idea)}</small>
@@ -86,7 +109,7 @@ const layouts = {
 };
 const MARK = '<svg class="wf-mark" viewBox="0 0 32 32" aria-hidden="true"><path fill="#2b2b2b" d="M24,0 L4,0 C1.790861,4.05812251e-16 -2.705415e-16,1.790861 0,4 L0,28 C2.705415e-16,30.209139 1.790861,32 4,32 L28,32 C30.209139,32 32,30.209139 32,28 L32,24 L32,4 C32,1.790861 30.209139,-4.05812251e-16 28,0 L24,0 Z M8.7,15.6 C9.3,15.3 10,15.1 10.6,14.8 L14.4,13.2 C14.8,13 15.3,13.1 15.6,13.5 C15.9,13.9 15.7,14.4 15.3,14.7 C15.3,14.7 15.2,14.7 15.1,14.8 L13.0497702,15.5810399 C13.0165915,15.5936794 12.9835826,15.6067601 12.9507523,15.6202785 L9.95843259,16.8524101 C9.72003592,16.9505734 9.47270716,17.0254586 9.21989791,17.0760204 L9.1,17.1 L9.1,17.1 C8.7,17.1 8.3,16.8 8.2,16.4 C8.1,16.1 8.3,15.7 8.7,15.6 Z M18.6,14.5 C18.8,14.4 18.9,14.4 19.1,14.3 C19.5,14.3 19.8,14.6 20,15 C20.1,15.4 19.9,15.8 19.5,16 L17.8023863,16.6990174 C17.8007954,16.6996725 17.7992042,16.7003265 17.7976125,16.7009795 L13.9,18.3 L13.9,18.3 C13.7,18.4 13.5,18.4 13.4,18.4 C12.9,18.4 12.6,17.9 12.6,17.5 C12.6,17.2 12.8,16.9 13.1,16.8 C13.5,16.6 14,16.4 14.5,16.2 L18.6,14.5 Z M7.3,21.1 C6.9,21.3 6.4,21.2 6.2,20.8 C6.2,20.7 6.1,20.7 6.1,20.6 L6.1,20.5 L6.1,20.1 L6.1,20.1 C6.2,19.8 6.5,19.5 6.8,19.4 C8,18.9 9.2,18.4 10.4,17.9 C10.7,17.8 11,17.8 11.2,17.9 C11.6,18.1 11.8,18.6 11.6,19.1 C11.5,19.3 11.4,19.4 11.2,19.5 L9.00423591,20.3982671 C9.00141197,20.3994224 8.99858936,20.4005809 8.99576807,20.4017426 L7.3,21.1 L7.3,21.1 Z M11.5,22.4 C11.1,22.4 10.7,22.1 10.6,21.7 C10.5,21.3 10.7,20.9 11.1,20.7 L12.7898759,20.0041688 C12.7966253,20.0013896 12.8033671,19.998592 12.8101012,19.9957759 L18.3,17.7 L18.3,17.7 C18.5,17.6 18.7,17.6 18.9,17.6 C19.3,17.6 19.6,17.9 19.7,18.3 C19.8,18.7 19.6,19.1 19.2,19.2 L17.0042359,20.0982671 C17.001412,20.0994224 16.9985894,20.1005809 16.9957681,20.1017426 L11.9,22.2 L11.9,22.2 C11.8,22.3 11.7,22.3 11.5,22.4 Z M20,24.2 C19.4,24.4 18.7,24.5 18.1,24.6 L17.9,24.6 L16.7,24.6 L16.7,24.6 C16.2,24.5 15.7,24.4 15.2,24.3 C14.7,24.2 14.3,23.7 14.4,23.2 L14.4,23.1 C14.5,22.6 15,22.2 15.6,22.3 L15.7,22.3 C19.3,23.2 22.9,21.1 23.8,17.6 C24,16.9 24,16.3 24,15.6 C23.9,12.4 21.5,9.8 18.3,9.3 C15.7,8.9 13.2,10.1 11.8,12.3 C11.6,12.6 11.4,12.9 11,13 C10.6,13.1 10.2,12.9 10,12.6 C9.8,12.3 9.7,11.8 9.9,11.5 C10.8,10 12.1,8.8 13.6,8.1 C14.5,7.7 15.5,7.4 16.4,7.3 C16.5,7.3 16.5,7.3 16.6,7.3 L17.8,7.3 C18.3,7.4 18.7,7.4 19.2,7.5 C23.9,8.6 26.7,13.3 25.6,17.9 C25,21 22.9,23.3 20,24.2 L20,24.2 Z"/></svg>';
 function wf(s) {
-  if (['channel', 'reply', 'pipeline', 'route', 'check'].includes(s.kind)) {
+  if (['home', 'reply', 'pipeline', 'route', 'check'].includes(s.kind)) {
     return `<figure class="wf story${s.kind === 'route' ? ' automation' : ''}"><div class="title">${MARK}${esc(s.h)}</div><div class="stage">${layouts[s.kind](s)}</div></figure>`;
   }
   const bare = s.kind === 'phones';

@@ -201,6 +201,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
       warn: [
         'The app name is also what existing users see in their Teams app bar. Check how the longer name truncates before changing it.',
         'The name now uses a hyphen, as the current category leader does. We have not tested whether a hyphen changes how search matches “idea management”.',
+        'Frame 1 uses a fictional ACME Inc. workspace cover. Capture Home in desktop and mobile Teams. The avatar pointers are editorial artwork outside the app. They do not represent live cursors or presence.',
         'Frame 2 enlarges a sample comment beside a mobile Teams alert. Confirm the delivery surface, wording and tap destination in the client. Capture the comment on the idea if the alert only shows a preview.',
         'Frame 3 is a collage of three separate captures. Use the Cost-Saving Ideas board and two Analytics charts for that collection. Configure a realized savings field and use demo data for all three views.',
         'Frame 4 groups workflow steps for readability. Verify the AI summary and classification, routing condition and personal Teams notification in a working automation before capture.',
@@ -223,7 +224,7 @@ Used by teams at IKEA, Toyota and Veeam. Enreach collected 1,500+ ideas; Usimina
 
 ## In Microsoft Teams
 - **Channel tab.** Add one idea collection, or only its submission form, to a channel.
-- **Personal app.** Full idea management in Teams, on desktop or mobile: ideas, analytics and settings. No new tool to learn.
+- **Personal app.** Open your branded idea collections, ideas and analytics in Teams on desktop or mobile.
 - **Notifications.** Real-time Teams notifications for comments, likes and status changes, plus custom notifications from automations. Notifications are personal; posting to a channel requires Power Automate.
 
 ## Use cases
@@ -252,8 +253,9 @@ Secure and enterprise-ready: SOC 2 Type II audited and GDPR compliant, with data
 The interface follows each person's Teams language and is available in 24 languages: Arabic (right-to-left), Chinese (Simplified and Traditional), Czech, Danish, Dutch, English, Finnish, French, French (Canada), German, Greek, Hungarian, Italian, Norwegian, Polish, Portuguese (Brazil), Slovak, Slovenian, Spanish, Swedish, Thai, Turkish and Vietnamese.
 ${NEED}`,
       shots: [
-        { kind: 'channel', h: 'Collect ideas in Microsoft Teams', collection, question: 'How can we cut waste and costs?', idea,
-          job: 'Ask a question in a Teams channel and show one employee’s suggestion.', say: 'People can contribute where they already work.', see: 'The Cost-Saving Ideas tab and Maya’s suggestion to reuse boxes.' },
+        { kind: 'home', h: 'Collect ideas in Microsoft Teams', brand: 'ACME Inc.',
+          collections: [[collection, 24, 'piggy-bank-ff9c804e'], ['Customer Feedback', 32, 'speech-bubbles-and-starburst-97678c24'], ['Greener Workplace', 18, 'sprouting-plant-f5c70e1a']],
+          job: 'Open the Ideanote app in Teams and show a company’s own idea collections on desktop and mobile.', say: 'A branded workspace gives employees one place to find challenges and contribute ideas.', see: 'The selected Ideanote icon in the Teams sidebar and the ACME Inc. cover on both devices. Cost-Saving Ideas is the collection Maya contributes to.' },
         { kind: 'reply', h: 'See what happens to your idea', idea, comment: 'Maya, we’ll try reusing boxes for internal shipments on Monday.',
           job: 'Show Maya getting a personal Teams alert and reading Priya’s reply.', say: 'A contributor can hear who picked up the idea and what happens next.', see: 'Priya’s comment gives a concrete next step and a date. The text is an example.' },
         { kind: 'pipeline', h: 'Track ideas from review to impact',
@@ -295,7 +297,7 @@ ${NEED}`,
 <li><b>Length follows the phrases, not the other way round.</b> Across ten categories, longer descriptions do not rank better; the query in the name and exact phrases in the body do. The proposal runs slightly past Microsoft’s 500-word rule, which longer live listings show is not enforced, and every added word carries a phrase customers or searchers use.</li>
 <li><b>The formatting will render in both places.</b> Microsoft asks for Markdown in the app manifest and HTML in Partner Center. Today the Marketplace listing holds Markdown, so its headings, bullets and links show as asterisks and brackets. The proposal comes in both formats.</li>
 <li><b>Three unverified claims are gone:</b> the customer count, “built in collaboration with Microsoft” and the free-plan line.</li>
-<li><b>Five screenshots, one job each:</b> collecting in a channel, a Teams alert on a phone, a Kanban board in front of two Analytics charts, an AI workflow that routes ideas and alerts reviewers, and the full Teams workspace checklist.</li>
+<li><b>Five screenshots, one job each:</b> a branded collections home on desktop and mobile, a personal Teams alert, a Kanban board in front of two Analytics charts, an AI workflow that routes ideas and alerts reviewers, and the full Teams workspace checklist.</li>
 </ul>
 <h3>How to read the result</h3>
 <ul>
@@ -394,8 +396,8 @@ ${NEED}`,
         { tag: 'Observed', text: '**Adoption is the reason buyers ask for Teams.** They worry employees will not switch to another platform, and some workforces use little besides Teams on a phone. Answered by the second section, “No new tool for employees to adopt”, and by the mobile screenshot.', src: [S.review] },
         { tag: 'Observed', text: '**“Keep the author informed, whatever the outcome.”** Buyers want contributors to hear back even when an idea is declined. Answered in the first paragraph and by the second screenshot, which shows a reviewer explaining the next step.', src: [S.review, S.notif] },
         { tag: 'Observed', text: '**“Will the notification actually appear in Teams?”** Buyers ask to see it, so the second sketch calls for a personal Teams alert. The copy does not promise it replaces email: some people were surprised to get both, and some rely on email.', src: [S.review, S.notif] },
-        { tag: 'Observed', text: '**One campaign or the whole platform?** Buyers ask for a tab, the sidebar, a single collection and a branded app as different things. Answered by “What works inside Teams”, which separates channel tabs from the personal app.', src: [S.review, S.tab] },
-        { tag: 'Observed', text: '**Customers want the app’s name to match their own program.** The store name is the label on every customer’s app, which is why the proposal uses the neutral “Idea Management” and not a single use case.', src: [] },
+        { tag: 'Observed', text: '**One campaign or the whole platform?** Buyers ask for a tab, the sidebar, a single collection and a branded app as different things. The first screenshot shows a branded workspace in the personal app. The description also explains channel tabs.', src: [S.review, S.tab] },
+        { tag: 'Observed', text: '**Customers want the app’s name to match their own program.** The cover carries the program identity while the Teams sidebar still shows Ideanote. The example makes no promise about changing the app name or icon.', src: [] },
         { tag: 'Observed', text: '**“Does installing it sign everyone in? Can we import users? What data does it access?”** Answered in order by “What you need”: adding the app signs nobody in, an Owner connects the tenant, accounts are created at first sign-in with no import, and a security link sits beside the help link.', src: [S.review, S.help, S.sec] },
         { tag: 'Observed', text: '**One person or the whole channel?** Built-in alerts are personal and follow each person’s settings, automations can alert chosen people on a new idea or a schedule, and a channel post needs Power Automate. The copy states all three.', src: [S.review, S.custom, S.pa] },
         { tag: 'Observed', text: '**The alternative is often “use what we have”,** such as a form or SharePoint. Listings may not compare offers, so the copy answers with what a form lacks: discussion, rating, a decision and a reply to the author.', src: [] },
