@@ -253,7 +253,7 @@ dialog::backdrop{background:rgba(20,20,24,.72)}
 .teams-tabs b{font-size:2.4cqw}
 .teams-tabs strong{line-height:4.7cqw;border-bottom:.45cqw solid #595cc3}
 .catalog{padding:1.4cqw 7.1cqw 1.4cqw 1.6cqw;background:#fafafa}
-.workspace-cover{height:8.6cqw;gap:1.4cqw;justify-content:center;position:relative;overflow:hidden;background:linear-gradient(115deg,#a21134,#d62737 75%,#f24b40);color:white;border-radius:.7cqw}
+.workspace-cover{height:8.6cqw;gap:1.4cqw;justify-content:center;position:relative;overflow:hidden;background:linear-gradient(115deg,#056147,#008443 72%,#24b965);color:white;border-radius:.7cqw}
 .workspace-cover::before,.workspace-cover::after{content:"";position:absolute;inset:-170% 73% -35% -30%;border-radius:50%;background:repeating-radial-gradient(circle,#fff2 0 1cqw,transparent 1.1cqw 2.3cqw)}
 .workspace-cover::after{inset:-35% -30% -170% 73%}
 .workspace-cover b{font-size:3.5cqw;font-style:italic;letter-spacing:-.05em;word-spacing:.065em;font-weight:900}
