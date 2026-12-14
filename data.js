@@ -35,11 +35,9 @@ const S = {
 
 const NEED = `
 ## What you need
-- An Ideanote workspace: a paid subscription priced by number of users. [Start a free trial or book a demo](https://ideanote.io/pricing).
+- An Ideanote workspace: a paid subscription priced by number of users, with onboarding and support included. [Start a free trial or book a demo](https://ideanote.io/pricing).
 - A workspace Owner connects your Microsoft 365 tenant once; your Teams admin may need to approve the app.
 - Colleagues sign in with their Microsoft work account, with no import or invitation.
-
-Notifications are personal; posting to a channel requires Power Automate.
 
 [Setup guide](https://ideanote.io/help/integrations-microsoft-teams-overview) · [Security](https://ideanote.io/security) · [Support](https://help.ideanote.io)`;
 
@@ -217,36 +215,37 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'Microsoft’s Teams guidance suggests around 1,000 characters for the long description; Partner Center says most users read 300 to 500 words. This one follows the second.',
       ],
       fine: ['Supplied in both formats Microsoft asks for: Markdown for the manifest and HTML for Partner Center, using only documented tags. Both are below the preview.', 'States the account requirement, admin approval, limitations, a help link and a security link, as validation requires. First mention reads “Microsoft Teams”.', 'Five screenshots, one of them mobile, each with a caption. The first sentence and the language list satisfy the audience and language-dependency rules.'],
-      long: `Ideanote is easy-to-use idea management software that runs natively inside Microsoft Teams. Capture employee ideas in channels your people already use, on desktop or mobile, then discuss, evaluate and prioritize ideas so the best ideas get implemented. Ideas stop disappearing after they are submitted: each one gets a decision, and its author hears back.
+      long: `Ideanote is easy-to-use idea management software that runs natively inside Microsoft Teams. Too often, employee ideas get lost after they are submitted. With Ideanote, people share ideas in channels they already use, reviewers evaluate and prioritize ideas, and every idea gets a decision and its author hears back.
 
-Teams at IKEA, Toyota, Thoughtworks and Veeam use Ideanote, from one team to the whole enterprise.
+Used by teams at IKEA, Toyota and Veeam. Enreach collected 1,500+ ideas; Usiminas identified $15 million in potential impact.
+
+## In Microsoft Teams
+- **Channel tab.** Add one idea collection, or only its submission form, to a channel.
+- **Personal app.** Full idea management in Teams, on desktop or mobile: ideas, analytics and settings. No new tool to learn.
+- **Notifications.** Real-time Teams notifications for comments, likes and status changes, plus custom notifications from automations. Notifications are personal; posting to a channel requires Power Automate.
 
 ## Use cases
 Innovation managers, operations leaders and team leads manage ideas with Ideanote:
-- **Idea management.** One idea management platform, idea hub and idea portal to collect, develop, shortlist and track employee ideas across your organization.
-- **Employee suggestion box.** A digital suggestion box or idea box for employee feedback, employee voice and employee engagement, so people feel heard, anonymous if you choose.
-- **Innovation challenges.** Idea campaigns, idea challenges, hackathons, brainstorming, ideation and crowdsourcing around one question.
-- **Continuous improvement.** Lean, agile and kaizen programs, cost-saving and frontline ideas for more efficiency.
-- **Innovation management.** Innovation management software with an idea pipeline, stage gates, a portfolio and trend management, plus intrapreneurship and open innovation with customers and partners.
+- **Idea management.** One idea management platform, idea hub and idea portal to collect, develop, shortlist and track employee ideas.
+- **Employee suggestion box.** A digital suggestion box or idea box for employee feedback and employee engagement. Collections can accept anonymous ideas, so people feel heard.
+- **Innovation challenges.** Idea challenges, idea campaigns and hackathons for brainstorming, ideation and crowdsourcing around one question.
+- **Continuous improvement.** Lean and kaizen programs that collect cost-saving ideas from frontline teams.
+- **Innovation management.** Innovation management software with an idea pipeline, stage gates, a portfolio and trend management, plus open innovation with customers and partners.
 
 ## Managing ideas your way, start to finish
-- **Collect.** Ask a question in a customizable form. Colleagues submit and share ideas, comment and vote with likes.
-- **Rate.** Reviewers score and rank ideas against your criteria.
-- **Decide.** Phases and reviews on a kanban board that match how you work, transparent, with idea tracking and an owner for every idea.
+- **Collect.** Ask a question such as "How can we make onboarding faster?" in a customizable form. Colleagues submit and share ideas, comment and vote with likes.
+- **Rate.** Reviewers score and rank ideas against your criteria, so the best ideas rise.
+- **Decide.** Move ideas through your own phases on a kanban board, transparent to everyone, with idea tracking and a named owner.
 
-## AI, automation and notifications
+## AI and automation
 - **AI, when you want it.** Optional AI scores and tags each idea, catches duplicates and translates ideas into each reader's language. Admins control each AI feature.
-- **Workflow builder.** Automated workflows from triggers, conditions and actions: route a new idea to the right reviewer, move it forward at 10 likes, send reminders.
-- **Notifications.** Contributors can get real-time Teams notifications for comments, likes and status changes. Automations can send custom notifications and scheduled reminders.
+- **Workflow builder.** Automated workflows from triggers, conditions and actions: route a new idea to the right reviewer, move it forward at 10 likes, send scheduled reminders.
 
 ## Measure impact
 Reports and dashboards show progress against each goal, with insights, trends and leaderboards on engagement. Set up expected and realized value once, and ROI is tracked automatically.
 
-## In Microsoft Teams
-Add one idea collection, or only its submission form, to a channel as a tab. The personal app gives you full idea management in Teams: ideas, analytics and settings. No new tool to learn, which makes adoption easy.
-
 ## Enterprise, privacy and languages
-Secure and enterprise-ready: SOC 2 Type II audited and GDPR compliant, with data residency in the EU, the US, Canada, the UAE or Saudi Arabia and AI processing in the same region. Single sign-on (SSO), SCIM, roles and permissions, and integrations through Microsoft Power Automate and Zapier.
+Secure and enterprise-ready: SOC 2 Type II audited and GDPR compliant, with data residency in the EU, the US, Canada, the UAE or Saudi Arabia and AI processing in the same region. Includes single sign-on (SSO), SCIM, roles and permissions, and integrations through Microsoft Power Automate and Zapier.
 
 The interface follows each person's Teams language and is available in 24 languages: Arabic (right-to-left), Chinese (Simplified and Traditional), Czech, Danish, Dutch, English, Finnish, French, French (Canada), German, Greek, Hungarian, Italian, Norwegian, Polish, Portuguese (Brazil), Slovak, Slovenian, Spanish, Swedish, Thai, Turkish and Vietnamese.
 ${NEED}`,
