@@ -236,7 +236,7 @@ dialog::backdrop{background:rgba(20,20,24,.72)}
 .story .stage{position:relative;margin:0 5cqw;flex:1;font-size:2.8cqw}
 .story .scene,.story .mobile,.story .focus{background:white;border:.22cqw solid;border-radius:1.8cqw}
 .story .scene{height:100%;border-bottom:none;border-radius:1.8cqw 1.8cqw 0 0}
-.story .strip,.story .ask,.story .steps,.story .alert{display:flex;align-items:center}
+.story .strip,.story .ask,.story .alert{display:flex;align-items:center}
 .story .strip{gap:4cqw;padding:0 3cqw;background:#eee;border-radius:1.6cqw 1.6cqw 0 0;font-weight:700}
 .story .strip span{color:#717171;font-weight:400}
 .story .strip strong{padding:2cqw 0;border-bottom:.65cqw solid}
@@ -250,16 +250,30 @@ dialog::backdrop{background:rgba(20,20,24,.72)}
 .story .alert{gap:1cqw;margin:4cqw 0 2cqw;font-weight:bold}
 .story .response{position:absolute;right:0;top:5cqw;width:57cqw;margin:0;font-size:3.65cqw;font-weight:500;line-height:1.25;padding:3.5cqw}
 .story .response b{display:block;margin:2.4cqw 0 .6cqw}
-.story .pipeline{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:1.6cqw;padding:3cqw 2cqw;background:#f4f4f2;height:32cqw}
+.story .pipeline{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:1.6cqw;padding:3cqw 2cqw;background:#f4f4f2;min-height:35cqw}
 .story .pipeline b{display:block;font-size:2.9cqw;margin:0 0 1.8cqw .5cqw}
-.story .ticket{display:flex;flex-direction:column;justify-content:space-between;height:19cqw;background:white;border:.22cqw solid #aaa;border-radius:1.3cqw;padding:1.8cqw;font-size:3cqw;font-weight:650;letter-spacing:-.03em}
+.story .ticket{display:flex;flex-direction:column;justify-content:space-between;height:21cqw;background:white;border:.22cqw solid #aaa;border-radius:1.3cqw;padding:1.8cqw;font-size:3cqw;font-weight:650;letter-spacing:-.03em}
 .story .pipeline>div:last-child .ticket{background:#292929;color:white;border-color:#292929}
 .story .ticket small{font-size:2.35cqw;color:inherit;margin:0}
-.story .steps{margin:4cqw 2cqw;justify-content:space-between}
-.story .steps .focus{margin:0;width:25.6cqw;padding:2cqw 1.6cqw;font-size:2.5cqw;font-weight:450;height:23cqw}
-.story .steps b{display:block;font-size:3.55cqw;margin:1.5cqw 0}
-.story .steps .focus:last-child{background:#292929;color:white}
-.story .steps .focus:last-child small{color:white}
+/* Workflow diagram. The connector canvas has the same 90 × 40 proportions as the stage below. */
+.wf.automation{background:#242424;color:#fff}
+.automation .wf-mark path{fill:currentColor}
+.automation .stage{margin:0;background:radial-gradient(#525252 .16cqw,transparent .2cqw) 0 0/2.5cqw 2.5cqw}
+.workflow{position:relative;margin:auto;width:90cqw;height:40cqw}
+.workflow .wires{position:absolute;width:100%;inset:0;stroke-linejoin:round;stroke-linecap:round}
+.workflow .wires .alternate{stroke-dasharray:9 9}
+.workflow .alternate{color:#aaa}
+.workflow .trigger,.workflow b{display:flex;align-items:center;gap:1cqw;font-size:3.2cqw;font-weight:650;letter-spacing:-.03em}
+.workflow svg:not(.wires){width:3.6cqw;height:3.6cqw}
+.workflow .trigger,.workflow .branch div{background:#242424;border:.28cqw solid;border-radius:1.9cqw}
+.workflow .trigger{position:absolute;top:2cqw;left:7cqw;width:24cqw;height:8cqw;justify-content:center;border-radius:5cqw}
+.workflow .ai-summary{position:absolute;top:15.5cqw;left:1.5cqw;width:35cqw;background:white;color:#222;border-radius:2cqw;padding:2.2cqw 2.6cqw;font-size:2.8cqw}
+.workflow .ai-summary b{margin-bottom:1.3cqw;font-size:3.7cqw}
+.workflow .ai-summary strong{display:inline-block;margin-top:1.4cqw;padding:.45cqw 1.4cqw;background:#eaeaea;border-radius:2cqw;font-size:2.3cqw}
+.workflow .branch{position:absolute;top:3cqw;right:0;width:27cqw;text-align:center}
+.workflow .branch:last-child{top:23cqw}
+.workflow .branch span{position:absolute;right:29cqw;bottom:8cqw;font-size:2.55cqw}
+.workflow .branch div{height:14cqw;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1cqw;font-size:2.4cqw}
 .story .ck{width:96%;margin:auto}
 .lbnote details{grid-column:1/-1}
 .lbnote summary{cursor:pointer}
