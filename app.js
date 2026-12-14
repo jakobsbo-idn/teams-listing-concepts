@@ -33,6 +33,7 @@ const layouts = {
   form: (s) => `<div class="b hl">${esc(s.q)}</div>${s.fields.map((f) => `<div class="b">${esc(f)}</div>`).join('')}<div class="row"><span class="chip k">${esc(s.btn)}</span>${an(s.note)}</div>`,
   board: (s) => `<div class="colz">${s.cols.map((c) => `<div class="col"><span>${esc(c.n)}</span>${c.cards.map((k) => (k ? `<div class="b hl">${esc(k)}</div>` : '<div class="b">&nbsp;</div>')).join('')}</div>`).join('')}</div>${s.note ? `<div class="row">${an(s.note)}</div>` : ''}`,
   stats: (s) => `<div class="tiles">${s.tiles.map((t, i) => `<div class="b${i === (s.hl ?? -1) ? ' hl' : ''}"><strong>${esc(t[0])}</strong>${esc(t[1])}</div>`).join('')}</div>${s.rows ? s.rows.map((r) => `<div class="row"><div class="b grow">${esc(r)}</div></div>`).join('') : lines(3)}${s.note ? `<div class="row">${an(s.note)}</div>` : ''}`,
+  flow: (s) => s.steps.map((t) => `<div class="row"><span class="chip k" style="min-width:9cqw;text-align:center">${esc(t[0])}</span><div class="b grow${t[2] ? ' hl' : ''}">${esc(t[1])}</div>${t[2] ? an(s.note) : ''}</div>`).join(''),
   phones: (s) => `<div class="row grow" style="justify-content:center;height:100%">${s.screens.map((p) => (typeof p === 'string' ? `<div class="ph"><b>${esc(p)}</b>${lines(3)}</div>` : `<div class="ph wide"><b>${esc(p.t)}</b>${p.items.map((i) => `<div class="b${i[0] === '*' ? ' hl' : ''}">${esc(i.replace(/^\*/, ''))}</div>`).join('')}</div>`)).join('')}</div>`,
 };
 function wf(s) {
