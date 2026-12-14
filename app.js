@@ -2,11 +2,13 @@
 const D = window.DATA, L = D.limits, $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[(.+?)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+const toHtml = (src) => md(src).replace(/h4>/g, 'h3>').replace(/<(\/?)b>/g, '<$1strong>').replace(/ target="_blank" rel="noopener"/g, '').replace(/<\/(p|h3|ul|li)>/g, '</$1>\n').replace(/<ul>/g, '<ul>\n');
 const plain = (md) => md.replace(/^## /gm, '').replace(/^- /gm, '• ').replace(/\*\*/g, '').replace(/\[(.+?)\]\((.+?)\)/g, '$1: $2');
 const words = (s) => (s.match(/\S+/g) || []).filter((w) => /[\p{L}\p{N}]/u.test(w) && !/^\d+\.$/.test(w)).length; // ignore bullets and list numbers
 
 // description: "## heading", "- bullet", blank line = paragraph
-function md(src) {
+function md(src, raw) {
+  if (raw) return src.trim().split('\n').filter((l) => l.trim()).map((l) => `<p>${esc(l)}</p>`).join('');
   let out = '', list = false;
   for (const line of src.trim().split('\n')) {
     const li = line.startsWith('- ');
@@ -70,9 +72,9 @@ function render() {
     <div class="st-head"><div class="icon">i</div><div><p class="st-name">${esc(c.name)}</p><p class="st-pub">${esc(D.publisher)}</p><p class="st-short">${esc(c.short)}</p><p class="st-meta">${esc(c.ratingLine)}</p></div><button class="add" tabindex="-1">Add</button></div>
     <div class="st-tabs"><span>Overview</span><span>Reviews</span><span>Permissions</span></div>
     <div class="gal">${c.shots.map((s, i) => `<button data-shot="${i}" aria-label="Enlarge screenshot ${i + 1}">${wf(s)}</button>`).join('')}</div>
-    <div class="st-body"><div class="desc${open ? '' : ' clamp'}">${md(c.long)}</div><button class="more" id="more">${open ? 'Show less' : 'Read the full description'}</button></div>
+    <div class="st-body"><div class="desc${open ? '' : ' clamp'}">${md(c.long, c.raw)}</div><button class="more" id="more">${open ? 'Show less' : 'Read the full description'}</button></div>
     <div class="st-foot">${c.foot.map(([a, b]) => `<div><b>${esc(a)}</b>${esc(b)}</div>`).join('')}</div></div>
-    <div class="under"><h3>How the ${c.shots.length} screenshots work together</h3><ol class="order">${c.shots.map((s) => `<li>${esc(s.job)}</li>`).join('')}</ol><p class="note">Select a sketch to enlarge it and see what it should communicate.</p></div>`;
+    <div class="under"><h3>How the ${c.shots.length} screenshots work together</h3><ol class="order">${c.shots.map((s) => `<li>${esc(s.job)}</li>`).join('')}</ol><p class="note">Select a sketch to enlarge it and see what it should communicate.</p></div>${c.raw ? '' : `<details class="html"><summary>Copy-ready HTML for the description field</summary><p class="note">The store renders HTML, not Markdown. ${toHtml(c.long).length.toLocaleString('en-US')} characters including tags.</p><button id="copy">Copy HTML</button><pre id="htmlsrc">${esc(toHtml(c.long))}</pre></details>`}`;
   const warns = [...autoWarn(c), ...(c.warn || [])];
   $('#side').innerHTML = `
     <div class="block"><h3>${esc(c.kicker)}</h3><p class="hyp">${esc(c.hyp)}</p></div>
@@ -101,6 +103,7 @@ document.addEventListener('click', (e) => {
   if (pick) { const jump = pick.tagName === 'ARTICLE'; cur = pick.dataset.c; open = false; history.replaceState(null, '', '#c=' + cur); render(); if (jump) $('#listing').scrollIntoView(); }
   else if (sh) { shot = +sh.dataset.shot; lightbox(); $('#lb').showModal(); }
   else if (e.target.id === 'more') { open = !open; render(); }
+  else if (e.target.id === 'copy') { navigator.clipboard.writeText($('#htmlsrc').textContent).then(() => { e.target.textContent = 'Copied'; }); }
   else if (e.target.id === 'lbx' || e.target.id === 'lb') $('#lb').close();
   else if (e.target.id === 'lbp' || e.target.id === 'lbn') { const n = C().shots.length; shot = (shot + (e.target.id === 'lbn' ? 1 : n - 1)) % n; lightbox(); }
 });

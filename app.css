@@ -181,3 +181,6 @@ dialog::backdrop{background:rgba(20,20,24,.72)}
 .cmp .wf{max-width:420px}
 .wf.m .wf-win{border:0}
 .wf.m .wf-rail,.wf.m .wf-bar{display:none}
+.html{margin-top:18px;border-bottom:1px solid var(--line)}
+.html pre{white-space:pre-wrap;font:12px/1.5 ui-monospace,Menlo,monospace;background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px;max-height:320px;overflow:auto;margin:8px 0 12px}
+.html button{font:inherit;font-size:13px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:4px 12px;cursor:pointer}

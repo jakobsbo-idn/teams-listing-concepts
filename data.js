@@ -60,7 +60,7 @@ window.DATA = {
 
   concepts: [
     {
-      id: 'current', tab: 'Current', tabSub: 'Live listing',
+      id: 'current', tab: 'Current', tabSub: 'Live listing', raw: true,
       name: 'Ideanote',
       short: 'Collect, develop and manage ideas with goal-driven innovation.',
       ratingLine: RATING,
@@ -77,6 +77,7 @@ window.DATA = {
       cats: 'Collaboration, Productivity · Industry: Manufacturing & Mobility',
       foot: [['Publisher', 'Ideanote ApS'], ['Works with', 'Microsoft Teams'], ['Categories', 'Collaboration, Productivity'], ['Pricing', 'Additional purchases required']],
       warn: [
+        'The description is written in Markdown, but the store field takes HTML. It contains no heading, bold, list or link tags, so the asterisks and bracketed links show as plain characters, as in this preview.',
         '“2.000+ other businesses”: we could not find this count on Ideanote’s current website. Verify or remove.',
         '“Built in collaboration with Microsoft”: no public basis found, and validation rejects wording that implies co-branding.',
         '“Unpaid plan available”: the current pricing page shows one paid plan and a trial, no free plan.',
@@ -90,7 +91,7 @@ Collect, develop and prioritize ideas with a powerful platform that offers the s
 
 The Ideanote for Teams integration is built in collaboration with Microsoft.
 
-## Easy Setup
+**Easy Setup**
 1. Add Ideanote to the Sidebar
 2. Click 'Connect Ideanote with Microsoft Teams' on behalf of all tenant users
 3. Login to your Ideanote workspace as an admin or create a new workspace.
@@ -98,56 +99,56 @@ The Ideanote for Teams integration is built in collaboration with Microsoft.
 
 Trial available, unpaid plan available, support included.
 
-## Use Cases
-- Idea Campaigns - launch idea challenges on specific topics.
-- Idea Management - collect, develop, evaluate and track ideas.
-- Employee Engagement - engage employees in shaping the future of your business and make them feel part of something bigger.
-- Continuous Improvement - use Ideanote for lean, agile or kaizen workflows that let you spot and implement incremental improvements,
-- Brainstorming - real-time ideation during meetings, video calls or asynchronous with remote teams.
-- Open Innovation - involve customers, partners or external stakeholders in submitting solutions.
-- Innovation Management - manage your innovation portfolio with advanced ROI analytics.
+**Use Cases**
+* *Idea Campaigns* - launch idea challenges on specific topics.
+* *Idea Management* - collect, develop, evaluate and track ideas.
+* *Employee Engagement* - engage employees in shaping the future of your business and make them feel part of something bigger.
+* *Continuous Improvement* - use Ideanote for lean, agile or kaizen workflows that let you spot and implement incremental improvements,
+* *Brainstorming* - real-time ideation during meetings, video calls or asynchronous with remote teams.
+* *Open Innovation* - involve customers, partners or external stakeholders in submitting solutions.
+* *Innovation Management* - manage your innovation portfolio with advanced ROI analytics.
 
-## How it works:
+**How it works:**
 1. Create an idea collection for example on 'Cost Saving'.
 2. Invite people or groups to submit ideas, comment, vote and more.
 3. See ideas flowing in and the best ideas bubbling to the top.
 4. Implement ideas and track your impact.
 5. Add automations and integrations to save time.
 
-## Features
-- Idea Collections
-- Custom Idea Form Fields
-- Search, Sort and Filter Ideas
-- Share, Like, Comment, Rate, Assign, Review
-- Innovation Funnel
-- Drag & Drop Kanban
-- Custom Views incl. List View
-- Bulk Actions
-- Hidden Ideas & Activities
-- Anonymous Ideas
-- Tags and Mentions
-- Status Labels
-- Video Upload and Attachments
-- Access, Permissions and Roles
-- User Groups
-- Real-Time Notifications
-- Works on Mobile (iOS and Android)
-- Custom Evaluation and Prioritization
-- Leaderboard and Gamification
-- Insights, Trends and ROI Analytics
-- XLSX. Exports
-- 100+ Integrations
-- Automations
-- Translation of Ideas
-- Idea Linking
-- Visual Idea Cluster
-- AI Duplicate Detection across Languages
-- Custom Branding
-- Custom Fonts and Colors, Domain
-- SSO Single Sign-On
-- Microsoft Power Automate
+**Features**
+* Idea Collections
+* Custom Idea Form Fields
+* Search, Sort and Filter Ideas
+* Share, Like, Comment, Rate, Assign, Review
+* Innovation Funnel
+* Drag & Drop Kanban
+* Custom Views incl. List View
+* Bulk Actions
+* Hidden Ideas & Activities
+* Anonymous Ideas
+* Tags and Mentions
+* Status Labels
+* Video Upload and Attachments
+* Access, Permissions and Roles
+* User Groups
+* Real-Time Notifications
+* Works on Mobile (iOS and Android)
+* Custom Evaluation and Prioritization
+* Leaderboard and Gamification
+* Insights, Trends and ROI Analytics
+* XLSX. Exports
+* 100+ Integrations
+* Automations
+* Translation of Ideas
+* Idea Linking
+* Visual Idea Cluster
+* AI Duplicate Detection across Languages
+* Custom Branding
+* Custom Fonts and Colors, Domain
+* SSO Single Sign-On
+* Microsoft Power Automate
 
-## Languages and Benefits
+**Languages and Benefits**
 Available in Spanish (captura de ideas), French (recueillir des idées), German (ideen sammeln), Italian (raccogliere idee), Portuguese (coletar ideias), Dutch (ideeën verzamelen), Finnish, Swedish, Norwegian, Danish, Hungarian, Czech, Korean, Japanese, Vietnamese, Thai and Simplified Chinese.
 
 Used by Teams, Early Stage, Startups, Mid-Market and Enterprise in Leadership, Customer Success, Sales, Consulting, Retail, Healthcare, Manufacturing, Nonprofits, Education and more.
@@ -197,7 +198,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'Frame 5 must be captured in the Teams mobile client, with a real alert that opens the idea.',
         'There is no video yet. Microsoft recommends one, and the large listings we checked all have one.',
       ],
-      fine: ['States the account requirement, admin approval, limitations, a help link and a security link, as validation requires. First mention reads “Microsoft Teams”.', 'Five screenshots, one of them mobile, each with one enlarged object and a caption.'],
+      fine: ['Formatted as HTML (headings, lists, bold, links), which is what renders in the store. The copy-ready markup is below the preview.', 'States the account requirement, admin approval, limitations, a help link and a security link, as validation requires. First mention reads “Microsoft Teams”.', 'Five screenshots, one of them mobile, each with one enlarged object and a caption.'],
       long: `Ideanote is idea management software that runs inside Microsoft Teams. Employees submit ideas to a shared collection, colleagues discuss and rate them, and managers decide which ones move forward. Contributors can follow what happens to their idea, whatever the decision.
 
 ## No new tool for employees to adopt
@@ -249,6 +250,7 @@ ${NEED}`,
 <ul>
 <li><b>Name and short description</b> say the category instead of a brand and a slogan. These are the only two fields shown before a click, and they become the web page title and snippet.</li>
 <li><b>The description</b> goes from 488 words with a 31-item feature list to 435 words in seven short sections, each answering a question buyers ask.</li>
+<li><b>The formatting will render.</b> Today’s description is Markdown in a field that takes HTML, so its headings, bullets and links show as asterisks and brackets. The proposal is supplied as HTML.</li>
 <li><b>Three unverified claims are gone:</b> the customer count, “built in collaboration with Microsoft” and the free-plan line.</li>
 <li><b>Five screenshots follow one idea</b> from a channel question to a Teams alert on a phone, each with one enlarged object.</li>
 </ul>
@@ -282,6 +284,7 @@ ${NEED}`,
         { tag: 'Observed', text: 'A Marketplace result card shows icon, name, publisher, excerpt and rating. The page code clamps the excerpt to roughly one line when a rating is present. The web page title is the listing name plus “| Microsoft Marketplace”, and the meta description is the short description.', src: [S.list] },
         { tag: 'Observed', text: 'For “idea management” the order is Ideas - Employee Ideas (854 ratings), Ideawake (1 rating), Brightidea (214), then Ideanote (21). All three above carry “idea management” as a keyword phrase, and Ideawake also has it in its short description. Ideanote has neither.', src: [S.list] },
         { tag: 'Observed', text: 'Ratings do not decide position in this search. Miro has more than 13,000 ratings and “whiteboard” as a keyword, yet is 18th for “whiteboard”; the apps above it have the word in their name. Polly is 4th for “poll” and 22nd for “polls”, where an app named “Polls” leads.', src: [] },
+        { tag: 'Observed', text: 'Ideanote’s description markup contains only paragraph tags, with headings, bullets and links typed as Markdown (asterisks and square brackets). The listings with visible structure use HTML: headings, bold, lists and links appear as tags in Sideways 6, Ideawake, IdeaScale, Miro and Polly. Brightidea, Hives and Viima use plain paragraphs. One other listing has the same literal-asterisk problem.', src: [S.list, S.pc] },
         { tag: 'Hypothesis', text: 'Words in the name and excerpt weigh more than words in the body. The listings that lead generic queries have the query in their name or excerpt, and a listing with one rating outranks Ideanote for “idea management”. Field weights are not published, so this stays a hypothesis until a change is tested.', src: [] },
         { tag: 'Unknown', text: 'How the search box inside the Teams client ranks results for a given tenant, how many characters of an excerpt it shows, how fields are weighted, and whether a listing update itself affects ranking. We inspected the public Marketplace only.', src: [] },
       ],
