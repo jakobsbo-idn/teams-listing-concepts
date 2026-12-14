@@ -62,7 +62,7 @@ window.DATA = {
       ratingLine: RATING,
       kicker: 'Baseline', hyp: 'A known brand with a full feature set will be recognized and chosen.',
       audience: 'Unclear. The description names teams, startups, mid-market and enterprise across a dozen functions.',
-      intent: 'Ranks well today for “innovation challenges” (1st), “innovation management” (3rd) and “idea management” (4th) in Marketplace search for Teams apps. Absent for every suggestion-box query.',
+      intent: 'Only 4th for “idea management”, its core category term, in a field of 22 Teams apps and behind a listing with a single rating. 1st for “innovation challenges” and 3rd for “innovation management”. Absent for every suggestion-box query.',
       trade: [
         'The title carries no category words, so a result card, a browser tab and a search snippet all read just “Ideanote”.',
         'The reader meets setup steps and a 31-item feature list before the one concrete example.',
@@ -225,9 +225,9 @@ ${NEED}`,
       ratingLine: RATING,
       kicker: 'Acquisition hypothesis', hyp: 'Buyers who already know the category convert best. Say the category in the name and show the whole process in one glance.',
       audience: 'Innovation managers, operations leaders and team leads who have decided they need a process for ideas and are comparing options.',
-      intent: '“Idea management”, “idea management software”, “employee ideas”, “collect ideas”, “idea voting”. Ideanote is 4th for “idea management” today behind a competitor with 854 ratings, and 15th for “idea management software”.',
+      intent: '“Idea management”, “idea management software”, “employee ideas”, “collect ideas”, “idea voting”. Ideanote is only 4th for “idea management” today, its core term, and 15th for “idea management software”. The goal of this concept is to win that term.',
       trade: [
-        'Highest intent, smallest pond: “idea management” returns 22 Teams apps. The gain is a clearer card and better conversion more than new reach.',
+        'Highest intent, smallest pond: “idea management” returns 22 Teams apps. Winning it matters because these are the buyers who already want the product, not because the pond is large.',
         'Competes head-on with listings that have far more ratings, which Microsoft says influence ranking.',
         'Rational rather than emotional. The opening scene is a process, not a frustration.',
       ],
@@ -323,10 +323,10 @@ ${NEED}`,
 
   rec: `
 <p class="big">Test B first, and carry A’s vocabulary inside it.</p>
-<p>B changes the two things every surface shows before a click, the name and the short description, from a brand and a slogan to the category and five plain verbs. It does that without giving up any query where Ideanote already places in the top five, and it attracts the buyers most likely to fund a workspace.</p>
+<p>Ideanote is 4th for “idea management”, the term that names its own category, in a field of only 22 Teams apps. One of the three listings above it has a single rating. B is built to win that term: it puts the exact phrase in the name, the short description, the keywords and the first sentence, and it speaks to the buyers most likely to fund a workspace.</p>
 <ol>
 <li><b>The strongest evidence is what search shows.</b> In Marketplace search for Teams apps, the listings that lead “idea management”, “employee ideas” and “innovation” put those words in their name or excerpt. Ideanote’s card reads “Ideanote”, and its web page title reads “Ideanote | Microsoft Marketplace”. A card with a rating shows about one line of excerpt.</li>
-<li><b>B is the lowest-risk way to learn.</b> Ideanote is 4th for “idea management” today. If a clearer name and excerpt move that position or the install rate, the lesson transfers to A and C. If nothing moves, we have learned that listing copy is not the constraint.</li>
+<li><b>B has a clear pass mark.</b> The three listings above Ideanote all carry “idea management” as a keyword phrase; Ideanote’s keywords are the separate words “innovation”, “idea” and “management”, and the phrase appears once, halfway down its description. If B is published and Ideanote is not in the top two for “idea management” within a few weeks, wording is not the constraint and the effort should go elsewhere. One caution: another listing has the keyword phrase and still sits 5th, so this is a strong hypothesis, not a proven cause.</li>
 <li><b>A is the bigger bet, so stage it.</b> “Suggestion box” returns five Teams apps and Ideanote is absent, and Microsoft’s own Employee Ideas app is no longer in the store. That is real open demand. It is also the audience most likely to expect something free, and a mismatch costs ratings. B’s description already says “digital suggestion box”, which should be enough to enter that result set. If B starts appearing there and those visitors activate, test A’s name and excerpt next.</li>
 <li><b>Hold C for sales-led traffic.</b> Ideanote already ranks first for “innovation challenges”. C is the right story for a landing page or a sponsor deck; as a store listing it has the narrowest reach.</li>
 </ol>
@@ -357,7 +357,9 @@ ${NEED}`,
         { tag: 'Observed', text: 'Marketplace search matches the long description, not only the name. Ideanote appears for “kaizen” (2nd of 2 results), a word found only once, deep in its long description. Queries with no matching word anywhere, such as “suggestion box”, do not return it.', src: [S.list] },
         { tag: 'Observed', text: 'Every listing we inspected carries exactly three search keywords. Ideanote’s are “innovation”, “idea” and “management”. One competitor ranks first for “crowdsourcing” with that word as a keyword.', src: [] },
         { tag: 'Observed', text: 'A Marketplace result card shows icon, name, publisher, excerpt and rating. The page code clamps the excerpt to roughly one line when a rating is present. The web page title is the listing name plus “| Microsoft Marketplace”, and the meta description is the short description.', src: [S.list] },
-        { tag: 'Hypothesis', text: 'Words in the name and excerpt weigh more than words in the body. The listings that lead generic queries have the query in their name or excerpt, but those listings also have many more ratings, so the two effects cannot be separated from outside.', src: [] },
+        { tag: 'Observed', text: 'For “idea management” the order is Ideas - Employee Ideas (854 ratings), Ideawake (1 rating), Brightidea (214), then Ideanote (21). All three above carry “idea management” as a keyword phrase, and Ideawake also has it in its short description. Ideanote has neither.', src: [S.list] },
+        { tag: 'Observed', text: 'Ratings do not decide position in this search. Miro has more than 13,000 ratings and “whiteboard” as a keyword, yet is 18th for “whiteboard”; the apps above it have the word in their name. Polly is 4th for “poll” and 22nd for “polls”, where an app named “Polls” leads.', src: [] },
+        { tag: 'Hypothesis', text: 'Words in the name and excerpt weigh more than words in the body. The listings that lead generic queries have the query in their name or excerpt, and a listing with one rating outranks Ideanote for “idea management”. Field weights are not published, so this stays a hypothesis until a change is tested.', src: [] },
         { tag: 'Unknown', text: 'How the search box inside the Teams client ranks results for a given tenant, how many characters of an excerpt it shows, how fields are weighted, and whether a listing update itself affects ranking. We inspected the public Marketplace only.', src: [] },
       ],
     },
@@ -381,7 +383,7 @@ ${NEED}`,
 <tr><td>idea voting</td><td>6</td><td>Absent</td><td>Ideawake</td></tr>
 <tr><td>crowdsourcing</td><td>7</td><td>Absent</td><td>IdeaScale</td></tr>
 <tr><td>employee engagement</td><td>201</td><td>Not in first 60</td><td>Workday Peakon Employee Voice</td></tr></table>
-<p class="note">Reading: Ideanote does well where its long description happens to contain the words, and is invisible where it does not. “Brainstorming” is better left to Ideamap, Ideanote’s separate Teams app. “Employee engagement” is a broad HR category where a better description alone is unlikely to rank.</p>`,
+<p class="note">Reading: 4th for “idea management” is the weak spot, because it is the core category term in a small field. Elsewhere Ideanote appears where its long description happens to contain the words and is invisible where it does not. “Brainstorming” is better left to Ideamap, Ideanote’s separate Teams app. “Employee engagement” is a broad HR category where a better description alone is unlikely to rank.</p>`,
     },
     {
       title: 'Where we disagree with the earlier research',
