@@ -64,7 +64,7 @@ function autoWarn(c) {
   if (/\bapp\b/i.test(c.short)) w.push('Short description uses the word “app” (Microsoft: good to fix).');
   if (c.short.toLowerCase().includes('ideanote')) w.push('Short description repeats the app name.');
   if (p.length > L.long) w.push('Long description exceeds 4,000 characters.');
-  if (words(p) > L.words) w.push('Long description exceeds 500 words (Microsoft: must fix).');
+  if (words(p) > L.words) w.push('Long description exceeds 500 words. Microsoft lists that as a must-fix, but longer listings are live; the cap that holds is 4,000 characters.');
   if (p.includes(c.short)) w.push('Short description is repeated inside the long description.');
   return w;
 }

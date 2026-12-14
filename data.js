@@ -188,7 +188,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
       trade: [
         'It leads with a process, not a feeling. The emotional hook, that contributors hear back, sits in the third sentence and the second screenshot.',
         'Existing users will see a longer name on their app. “Idea Management” is neutral enough to fit a suggestion box, a challenge or an improvement program, which matters because customers have asked for the app name to match their own program.',
-        'It sits at the limit. Microsoft treats more than 500 words as a must-fix and caps the field at 4,000 characters, so a 1,000-word version is not possible. The 24 language names alone take about 35 words. Anything added has to replace something; longer use-case copy belongs on ideanote.io.',
+        'It is longer than Microsoft’s guidance. The validation guidelines list “exceed 500 words” as a must-fix, but a listing of 547 words updated last month is live, so the rule is not enforced consistently. The cap that holds is 4,000 characters of text. If a reviewer objects, the “Also included” section and the industry list are the first to cut.',
         'The short description carries “idea management”, “AI and automation” and “employee ideas” in 79 characters, at the cost of “software” and “discuss”. “Idea management software” stays in the first sentence.',
         'Use cases are named in the words people search for, one mention each. That gets the listing into those result sets; it does not by itself win them.',
         'Wording cannot close the ratings gap: the current leader has 854 ratings against 21.',
@@ -216,7 +216,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
       fine: ['Supplied in both formats Microsoft asks for: Markdown for the manifest and HTML for Partner Center, using only documented tags. Both are below the preview.', 'States the account requirement, admin approval, limitations, a help link and a security link, as validation requires. First mention reads “Microsoft Teams”.', 'Five screenshots, one of them mobile, each with a caption. The first sentence and the language list satisfy the audience and language-dependency rules.'],
       long: `Ideanote is idea management software that runs natively inside Microsoft Teams. Capture employee ideas in the channels your people already use, on desktop or mobile, then discuss, evaluate and prioritize them so the best ideas get implemented. Ideas stop disappearing after they are submitted: each one gets a decision, and its author hears back.
 
-Teams at IKEA, Toyota, Thoughtworks and Veeam use Ideanote.
+Teams at IKEA, Toyota, Thoughtworks and Veeam use Ideanote, in manufacturing, healthcare, retail, financial services, education, consulting and the public sector, from startups to enterprises.
 
 ## Use cases
 Innovation managers, operations leaders and team leads manage employee ideas with Ideanote:
@@ -233,8 +233,11 @@ Innovation managers, operations leaders and team leads manage employee ideas wit
 
 ## AI, automation and notifications
 - **AI, when you want it.** Optional AI scores and tags each idea, catches duplicates and translates ideas into each reader's language. Admins switch each AI feature on or off.
-- **Workflow builder.** Automate your process with triggers, conditions and actions: route a new idea to the right reviewer, move it forward at 10 likes, send reminders.
-- **Notifications.** Contributors can get Teams notifications for comments, likes and status changes.
+- **Workflow builder.** Automate your process with triggers, conditions and actions: route a new idea to the right reviewer, move it forward at 10 likes, send reminders. No manual chasing. Or describe the workflow you want and AI builds it.
+- **Notifications.** Contributors can get Teams notifications for comments, likes and status changes. Automations can send custom notifications and scheduled reminders to the people you choose.
+
+## Also included
+Custom forms, tags and mentions, attachments, roles and permissions, user groups, leaderboards, custom branding and a public API.
 
 ## Measure impact
 Dashboards show progress against each goal, with insights and trends on engagement. Set up expected and realized value once, and ROI is tracked automatically. Export to Excel.
@@ -278,7 +281,7 @@ ${NEED}`,
 <ul>
 <li><b>Name and short description</b> say the category instead of a brand and a slogan. These are the only two fields shown before a click, and they become the web page title and snippet.</li>
 <li><b>The description</b> replaces a 31-item feature list with eight short sections. It opens with use cases in the words people search for, then covers AI, automation and notifications, measuring impact, and regions and languages.</li>
-<li><b>It uses the full allowance.</b> Microsoft caps the description at 500 words and 4,000 characters. Longer use-case copy belongs on ideanote.io, where there is no limit and assistants can read it.</li>
+<li><b>It uses the real allowance.</b> The enforced cap is 4,000 characters. Microsoft’s 500-word rule is on paper a must-fix, but longer listings are live, so the proposal goes past it to carry more of the words people search for.</li>
 <li><b>The formatting will render in both places.</b> Microsoft asks for Markdown in the app manifest and HTML in Partner Center. Today the Marketplace listing holds Markdown, so its headings, bullets and links show as asterisks and brackets. The proposal comes in both formats.</li>
 <li><b>Three unverified claims are gone:</b> the customer count, “built in collaboration with Microsoft” and the free-plan line.</li>
 <li><b>Five screenshots, one job each:</b> collecting in a channel, a Teams alert on a phone, the pipeline with its results, automations with optional AI, and a fifteen-point feature checklist.</li>
@@ -303,11 +306,12 @@ ${NEED}`,
       title: 'How Teams apps are found, and what a listing controls',
       items: [
         { tag: 'Documented', text: 'Microsoft names four ranking inputs for the Teams Store: historical usage (globally and inside the organization), user engagement, app quality including ratings and reviews, and audience relevance by language and license type. It says the list is not exhaustive and applies only to some store surfaces.', src: [S.rank] },
-        { tag: 'Documented', text: 'Limits: short name 30 characters, full name 100, short description 80, long description 4,000. Validation treats a long description over 500 words as a must-fix. Up to five screenshots at 1366 × 768, each with a caption, showing the real UI.', src: [S.name, S.desc, S.valid, S.check] },
+        { tag: 'Documented', text: 'Limits: short name 30 characters, full name 100, short description 80, long description 4,000. Validation lists a long description over 500 words as a must-fix and recommends about 1,000 characters. Up to five screenshots at 1366 × 768, each with a caption, showing the real UI.', src: [S.name, S.desc, S.valid, S.check] },
         { tag: 'Documented', text: 'An app name must not use “Teams” or another Microsoft product name, and common nouns should be paired with the publisher’s name. So “Idea management for Microsoft Teams” cannot be a title; “Ideanote - Idea Management” can.', src: [S.valid] },
         { tag: 'Documented', text: 'The short description should be one sentence, lead with the most important information, include words customers search for, and not repeat the app name or use the word “app”. It must not be repeated inside the long description.', src: [S.valid, S.desc] },
         { tag: 'Documented', text: 'The long description must state limitations and account requirements, identify the audience, include a help link, and avoid unsourced superlatives, competitor comparisons and wording that implies Microsoft co-branding.', src: [S.valid] },
         { tag: 'Documented', text: 'Inside Teams, people also meet apps through “Built for your org” and through apps colleagues already use in shared chats and channels. Admins can pin apps. A listing does not control these.', src: [S.find] },
+        { tag: 'Observed', text: 'The 500-word rule is not enforced consistently. Among the live listings we pulled, one has 547 words and was updated in November 2026; two more sit at about 495. None exceeds 4,000 characters of text, while two store more than 4,000 characters once HTML tags are counted, so the cap appears to apply to the text and not the markup.', src: [S.valid] },
         { tag: 'Observed', text: 'Marketplace search matches the long description, not only the name. Ideanote appears for “kaizen” (2nd of 2 results), a word found only once, deep in its long description. Queries with no matching word anywhere, such as “suggestion box”, do not return it.', src: [S.list] },
         { tag: 'Observed', text: 'Every listing we inspected carries exactly three search keywords. Ideanote’s are “innovation”, “idea” and “management”. One competitor ranks first for “crowdsourcing” with that word as a keyword.', src: [] },
         { tag: 'Observed', text: 'A Marketplace result card shows icon, name, publisher, excerpt and rating. The page code clamps the excerpt to roughly one line when a rating is present. The web page title is the listing name plus “| Microsoft Marketplace”, and the meta description is the short description.', src: [S.list] },
