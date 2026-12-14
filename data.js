@@ -180,7 +180,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
     {
       id: 'b', tab: 'Proposed', tabSub: 'Ideanote - Idea Management',
       name: 'Ideanote - Idea Management',
-      short: 'Idea management with AI and automation: collect, rate and track employee ideas.',
+      short: 'Idea management software with AI and automation to prioritize employee ideas.',
       ratingLine: RATING,
       kicker: 'Positioning', hyp: 'Own the category, then show what sets Ideanote apart inside it: AI and automation that do the routine work, impact you can report, and hosting and languages for global organizations.',
       audience: 'Innovation managers, operations leaders and team leads who have decided they need a process for employee ideas and are comparing options. Their IT admin reads the same page before approving it.',
@@ -188,8 +188,8 @@ This app may contain AI-generated content. If you have any objections or feedbac
       trade: [
         'It leads with a process, not a feeling. The emotional hook, that contributors hear back, sits in the third sentence and the second screenshot.',
         'Existing users will see a longer name on their app. “Idea Management” is neutral enough to fit a suggestion box, a challenge or an improvement program, which matters because customers have asked for the app name to match their own program.',
-        'It is longer than Microsoft’s guidance. The validation guidelines list “exceed 500 words” as a must-fix, but a listing of 547 words updated last month is live, so the rule is not enforced consistently. The cap that holds is 4,000 characters of text. If a reviewer objects, the “Also included” section and the industry list are the first to cut.',
-        'The short description carries “idea management”, “AI and automation” and “employee ideas” in 79 characters, at the cost of “software” and “discuss”. “Idea management software” stays in the first sentence.',
+        'It is longer than Microsoft’s guidance. The validation guidelines list “exceed 500 words” as a must-fix, but a listing of 547 words updated last month is live, so the rule is not enforced consistently. The cap that holds is 4,000 characters of text. If a reviewer objects, the industry list and the workflow-builder examples are the first to cut.',
+        'The short description carries “idea management software”, “AI and automation”, “prioritize” and “employee ideas” in 77 characters. It no longer lists the collect, rate and track steps; those are in the body.',
         'Use cases are named in the words people search for, one mention each. That gets the listing into those result sets; it does not by itself win them.',
         'Wording cannot close the ratings gap: the current leader has 854 ratings against 21.',
       ],
@@ -214,30 +214,27 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'Microsoft’s Teams guidance suggests around 1,000 characters for the long description; Partner Center says most users read 300 to 500 words. This one follows the second.',
       ],
       fine: ['Supplied in both formats Microsoft asks for: Markdown for the manifest and HTML for Partner Center, using only documented tags. Both are below the preview.', 'States the account requirement, admin approval, limitations, a help link and a security link, as validation requires. First mention reads “Microsoft Teams”.', 'Five screenshots, one of them mobile, each with a caption. The first sentence and the language list satisfy the audience and language-dependency rules.'],
-      long: `Ideanote is idea management software that runs natively inside Microsoft Teams. Capture employee ideas in the channels your people already use, on desktop or mobile, then discuss, evaluate and prioritize them so the best ideas get implemented. Ideas stop disappearing after they are submitted: each one gets a decision, and its author hears back.
+      long: `Ideanote is idea management software that runs natively inside Microsoft Teams. Capture employee ideas in the channels your people already use, on desktop or mobile, then discuss, evaluate and prioritize ideas so the best ideas get implemented. Ideas stop disappearing after they are submitted: each one gets a decision, and its author hears back.
 
-Teams at IKEA, Toyota, Thoughtworks and Veeam use Ideanote, in manufacturing, healthcare, retail, financial services, education, consulting and the public sector, from startups to enterprises.
+Teams at IKEA, Toyota, Thoughtworks and Veeam use Ideanote, in manufacturing, healthcare, retail, financial services and the public sector.
 
 ## Use cases
 Innovation managers, operations leaders and team leads manage employee ideas with Ideanote:
-- **Idea management.** One platform to collect, develop, evaluate and track employee ideas across your organization.
-- **Employee suggestion box.** A digital suggestion box for employee feedback and employee engagement, anonymous if you choose.
+- **Idea management.** One idea management platform and idea portal to collect, develop, evaluate and track employee ideas across your organization.
+- **Employee suggestion box.** A digital suggestion box for employee feedback and employee engagement, so people feel heard, anonymous if you choose.
 - **Innovation challenges.** Idea campaigns, hackathons, brainstorming, ideation and crowdsourcing around one question.
 - **Continuous improvement.** Lean, agile and kaizen programs, cost-saving and frontline ideas.
-- **Innovation management.** An innovation funnel and portfolio, plus open innovation with customers and partners.
+- **Innovation management.** Innovation management software with an idea pipeline, stage gates and a portfolio, plus open innovation with customers and partners.
 
 ## Your process, start to finish
 - **Collect.** Ask a question such as "How can we make onboarding faster?" Colleagues submit ideas, comment and vote with likes.
-- **Rate.** Reviewers score ideas against your criteria for a weighted score.
-- **Decide.** Phases and reviews on a kanban board that match how you work, with an owner for every idea.
+- **Rate.** Reviewers score and rank ideas against your criteria.
+- **Decide.** Phases and reviews on a kanban board that match how you work, transparent to everyone, with an owner for every idea.
 
 ## AI, automation and notifications
 - **AI, when you want it.** Optional AI scores and tags each idea, catches duplicates and translates ideas into each reader's language. Admins switch each AI feature on or off.
-- **Workflow builder.** Automate your process with triggers, conditions and actions: route a new idea to the right reviewer, move it forward at 10 likes, send reminders. No manual chasing. Or describe the workflow you want and AI builds it.
+- **Workflow builder.** Automated workflows from triggers, conditions and actions: route a new idea to the right reviewer, move it forward at 10 likes, send reminders. Or describe the workflow you want and AI builds it.
 - **Notifications.** Contributors can get Teams notifications for comments, likes and status changes. Automations can send custom notifications and scheduled reminders to the people you choose.
-
-## Also included
-Custom forms, tags and mentions, attachments, roles and permissions, user groups, leaderboards, custom branding and a public API.
 
 ## Measure impact
 Dashboards show progress against each goal, with insights and trends on engagement. Set up expected and realized value once, and ROI is tracked automatically. Export to Excel.
@@ -246,7 +243,7 @@ Dashboards show progress against each goal, with insights and trends on engageme
 Add one idea collection, or only its submission form, to a channel as a tab. The personal app gives you full idea management in Teams: ideas, analytics and settings.
 
 ## Regions and languages
-Host in the EU, the US, Canada, the UAE or Saudi Arabia, with AI processing in the same region. SOC 2 Type II audited, with SSO, SCIM and integrations through Microsoft Power Automate and Zapier.
+Host in the EU, the US, Canada, the UAE or Saudi Arabia, with AI processing in the same region. SOC 2 Type II audited, with single sign-on (SSO), SCIM and integrations through Microsoft Power Automate and Zapier.
 
 The interface follows each person's Teams language and is available in 24 languages: Arabic (right-to-left), Chinese (Simplified and Traditional), Czech, Danish, Dutch, English, Finnish, French, French (Canada), German, Greek, Hungarian, Italian, Norwegian, Polish, Portuguese (Brazil), Slovak, Slovenian, Spanish, Swedish, Thai, Turkish and Vietnamese.
 ${NEED}`,
@@ -259,7 +256,7 @@ ${NEED}`,
       ],
       serp: {
         q: 'Search: idea management', webq: 'idea management app for microsoft teams',
-        webTitle: 'Ideanote - Idea Management | Microsoft Marketplace', webSnip: 'Idea management with AI and automation: collect, rate and track employee ideas.',
+        webTitle: 'Ideanote - Idea Management | Microsoft Marketplace', webSnip: 'Idea management software with AI and automation to prioritize employee ideas.',
         aiq: 'Which idea management tools work inside Microsoft Teams?',
         ai: '==Ideanote is idea management software that runs inside Microsoft Teams.== Employees submit ideas to a shared collection, colleagues discuss and rate them against criteria, and managers accept and assign them. AI scores and tags ideas, catches duplicates and shows content in each reader’s language, automations move ideas between phases, and an Impact dashboard reports ROI. Workspaces can be hosted in the EU, US, Canada, UAE or Saudi Arabia, and the interface supports 24 languages including Arabic. It requires a paid Ideanote workspace; a trial is available.',
         aiNote: 'Category and place are in the first sentence, and each later section states plain facts (regions, languages, requirements) that a model can quote. The same sentences should appear on ideanote.io, which assistants can fetch.',
@@ -281,7 +278,7 @@ ${NEED}`,
 <ul>
 <li><b>Name and short description</b> say the category instead of a brand and a slogan. These are the only two fields shown before a click, and they become the web page title and snippet.</li>
 <li><b>The description</b> replaces a 31-item feature list with eight short sections. It opens with use cases in the words people search for, then covers AI, automation and notifications, measuring impact, and regions and languages.</li>
-<li><b>It uses the real allowance.</b> The enforced cap is 4,000 characters. Microsoft’s 500-word rule is on paper a must-fix, but longer listings are live, so the proposal goes past it to carry more of the words people search for.</li>
+<li><b>Length follows the phrases, not the other way round.</b> Across ten categories, longer descriptions do not rank better; the query in the name and exact phrases in the body do. The proposal runs slightly past Microsoft’s 500-word rule, which longer live listings show is not enforced, and every added word carries a phrase customers or searchers use.</li>
 <li><b>The formatting will render in both places.</b> Microsoft asks for Markdown in the app manifest and HTML in Partner Center. Today the Marketplace listing holds Markdown, so its headings, bullets and links show as asterisks and brackets. The proposal comes in both formats.</li>
 <li><b>Three unverified claims are gone:</b> the customer count, “built in collaboration with Microsoft” and the free-plan line.</li>
 <li><b>Five screenshots, one job each:</b> collecting in a channel, a Teams alert on a phone, the pipeline with its results, automations with optional AI, and a fifteen-point feature checklist.</li>
@@ -326,6 +323,9 @@ ${NEED}`,
         { tag: 'Observed', text: '**How the leaders are built.** For “idea management”, the first-placed listing has the phrase as a keyword and three times in its body; the second has it in the short description, keyword and body. For “employee ideas”, all of the top four have the phrase in the short description and none relies on the body. The leaders are short: 145 to 303 words, against 490 for Ideanote today. Four of the top five have a video. The leader names six customers with results.', src: [] },
         { tag: 'Observed', text: '**How the proposal now compares.** “Idea management”: name, short description, keyword and three times in the body, more places than any listing in that result set. “Employee ideas”: short description, keyword, first screenshot and three times in the body. It still trails the leader on ratings (854 against 21), on video, and on having “employee ideas” in the name, which will not fit beside “idea management” in 30 characters.', src: [] },
         { tag: 'Observed', text: '**What the rewrite restored from the original.** A term-by-term comparison showed the proposal had dropped words the current listing may rank for. Restored: mobile, evaluate, prioritize, implement, platform, capture, kanban, funnel, portfolio, agile, translate, insights, trends, integrations, free trial and demo. Added from competitor listings: “best ideas”, “employee engagement” as an exact phrase, “organization” and “natively”. Still dropped: industry names, gamification, custom branding, attachments, mentions and the per-language phrases, which there is no room for within 500 words.', src: [] },
+        { tag: 'Observed', text: '**Longer descriptions do not rank better.** Across ten queries (whiteboard, poll, meeting recording, task management, note taking, survey, project management, time tracking, idea management, employee ideas), taking the top 20 results of each, description length and rank show no consistent relationship: the correlation runs from slightly favoring shorter listings (whiteboard, employee ideas) to slightly favoring longer ones (idea management, project management), and is near zero for poll, task management and note taking. In seven of ten queries the top five are shorter than the rest.', src: [] },
+        { tag: 'Observed', text: '**What does track rank:** the query in the app name, and how often the exact phrase appears in the body. For “poll”, all of the top five have the word in the name against four of the next fifteen; for “whiteboard”, three of five against none of fifteen. Exact-phrase mentions in the body correlate with rank in whiteboard, poll, survey and idea management. Samples are 20 listings per query on one day, so this is a pattern, not proof of cause.', src: [] },
+        { tag: 'Observed', text: '**Customer wording now in the copy.** In first sales calls, buyers describe what they want as an “idea management platform”, “innovation management software”, an “idea portal”, an “idea pipeline” with “stage gates”, a way to “capture”, “evaluate”, “rank” and “prioritize ideas”, “automated workflows”, a “transparent” process where employees “feel heard”, and “single sign-on”. Each phrase now appears once in the description.', src: [] },
         { tag: 'Unknown', text: 'How the search box inside the Teams client ranks results for a given tenant, how many characters of an excerpt it shows, how fields are weighted, and whether a listing update itself affects ranking. We inspected the public Marketplace only.', src: [] },
       ],
     },
