@@ -199,6 +199,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
       warn: [
         'The app name is also what existing users see in their Teams app bar. Check how the longer name truncates before changing it.',
         'Frame 2 shows AI scoring, Similar Idea Detection and translation. All depend on workspace AI switches; capture them in a workspace where they are on.',
+        'Frame 3 promises “your own process”. Capture it with phase names a customer would use, and confirm that phases can be renamed and set per collection.',
         'Frame 4 must be captured in the Teams mobile client, with a real alert that opens the idea.',
         'Frame 5 shows ROI. It is automatic once expected and realized value are set up, so capture a workspace where that setup exists, with sample data.',
         'Four claims rest on confirmation from the Ideanote team, not on the public pages we read: Saudi Arabia hosting, AI scoring, tagging and sentiment analysis, like-threshold automations, and automatic ROI. Make sure the security page and help docs say the same before submitting, because reviewers and buyers will check.',
@@ -216,10 +217,10 @@ Innovation managers, operations leaders and team leads use Ideanote for:
 - **Continuous improvement.** Lean and kaizen programs, cost-saving and frontline ideas.
 - **Innovation management.** From idea generation and brainstorming to open innovation with customers and partners.
 
-## How it works
+## Your process, start to finish
 - **Collect.** Ask a question such as "How can we make onboarding faster?" Colleagues add ideas, comment and vote with likes.
-- **Rate.** Reviewers score ideas against your criteria, and Ideanote calculates a weighted score.
-- **Decide.** Accept or reject ideas in review, then assign the accepted ones to an owner.
+- **Rate.** Reviewers score ideas against your criteria for a weighted score.
+- **Decide.** Set up phases and reviews to match how you work, so every idea gets a decision and an owner.
 
 ## AI, automation and notifications
 - **AI.** AI scores, tags and reads the sentiment of each idea so reviewers start with the best ones. It catches duplicates before they are submitted and shows every idea and comment in the reader's own language. Admins choose which AI features are on.
@@ -233,17 +234,17 @@ Innovation managers, operations leaders and team leads use Ideanote for:
 
 ## In Microsoft Teams
 - **Channel tabs.** Add one idea collection, or only its submission form, to a channel.
-- **Personal app.** Open the whole workspace from the Teams sidebar.
+- **Personal app.** The full workspace runs in Teams: ideas, analytics and settings.
 
 ## Regions and languages
-Host your workspace in the EU, the US, Canada, the UAE or Saudi Arabia, with AI processing in the same region. Ideanote is SOC 2 Type II audited and supports SSO and SCIM.
+Host in the EU, the US, Canada, the UAE or Saudi Arabia, with AI processing in the same region. SOC 2 Type II audited, with SSO and SCIM.
 
 The interface follows each person's Teams language and is available in 24 languages: Arabic (right-to-left), Chinese (Simplified and Traditional), Czech, Danish, Dutch, English, Finnish, French, French (Canada), German, Greek, Hungarian, Italian, Norwegian, Polish, Portuguese (Brazil), Slovak, Slovenian, Spanish, Swedish, Thai, Turkish and Vietnamese.
 ${NEED}`,
       shots: [
         { h: 'Collect employee ideas in the channel your team already uses', kind: 'form', bar: 'Customer Success · Posts · Files · **Ideas**', q: 'How can we make onboarding faster?', fields: ['Self-serve onboarding checklist · 21 likes', 'Record the kickoff call for new admins · 12 likes'], btn: '+ Add your idea', note: 'a question, in a tab', job: 'The place: a clear question and real ideas in a channel tab the team already has.', say: 'Idea management happens inside Teams, in a channel people already open every day.', see: 'The question. It shows what kind of thing belongs here.' },
         { h: 'AI reviews every idea first, so you start with the best ones', kind: 'card', bar: 'Customer Success · **Ideas** · New idea', title: 'Self-serve onboarding checklist', lines: 1, chips: ['*Similar idea found', 'AI score 82', 'See translation'], under: 'Marco (wrote in Spanish, shown in your language): We tried this for enterprise accounts.', note: 'scored, checked for duplicates', job: 'AI saves the reviewer’s time: the idea arrives scored and checked for duplicates, and a colleague’s comment reads in your language.', say: 'You do not have to read everything. AI does the first pass, and language is no barrier to taking part.', see: 'The AI score and the “Similar idea found” label on one idea.' },
-        { h: 'Good ideas move forward without anyone chasing them', kind: 'board', bar: 'Customer Success · **Ideas**', cols: [{ n: 'Discuss', cards: ['', ''] }, { n: 'Rate', cards: [''] }, { n: 'Review', cards: [''] }, { n: 'Act', cards: ['Onboarding checklist · 4.2 · Priya'] }, { n: 'Done', cards: ['', ''] }], note: 'moved at 10 likes by an automation', job: 'The decision: the whole pipeline, with our idea scored, accepted and assigned without manual chasing.', say: 'Nothing stalls. Automations move, assign and remind, so every idea reaches a decision and an owner.', see: 'The one highlighted idea in the Act column, with its score and owner.' },
+        { h: 'Every idea moves through your own process, with an owner', kind: 'board', bar: 'Customer Success · **Ideas**', cols: [{ n: 'Discuss', cards: ['', ''] }, { n: 'Rate', cards: [''] }, { n: 'Review', cards: [''] }, { n: 'Act', cards: ['Onboarding checklist · 4.2 · Priya'] }, { n: 'Done', cards: ['', ''] }], note: 'your stages · moved automatically at 10 likes', job: 'Follow-through: your own stages, with our idea moved forward automatically and owned by a named person.', say: 'Ideas do not disappear after submission. They move through the process you already run, and someone owns each one.', see: 'The one highlighted idea with an owner’s name, then the stage names.' },
         { h: 'Keep the person who submitted the idea informed', kind: 'phones', bar: '', screens: [{ t: 'Activity', items: ['*Your idea was accepted', 'Priya commented on your idea'] }, { t: 'Idea', items: ['*Self-serve onboarding checklist', 'Accepted · Assigned to Priya'] }], job: 'The reply, on a phone: a Teams alert that opens the idea and shows what was decided.', say: 'Contributors hear back in Teams, on the device they actually use.', see: 'The alert “Your idea was accepted”.' },
         { h: 'Show leadership what your ideas delivered', kind: 'stats', bar: 'Ideanote · **Analytics** · Impact', tiles: [['38', 'Ideas'], ['9', 'Completed'], ['$84k', 'Realized value']], hl: 2, rows: ['Goal: faster onboarding · expected $70k · realized $84k · ROI 4.2x', 'Top opportunities by rating and likes'], note: 'the number a sponsor asks for', job: 'The result: ideas, completions and value against a goal, in one dashboard.', say: 'You can prove the program is worth it: results and ROI against a goal, without a spreadsheet.', see: 'Realized value and ROI.' },
       ],
@@ -344,6 +345,7 @@ ${NEED}`,
         { tag: 'Challenge', text: '**Three images.** The note says no frame shows what happens after submission, then keeps three frames. Microsoft allows five and most galleries reviewed use five. The proposal uses all five to follow one idea from question to outcome, ending on mobile.', src: [S.check] },
         { tag: 'Challenge', text: '**Consumer app-store evidence.** The headline result (10 to 20 percent more downloads from new screenshots) comes from a consumer habit tracker. A Teams install usually passes through an admin and needs a paid workspace. The same note cites a developer whose listing changes made no measurable difference at low volume, which is closer to Ideanote’s position.', src: [] },
         { tag: 'Challenge', text: '**“Where could we cut costs?” as the lead example.** It comes from the current listing, not from customers, and can read as austerity to the employees who are asked to contribute. The proposal leads with a question about speed: “How can we make onboarding faster?”', src: [] },
+        { tag: 'Challenge', text: '**“The only fully-featured idea management app in Microsoft Teams.”** Not used. Microsoft treats unverified claims as a must-fix and bars comparisons with other offers, and at least one competitor makes a similar “number one” claim. The provable part is used instead: “The full workspace runs in Teams: ideas, analytics and settings.”', src: [S.valid] },
         { tag: 'Challenge', text: '**What it leaves out.** Search behavior, the 3.5 rating, the admin as an audience, price clarity when most competitors hide pricing, and the fact that the current description makes claims we could not verify.', src: [S.rank] },
         { tag: 'Observed', text: '**What holds up.** Its reading of the galleries: one enlarged object per frame stays legible at store size, and following a single idea across frames tells a story. Its advice not to copy a competitor’s message-to-idea action is right: Ideanote’s documentation describes tabs and notifications, not a message action.', src: [S.mural] },
       ],
@@ -352,6 +354,7 @@ ${NEED}`,
       title: 'What buyers ask, and where the listing answers it',
       html: '<p class="sub" style="margin-bottom:10px">From two pieces of Ideanote research: a Teams product review and an internal reading of sales, onboarding and email conversations. Themes are paraphrased; the excerpts stay internal. The sample was targeted, so it shows what buyers ask, not how many ask it. Its central point: buyers say “works in Teams” and mean a place to work, a way to get updates, or an assumption about sign-in.</p>',
       items: [
+        { tag: 'Observed', text: '**What buyers want from the process.** A reading of customer-side speech in about 100 sales and support meetings. The most common pain is that nothing happens after an idea is submitted: no follow-up, manual routing and tracking, no reply to the submitter, no numbers for leadership. The clearest explicit request, from organizations that already run a program, is that the tool matches their own stages, gates, committees and statuses. Few ask to be handed a ready-made method, and “best practice” is mostly the seller’s phrase. So the third screenshot says “Every idea moves through your own process, with an owner”, and the description section is titled “Your process, start to finish”. Counts are retrieval counts from a keyword search, not demand shares.', src: [] },
         { tag: 'Observed', text: '**Adoption is the reason buyers ask for Teams.** They worry employees will not switch to another platform, and some workforces use little besides Teams on a phone. Answered by the second section, “No new tool for employees to adopt”, and by the mobile screenshot.', src: [S.review] },
         { tag: 'Observed', text: '**“Keep the author informed, whatever the outcome.”** Buyers want contributors to hear back even when an idea is declined. Answered in the first paragraph and by the last screenshot, whose headline uses this wording.', src: [S.review, S.notif] },
         { tag: 'Observed', text: '**“Will the notification actually appear in Teams?”** Buyers ask to see it, so the gallery ends on a real Teams alert. The copy does not promise it replaces email: some people were surprised to get both, and some rely on email.', src: [S.review, S.notif] },
