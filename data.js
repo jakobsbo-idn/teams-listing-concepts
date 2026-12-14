@@ -213,7 +213,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
 Innovation managers, operations leaders and team leads use Ideanote for:
 - **Employee suggestion box.** An always-on digital suggestion box for employee ideas, feedback and engagement, anonymous if you choose.
 - **Innovation challenges.** Idea campaigns, hackathons and crowdsourcing around one question.
-- **Continuous improvement.** Lean and kaizen programs, cost-saving ideas and frontline ideas.
+- **Continuous improvement.** Lean and kaizen programs, cost-saving and frontline ideas.
 - **Innovation management.** From idea generation and brainstorming to open innovation with customers and partners.
 
 ## How it works
@@ -222,14 +222,14 @@ Innovation managers, operations leaders and team leads use Ideanote for:
 - **Decide.** Accept or reject ideas in review, then assign the accepted ones to an owner.
 
 ## AI, automation and notifications
-- **AI.** AI scores and tags ideas, analyzes sentiment, flags similar ideas before a duplicate is submitted, and translates ideas and comments into each reader's language. Admins choose which AI features are on.
-- **Automations.** Move an idea to review when it reaches 10 likes, update status and send scheduled reminders. Describe the workflow you want and AI builds it.
+- **AI.** AI scores, tags and reads the sentiment of each idea so reviewers start with the best ones. It catches duplicates before they are submitted and shows every idea and comment in the reader's own language. Admins choose which AI features are on.
+- **Automations.** No manual chasing: move an idea to review at 10 likes, update status, send scheduled reminders. Describe a workflow and AI builds it.
 - **Notifications.** Contributors can get a Teams notification when their idea gets a comment, a like or a new status. Automations can notify reviewers about new ideas.
 
 ## Measure impact
-- **Impact dashboard.** See ideas by phase, completed ideas by goal, and top opportunities by rating and likes.
+- **Impact dashboard.** Show progress against each goal: ideas by phase, completed ideas and top opportunities.
 - **ROI.** Set up expected and realized value once, and ROI is tracked automatically from then on.
-- **Engagement.** See who takes part in each collection, and export the data to Excel.
+- **Engagement.** See who takes part, and export the data to Excel.
 
 ## In Microsoft Teams
 - **Channel tabs.** Add one idea collection, or only its submission form, to a channel.
@@ -242,16 +242,16 @@ The interface follows each person's Teams language and is available in 24 langua
 ${NEED}`,
       shots: [
         { h: 'Collect employee ideas in the channel your team already uses', kind: 'form', bar: 'Customer Success · Posts · Files · **Ideas**', q: 'How can we make onboarding faster?', fields: ['Self-serve onboarding checklist · 21 likes', 'Record the kickoff call for new admins · 12 likes'], btn: '+ Add your idea', note: 'a question, in a tab', job: 'The place: a clear question and real ideas in a channel tab the team already has.', say: 'Idea management happens inside Teams, in a channel people already open every day.', see: 'The question. It shows what kind of thing belongs here.' },
-        { h: 'AI scores ideas, spots duplicates and translates for everyone', kind: 'card', bar: 'Customer Success · **Ideas** · New idea', title: 'Self-serve onboarding checklist', lines: 1, chips: ['*Similar idea found', 'AI score 82', 'See translation'], under: 'Marco: Lo probamos con cuentas enterprise. · Translated: We tried this for enterprise accounts.', note: 'AI at work', job: 'AI: the idea is scored, a duplicate is caught before it is submitted, and a comment in another language is readable.', say: 'AI does useful, specific work here: a first score, fewer duplicates, and no language barrier between colleagues.', see: 'The “Similar idea found” label on the idea.' },
-        { h: 'Rate, decide and let automations move ideas forward', kind: 'board', bar: 'Customer Success · **Ideas**', cols: [{ n: 'Discuss', cards: ['', ''] }, { n: 'Rate', cards: [''] }, { n: 'Review', cards: [''] }, { n: 'Act', cards: ['Onboarding checklist · 4.2 · Priya'] }, { n: 'Done', cards: ['', ''] }], note: 'moved at 10 likes by an automation', job: 'The decision: the whole pipeline, with our idea scored, accepted and assigned without manual chasing.', say: 'Every idea ends in a decision and an owner, and automations do the moving and reminding.', see: 'The one highlighted idea in the Act column, with its score and owner.' },
+        { h: 'AI reviews every idea first, so you start with the best ones', kind: 'card', bar: 'Customer Success · **Ideas** · New idea', title: 'Self-serve onboarding checklist', lines: 1, chips: ['*Similar idea found', 'AI score 82', 'See translation'], under: 'Marco (wrote in Spanish, shown in your language): We tried this for enterprise accounts.', note: 'scored, checked for duplicates', job: 'AI saves the reviewer’s time: the idea arrives scored and checked for duplicates, and a colleague’s comment reads in your language.', say: 'You do not have to read everything. AI does the first pass, and language is no barrier to taking part.', see: 'The AI score and the “Similar idea found” label on one idea.' },
+        { h: 'Good ideas move forward without anyone chasing them', kind: 'board', bar: 'Customer Success · **Ideas**', cols: [{ n: 'Discuss', cards: ['', ''] }, { n: 'Rate', cards: [''] }, { n: 'Review', cards: [''] }, { n: 'Act', cards: ['Onboarding checklist · 4.2 · Priya'] }, { n: 'Done', cards: ['', ''] }], note: 'moved at 10 likes by an automation', job: 'The decision: the whole pipeline, with our idea scored, accepted and assigned without manual chasing.', say: 'Nothing stalls. Automations move, assign and remind, so every idea reaches a decision and an owner.', see: 'The one highlighted idea in the Act column, with its score and owner.' },
         { h: 'Keep the person who submitted the idea informed', kind: 'phones', bar: '', screens: [{ t: 'Activity', items: ['*Your idea was accepted', 'Priya commented on your idea'] }, { t: 'Idea', items: ['*Self-serve onboarding checklist', 'Accepted · Assigned to Priya'] }], job: 'The reply, on a phone: a Teams alert that opens the idea and shows what was decided.', say: 'Contributors hear back in Teams, on the device they actually use.', see: 'The alert “Your idea was accepted”.' },
-        { h: 'Measure the impact of every idea', kind: 'stats', bar: 'Ideanote · **Analytics** · Impact', tiles: [['38', 'Ideas'], ['9', 'Completed'], ['$84k', 'Realized value']], hl: 2, rows: ['Goal: faster onboarding · expected $70k · realized $84k · ROI 4.2x', 'Top opportunities by rating and likes'], note: 'the number a sponsor asks for', job: 'The result: ideas, completions and value against a goal, in one dashboard.', say: 'The program produces results a sponsor can report, tied to a goal.', see: 'Realized value.' },
+        { h: 'Show leadership what your ideas delivered', kind: 'stats', bar: 'Ideanote · **Analytics** · Impact', tiles: [['38', 'Ideas'], ['9', 'Completed'], ['$84k', 'Realized value']], hl: 2, rows: ['Goal: faster onboarding · expected $70k · realized $84k · ROI 4.2x', 'Top opportunities by rating and likes'], note: 'the number a sponsor asks for', job: 'The result: ideas, completions and value against a goal, in one dashboard.', say: 'You can prove the program is worth it: results and ROI against a goal, without a spreadsheet.', see: 'Realized value and ROI.' },
       ],
       serp: {
         q: 'Search: idea management', webq: 'idea management app for microsoft teams',
         webTitle: 'Ideanote Idea Management | Microsoft Marketplace', webSnip: 'Idea management software with AI and automation: collect, rate and track ideas.',
         aiq: 'Which idea management tools work inside Microsoft Teams?',
-        ai: '==Ideanote is idea management software that runs inside Microsoft Teams.== Employees submit ideas to a shared collection, colleagues discuss and rate them against criteria, and managers accept and assign them. AI scores, tags and translates ideas and detects duplicates, automations move ideas between phases, and an Impact dashboard reports ROI. Workspaces can be hosted in the EU, US, Canada, UAE or Saudi Arabia, and the interface supports 24 languages including Arabic. It requires a paid Ideanote workspace; a trial is available.',
+        ai: '==Ideanote is idea management software that runs inside Microsoft Teams.== Employees submit ideas to a shared collection, colleagues discuss and rate them against criteria, and managers accept and assign them. AI scores and tags ideas, catches duplicates and shows content in each reader’s language, automations move ideas between phases, and an Impact dashboard reports ROI. Workspaces can be hosted in the EU, US, Canada, UAE or Saudi Arabia, and the interface supports 24 languages including Arabic. It requires a paid Ideanote workspace; a trial is available.',
         aiNote: 'Category and place are in the first sentence, and each later section states plain facts (regions, languages, requirements) that a model can quote. The same sentences should appear on ideanote.io, which assistants can fetch.',
       },
     },
