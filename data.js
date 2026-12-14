@@ -36,8 +36,8 @@ const S = {
 const NEED = `
 ## What you need
 - An Ideanote workspace: a paid subscription priced by number of users. [Start a free trial or book a demo](https://ideanote.io/pricing).
-- Adding the app alone signs nobody in: a workspace Owner connects your Microsoft 365 tenant once, and your Teams admin may need to approve it.
-- Colleagues then sign in with their Microsoft work account. No import or invitation needed.
+- A workspace Owner connects your Microsoft 365 tenant once; your Teams admin may need to approve the app.
+- Colleagues sign in with their Microsoft work account, with no import or invitation.
 
 Notifications are personal; posting to a channel requires Power Automate.
 
@@ -188,7 +188,8 @@ This app may contain AI-generated content. If you have any objections or feedbac
       trade: [
         'It leads with a process, not a feeling. The emotional hook, that contributors hear back, sits in the third sentence and the second screenshot.',
         'Existing users will see a longer name on their app. “Idea Management” is neutral enough to fit a suggestion box, a challenge or an improvement program, which matters because customers have asked for the app name to match their own program.',
-        'It is longer than Microsoft’s guidance. The validation guidelines list “exceed 500 words” as a must-fix, but a listing of 547 words updated last month is live, so the rule is not enforced consistently. The cap that holds is 4,000 characters of text. If a reviewer objects, the industry list and the workflow-builder examples are the first to cut.',
+        'It is longer than Microsoft’s guidance and uses the whole 4,000-character manifest allowance. The guidelines list “exceed 500 words” as a must-fix; a 547-word listing is live, and this one is about 555. If a reviewer objects, cut the synonym phrases and the language list first.',
+        'Several sentences are written for the store’s literal search (idea hub, idea portal, idea box, employee voice, idea tracking). They read as lists. That is a deliberate trade of polish for coverage.',
         'The short description carries “idea management software”, “AI and automation”, “prioritize” and “employee ideas” in 77 characters. It no longer lists the collect, rate and track steps; those are in the body.',
         'Use cases are named in the words people search for, one mention each. That gets the listing into those result sets; it does not by itself win them.',
         'Wording cannot close the ratings gap: the current leader has 854 ratings against 21.',
@@ -207,6 +208,8 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'Frame 5 has fifteen rows. At store size the text will be small; the check marks carry the message, the labels may not be readable.',
         '“AI and Copilot MCP” is included at your request. We did not verify what it covers; confirm the wording before capture.',
         'Four claims rest on confirmation from the Ideanote team, not on the public pages we read: Saudi Arabia hosting, AI scoring, tagging and sentiment analysis, like-threshold automations, and automatic ROI. Make sure the security page and help docs say the same before submitting, because reviewers and buyers will check.',
+        '“GDPR compliant” follows the wording on ideanote.io. The security page is more careful (“maps its privacy program to GDPR requirements”). Use the phrase your legal team accepts.',
+        '“Easy-to-use” is a claim a reviewer could ask to be supported. Competitors use it freely.',
         'The description names IKEA, Toyota, Thoughtworks and Veeam, whose logos are on ideanote.io. Confirm each has agreed to be named in a store listing, or remove the line.',
         '“Free trial” and “book a demo” are in the copy because five competitor listings use “free trial”. Confirm the trial is free of charge.',
         'There is no video yet. Microsoft recommends one, and the large listings we checked all have one.',
@@ -214,36 +217,36 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'Microsoft’s Teams guidance suggests around 1,000 characters for the long description; Partner Center says most users read 300 to 500 words. This one follows the second.',
       ],
       fine: ['Supplied in both formats Microsoft asks for: Markdown for the manifest and HTML for Partner Center, using only documented tags. Both are below the preview.', 'States the account requirement, admin approval, limitations, a help link and a security link, as validation requires. First mention reads “Microsoft Teams”.', 'Five screenshots, one of them mobile, each with a caption. The first sentence and the language list satisfy the audience and language-dependency rules.'],
-      long: `Ideanote is idea management software that runs natively inside Microsoft Teams. Capture employee ideas in the channels your people already use, on desktop or mobile, then discuss, evaluate and prioritize ideas so the best ideas get implemented. Ideas stop disappearing after they are submitted: each one gets a decision, and its author hears back.
+      long: `Ideanote is easy-to-use idea management software that runs natively inside Microsoft Teams. Capture employee ideas in channels your people already use, on desktop or mobile, then discuss, evaluate and prioritize ideas so the best ideas get implemented. Ideas stop disappearing after they are submitted: each one gets a decision, and its author hears back.
 
-Teams at IKEA, Toyota, Thoughtworks and Veeam use Ideanote, in manufacturing, healthcare, retail, financial services and the public sector.
+Teams at IKEA, Toyota, Thoughtworks and Veeam use Ideanote, from one team to the whole enterprise.
 
 ## Use cases
-Innovation managers, operations leaders and team leads manage employee ideas with Ideanote:
-- **Idea management.** One idea management platform and idea portal to collect, develop, evaluate and track employee ideas across your organization.
-- **Employee suggestion box.** A digital suggestion box for employee feedback and employee engagement, so people feel heard, anonymous if you choose.
-- **Innovation challenges.** Idea campaigns, hackathons, brainstorming, ideation and crowdsourcing around one question.
-- **Continuous improvement.** Lean, agile and kaizen programs, cost-saving and frontline ideas.
-- **Innovation management.** Innovation management software with an idea pipeline, stage gates and a portfolio, plus open innovation with customers and partners.
+Innovation managers, operations leaders and team leads manage ideas with Ideanote:
+- **Idea management.** One idea management platform, idea hub and idea portal to collect, develop, shortlist and track employee ideas across your organization.
+- **Employee suggestion box.** A digital suggestion box or idea box for employee feedback, employee voice and employee engagement, so people feel heard, anonymous if you choose.
+- **Innovation challenges.** Idea campaigns, idea challenges, hackathons, brainstorming, ideation and crowdsourcing around one question.
+- **Continuous improvement.** Lean, agile and kaizen programs, cost-saving and frontline ideas for more efficiency.
+- **Innovation management.** Innovation management software with an idea pipeline, stage gates, a portfolio and trend management, plus intrapreneurship and open innovation with customers and partners.
 
-## Your process, start to finish
-- **Collect.** Ask a question such as "How can we make onboarding faster?" Colleagues submit ideas, comment and vote with likes.
+## Managing ideas your way, start to finish
+- **Collect.** Ask a question in a customizable form. Colleagues submit and share ideas, comment and vote with likes.
 - **Rate.** Reviewers score and rank ideas against your criteria.
-- **Decide.** Phases and reviews on a kanban board that match how you work, transparent to everyone, with an owner for every idea.
+- **Decide.** Phases and reviews on a kanban board that match how you work, transparent, with idea tracking and an owner for every idea.
 
 ## AI, automation and notifications
-- **AI, when you want it.** Optional AI scores and tags each idea, catches duplicates and translates ideas into each reader's language. Admins switch each AI feature on or off.
-- **Workflow builder.** Automated workflows from triggers, conditions and actions: route a new idea to the right reviewer, move it forward at 10 likes, send reminders. Or describe the workflow you want and AI builds it.
-- **Notifications.** Contributors can get Teams notifications for comments, likes and status changes. Automations can send custom notifications and scheduled reminders to the people you choose.
+- **AI, when you want it.** Optional AI scores and tags each idea, catches duplicates and translates ideas into each reader's language. Admins control each AI feature.
+- **Workflow builder.** Automated workflows from triggers, conditions and actions: route a new idea to the right reviewer, move it forward at 10 likes, send reminders.
+- **Notifications.** Contributors can get real-time Teams notifications for comments, likes and status changes. Automations can send custom notifications and scheduled reminders.
 
 ## Measure impact
-Dashboards show progress against each goal, with insights and trends on engagement. Set up expected and realized value once, and ROI is tracked automatically. Export to Excel.
+Reports and dashboards show progress against each goal, with insights, trends and leaderboards on engagement. Set up expected and realized value once, and ROI is tracked automatically.
 
 ## In Microsoft Teams
-Add one idea collection, or only its submission form, to a channel as a tab. The personal app gives you full idea management in Teams: ideas, analytics and settings.
+Add one idea collection, or only its submission form, to a channel as a tab. The personal app gives you full idea management in Teams: ideas, analytics and settings. No new tool to learn, which makes adoption easy.
 
-## Regions and languages
-Host in the EU, the US, Canada, the UAE or Saudi Arabia, with AI processing in the same region. SOC 2 Type II audited, with single sign-on (SSO), SCIM and integrations through Microsoft Power Automate and Zapier.
+## Enterprise, privacy and languages
+Secure and enterprise-ready: SOC 2 Type II audited and GDPR compliant, with data residency in the EU, the US, Canada, the UAE or Saudi Arabia and AI processing in the same region. Single sign-on (SSO), SCIM, roles and permissions, and integrations through Microsoft Power Automate and Zapier.
 
 The interface follows each person's Teams language and is available in 24 languages: Arabic (right-to-left), Chinese (Simplified and Traditional), Czech, Danish, Dutch, English, Finnish, French, French (Canada), German, Greek, Hungarian, Italian, Norwegian, Polish, Portuguese (Brazil), Slovak, Slovenian, Spanish, Swedish, Thai, Turkish and Vietnamese.
 ${NEED}`,
@@ -326,6 +329,9 @@ ${NEED}`,
         { tag: 'Observed', text: '**Longer descriptions do not rank better.** Across ten queries (whiteboard, poll, meeting recording, task management, note taking, survey, project management, time tracking, idea management, employee ideas), taking the top 20 results of each, description length and rank show no consistent relationship: the correlation runs from slightly favoring shorter listings (whiteboard, employee ideas) to slightly favoring longer ones (idea management, project management), and is near zero for poll, task management and note taking. In seven of ten queries the top five are shorter than the rest.', src: [] },
         { tag: 'Observed', text: '**What does track rank:** the query in the app name, and how often the exact phrase appears in the body. For “poll”, all of the top five have the word in the name against four of the next fifteen; for “whiteboard”, three of five against none of fifteen. Exact-phrase mentions in the body correlate with rank in whiteboard, poll, survey and idea management. Samples are 20 listings per query on one day, so this is a pattern, not proof of cause.', src: [] },
         { tag: 'Observed', text: '**Customer wording now in the copy.** In first sales calls, buyers describe what they want as an “idea management platform”, “innovation management software”, an “idea portal”, an “idea pipeline” with “stage gates”, a way to “capture”, “evaluate”, “rank” and “prioritize ideas”, “automated workflows”, a “transparent” process where employees “feel heard”, and “single sign-on”. Each phrase now appears once in the description.', src: [] },
+        { tag: 'Observed', text: '**Marketplace search is literal, not semantic.** “Staff proposals” and “suggestion scheme” return nothing, and “gather proposals from staff” returns apps with “Gather” in the name. Word forms are treated separately: “manage ideas” returns 28 apps, “managing ideas” 11 and “ideas management” 40. So a synonym only counts if the exact words are in the listing. Search inside the Teams client was not tested and may differ.', src: [] },
+        { tag: 'Observed', text: '**Small result sets a single mention can enter.** Idea tracking (1 app), idea hub (1), innovation hub (1), idea box (2), idea board (2), idea portal (2), suggestion system (2), idea challenge (3), innovation challenge (3), trend management (4, none of them idea tools), hackathon (1), kaizen (2), and intrapreneurship (none). The description now contains idea hub, idea portal, idea box, idea tracking, idea challenges, trend management, intrapreneurship and employee voice.', src: [] },
+        { tag: 'Observed', text: '**Words most competitor listings use that the proposal lacked:** customizable, share, efficiency, adoption, shortlist, easy, voting, reports, real-time, secure, leaderboards and enterprise. All are now in. Left out on purpose: “empower”, “culture”, “gamification” and “points”, which are either filler or describe features Ideanote does not have.', src: [] },
         { tag: 'Unknown', text: 'How the search box inside the Teams client ranks results for a given tenant, how many characters of an excerpt it shows, how fields are weighted, and whether a listing update itself affects ranking. We inspected the public Marketplace only.', src: [] },
       ],
     },
@@ -346,6 +352,10 @@ ${NEED}`,
 <tr><td>brainstorming</td><td>37</td><td>34th</td><td>Conceptboard</td></tr>
 <tr><td>suggestion box</td><td>5</td><td>Absent</td><td>Suggestion Ox</td></tr>
 <tr><td>employee suggestion box</td><td>312</td><td>Not in first 60</td><td>Suggestion Ox</td></tr>
+<tr><td>manage ideas, managing ideas</td><td>Not checked</td><td>Use-case intro and section heading, as two literal forms</td></tr>
+<tr><td>idea hub, idea portal, idea box, idea tracking</td><td>Absent</td><td>Use cases and process, one mention each</td></tr>
+<tr><td>trend management, intrapreneurship, employee voice</td><td>Absent</td><td>Use cases</td></tr>
+<tr><td>enterprise, GDPR, data residency</td><td>4th for “enterprise idea management”</td><td>Enterprise, privacy and languages section</td></tr>
 <tr><td>idea voting</td><td>6</td><td>Absent</td><td>Ideawake</td></tr>
 <tr><td>crowdsourcing</td><td>7</td><td>Absent</td><td>IdeaScale</td></tr>
 <tr><td>employee engagement</td><td>201</td><td>Not in first 60</td><td>Workday Peakon Employee Voice</td></tr></table>

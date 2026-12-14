@@ -63,7 +63,7 @@ function autoWarn(c) {
   if (c.short.length > L.short) w.push('Short description exceeds 80 characters.');
   if (/\bapp\b/i.test(c.short)) w.push('Short description uses the word “app” (Microsoft: good to fix).');
   if (c.short.toLowerCase().includes('ideanote')) w.push('Short description repeats the app name.');
-  if (p.length > L.long) w.push('Long description exceeds 4,000 characters.');
+  if (toMd(c.long).length > L.long) w.push('The Markdown version exceeds the 4,000-character manifest limit.');
   if (words(p) > L.words) w.push('Long description exceeds 500 words. Microsoft lists that as a must-fix, but longer listings are live; the cap that holds is 4,000 characters.');
   if (p.includes(c.short)) w.push('Short description is repeated inside the long description.');
   return w;
@@ -78,7 +78,7 @@ function render() {
     <div class="gal">${c.shots.map((s, i) => `<button data-shot="${i}" aria-label="Enlarge screenshot ${i + 1}">${wf(s)}</button>`).join('')}</div>
     <div class="st-body"><div class="desc${open ? '' : ' clamp'}">${md(c.long, c.raw)}</div><button class="more" id="more">${open ? 'Show less' : 'Read the full description'}</button></div>
     <div class="st-foot">${c.foot.map(([a, b]) => `<div><b>${esc(a)}</b>${esc(b)}</div>`).join('')}</div></div>
-    <div class="under"><h3>How the ${c.shots.length} screenshots work together</h3><ol class="order">${c.shots.map((s) => `<li>${esc(s.job)}</li>`).join('')}</ol><p class="note">Select a sketch to enlarge it and see what it should communicate.</p></div>${c.raw ? '' : `<details class="html"><summary>Copy-ready description, in both formats</summary><p class="note">The description lives in two places that must say the same thing. The app manifest takes Markdown and is what people see inside Teams. The Partner Center listing takes HTML and is what Microsoft Marketplace shows on the web. Partner Center has no preview.</p><h3>Markdown for the app manifest · ${toMd(c.long).length.toLocaleString('en-US')} characters</h3><button data-copy="mdsrc">Copy Markdown</button><pre id="mdsrc">${esc(toMd(c.long))}</pre><h3>HTML for Partner Center · ${toHtml(c.long).length.toLocaleString('en-US')} characters including tags</h3><button data-copy="htmlsrc">Copy HTML</button><pre id="htmlsrc">${esc(toHtml(c.long))}</pre></details>`}`;
+    <div class="under"><h3>How the ${c.shots.length} screenshots work together</h3><ol class="order">${c.shots.map((s) => `<li>${esc(s.job)}</li>`).join('')}</ol><p class="note">Select a sketch to enlarge it and see what it should communicate.</p></div>${c.raw ? '' : `<details class="html"><summary>Copy-ready description, in both formats</summary><p class="note">The description lives in two places that must say the same thing. The app manifest takes Markdown and is what people see inside Teams. The Partner Center listing takes HTML and is what Microsoft Marketplace shows on the web. Partner Center has no preview.</p><h3>Markdown for the app manifest · ${toMd(c.long).length.toLocaleString('en-US')} characters</h3><button data-copy="mdsrc">Copy Markdown</button><pre id="mdsrc">${esc(toMd(c.long))}</pre><h3>HTML for Partner Center · ${toHtml(c.long).length.toLocaleString('en-US')} characters including tags (tags do not appear to count toward the limit)</h3><button data-copy="htmlsrc">Copy HTML</button><pre id="htmlsrc">${esc(toHtml(c.long))}</pre></details>`}`;
   const warns = [...autoWarn(c), ...(c.warn || [])];
   $('#side').innerHTML = `
     <div class="block"><h3>${esc(c.kicker)}</h3><p class="hyp">${esc(c.hyp)}</p></div>
