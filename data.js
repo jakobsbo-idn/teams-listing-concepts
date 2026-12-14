@@ -22,6 +22,10 @@ const S = {
   price: ['ideanote.io: pricing', 'https://ideanote.io/pricing'],
   sec: ['ideanote.io: security', 'https://ideanote.io/security'],
   gone: ['Microsoft Q&A: Employee Ideas app disappeared', MS + 'answers/questions/4418761/employee-ideas-app-disappeared'],
+  review: ['Ideanote Teams product review', 'https://ideanote-teams-review-2026.ideanote-9275.chatgpt.site/'],
+  notif: ['Ideanote help: notifications', 'https://ideanote.io/help/notifications'],
+  custom: ['Ideanote help: custom notifications', 'https://ideanote.io/help/custom-notifications'],
+  pa: ['ideanote.io: Power Automate', 'https://ideanote.io/feature/microsoft-power-automate'],
   mural: ['Microsoft: Mural on Teams', 'https://www.microsoft.com/en-us/microsoft-365/blog/2023/04/10/4-ways-isvs-like-mural-increase-revenue-and-retain-customers-on-microsoft-teams/'],
   usage: ['Partner Center: Teams apps usage', MS + 'partner-center/insights/teams-apps-usage'],
 };
@@ -29,17 +33,17 @@ const S = {
 const NEED = `
 ## What you need
 - An Ideanote workspace. Ideanote is a paid subscription priced by number of users, and you can [request a trial workspace](https://ideanote.io/pricing).
-- A workspace Owner connects Ideanote to your Microsoft 365 tenant once. Your Teams admin may need to approve the app first.
+- Adding the app does not sign anyone in by itself. A workspace Owner connects Ideanote to your Microsoft 365 tenant once, and your Teams admin may need to approve the app first.
 - After that, colleagues sign in with their Microsoft work account. No invitations needed.
 
-Ideanote works in Teams on desktop and mobile. Activity notifications go to individuals in Teams and are not posted to channels.
+Ideanote works in Teams on desktop and mobile. Built-in notifications go to individuals, according to each person's settings. Posting updates to a channel requires a Power Automate flow.
 
 ## Help
 [Set up Ideanote in Microsoft Teams](https://ideanote.io/help/integrations-microsoft-teams-overview) · [Contact support](https://help.ideanote.io)`;
 
 const ALL_WARN = [
   'The app name is also what existing users see in their Teams app bar. Check how a longer name truncates before changing it.',
-  'None of the four frames is a mobile view. Microsoft suggests one (good to fix); a fifth slot is free.',
+  'None of the four frames is a mobile view. Buyers say a phone can be the main work device, and Microsoft suggests a mobile screenshot (good to fix). Use the free fifth slot for it.',
 ];
 const ALL_FINE = ['States the account requirement, admin approval, a limitation and a help link, as validation requires. First mention reads “Microsoft Teams”.'];
 const RATING = '3.5 out of 5 · 21 ratings';
@@ -181,6 +185,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'Widest reach, least qualified. Searchers may expect a free form or a low-cost HR add-on; Ideanote needs a paid workspace and an Owner to connect it.',
         'A mismatch could add poor ratings to a 3.5 average. The description states price model and setup early to filter.',
         '“Suggestion box” undersells rating, automation and analytics. Buyers running a formal program may pass.',
+        'Suggestion-box competitors post to channels and answer through a bot. Ideanote notifies individuals, and channel posts need Power Automate, so this audience may find it missing something they expect.',
       ],
       metaNote: 'Marketplace listings carry three keywords. The rest of the vocabulary sits naturally in the description.',
       kw: ['suggestion box', 'employee ideas', 'idea management'],
@@ -196,7 +201,7 @@ Someone suggests a fix in a thread on Monday. By Thursday it has scrolled out of
 ## What your team can do
 - **Ask a question.** Add an idea collection to a channel as a tab. Give it a prompt such as "What slows us down every week?"
 - **Suggest and discuss.** Colleagues submit ideas from the tab, then comment on and like each other's suggestions. A collection can also accept anonymous ideas.
-- **Close the loop.** Move each idea through phases, from discussion to review to done. People get a Teams notification when their idea receives a comment, a like or a new status.
+- **Close the loop.** Move each idea through phases, from discussion to review to done. People can get a Teams notification when their idea receives a comment, a like or a new status.
 
 ## Who it's for
 Team leads, HR and operations managers who want more than a form or a mailbox: a suggestion box where employees can see what became of their idea.
@@ -249,7 +254,7 @@ ${NEED}`,
 ## Why run it in Teams
 - Colleagues sign in with their Microsoft work account, so there is no new password and no invitation to wait for.
 - Each team can keep its own collection in a channel tab, while the personal app shows every collection, idea and report you have access to.
-- People get a Teams notification when their idea receives a comment, a like or a new status.
+- People can get a Teams notification when their idea receives a comment, a like or a new status. Automations can also alert reviewers when a new idea arrives, or send a reminder on a schedule.
 
 ## Who it's for
 Innovation managers, operations leaders and team leads who need a repeatable way to handle employee ideas, for one department or a whole company. Organizations use Ideanote as a digital suggestion box, for innovation challenges, and for continuous improvement and kaizen programs.
@@ -297,7 +302,7 @@ Run a challenge for one campaign, or keep a collection open all year for continu
 
 ## What you get
 - **Structured participation.** Every idea follows the same phases: discussion, rating, review, action and done. Reviewers score ideas against shared criteria, so decisions are comparable and easy to explain.
-- **Implementation, not just ideas.** Accepted ideas are assigned to people. Contributors get a Teams notification when their idea changes status, so they see that taking part leads somewhere.
+- **Implementation, not just ideas.** Accepted ideas are assigned to people. Contributors can get a Teams notification when their idea changes status, so they see that taking part leads somewhere. Automations can remind reviewers on a schedule.
 - **Measured impact.** Analytics report engagement and impact, including the expected and realized value of implemented ideas. Export the numbers to Excel for your own reporting.
 
 ## Who it's for
@@ -397,6 +402,18 @@ ${NEED}`,
       ],
     },
     {
+      title: 'What buyers ask, and where each listing answers it',
+      html: '<p class="sub" style="margin-bottom:10px">From Ideanote’s Teams product review, which paraphrases questions raised in sales, onboarding and email conversations. Its central point: buyers say “works in Teams” and mean different things, so a listing has to say exactly what works.</p>',
+      items: [
+        { tag: 'Observed', text: '**“How will the author know what happened?”** The strongest customer support for concept A’s fourth frame and for the “close the loop” benefit. Every concept ends its screenshot story on an outcome the contributor can see.', src: [S.review, S.notif] },
+        { tag: 'Observed', text: '**“Does installing the app also sign everyone in?”** No. “What you need” now says so in its own words, then gives the three steps: admin approval, an Owner connecting the tenant, sign-in with a work account.', src: [S.review, S.help] },
+        { tag: 'Observed', text: '**“Can people contribute from the channel they already use?”** and from a phone. Every concept opens on a channel tab. None yet shows mobile, which is the case for a fifth screenshot.', src: [S.review] },
+        { tag: 'Observed', text: '**“Can I notify one person?” and “Could we publish a roundup for the whole channel?”** Two different needs. Built-in alerts are personal and follow each person’s settings; automations can alert chosen people on a new idea or a schedule; a channel post needs Power Automate. The copy now states all three and no longer says channel posts are impossible.', src: [S.review, S.custom, S.pa] },
+        { tag: 'Observed', text: '**Likely gaps the listings must not imply:** turning a Teams message into an idea, voting on a card inside a conversation, a meeting-stage experience and a chat bot. Several competitors show these in their galleries. None of the three concepts promises them.', src: [S.review] },
+        { tag: 'Hypothesis', text: 'Naming a limitation plainly should reduce mismatched installs and the poor ratings that follow, at some cost in conversion. This matters most for concept A, where competitors lead with channel posts.', src: [] },
+      ],
+    },
+    {
       title: 'Web search and AI assistants',
       items: [
         { tag: 'Observed', text: 'The Marketplace listing returned an access challenge (HTTP 403) to plain, non-browser requests. Its robots.txt does not block product pages or name any AI crawler. Search engines do index the page.', src: [S.robots, S.list] },
@@ -423,10 +440,10 @@ ${NEED}`,
       title: 'Product facts the copy relies on',
       items: [
         { tag: 'Documented', text: 'Inside Teams: a personal app with the workspace; channel tabs for a specific idea collection, all collections, all ideas, idea creation, analytics or the feed; sign-in with a Microsoft work account without an invitation once the tenant is connected; desktop and mobile.', src: [S.help, S.tab] },
-        { tag: 'Documented', text: 'Teams notifications are personal activity notifications for comments, replies, likes, status changes and phase changes. They are not posted to channels.', src: [S.help] },
+        { tag: 'Documented', text: 'Built-in Teams notifications are personal activity alerts for comments, replies, likes, status changes and phase changes, delivered according to each person’s settings. Automations can send a notification to chosen people on a new idea, on a schedule or on demand. Posting to a channel goes through Power Automate.', src: [S.notif, S.custom, S.pa] },
         { tag: 'Documented', text: 'Setup needs an existing Ideanote workspace, connected by an Owner, once per Microsoft tenant. Pricing is one plan priced by number of users, with a trial workspace on request.', src: [S.help, S.price] },
         { tag: 'Documented', text: 'In the product: collections around a question, custom forms, optional or full anonymity per collection, comments and likes, rating against weighted criteria, review with accept or reject, assignment, analytics for engagement and impact, Excel export, Similar Idea Detection.', src: [S.help] },
-        { tag: 'Unknown', text: 'Left out because we could not verify them: a customer count, a free plan, a trial length, a message action or meeting integration, channel posts, points or badges, and any certification beyond the SOC 2 Type II stated on the security page.', src: [S.sec] },
+        { tag: 'Unknown', text: 'Left out because we could not verify them: a customer count, a free plan, a trial length, a message action or meeting integration, a built-in channel post, points or badges, and any certification beyond the SOC 2 Type II stated on the security page.', src: [S.sec] },
       ],
     },
   ],
