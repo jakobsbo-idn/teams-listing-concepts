@@ -184,9 +184,9 @@ This app may contain AI-generated content. If you have any objections or feedbac
       audience: 'Innovation managers, operations leaders and team leads who have decided they need a process for employee ideas and are comparing options. Their IT admin reads the same page before approving it.',
       intent: 'Target: **first place for “idea management”**, where Ideanote is 4th of 22 today. Also “idea management software” (15th), “employee ideas” (9th) and “suggestion box” (absent), while holding “innovation challenges” (1st) and “innovation management” (3rd).',
       trade: [
-        'It leads with a process, not a feeling. The emotional hook, that contributors hear back, sits in the third sentence and the second screenshot.',
+        'It leads with the category, then the pain: ideas get lost after submission. The same promise returns in the second screenshot.',
         'Existing users will see a longer name on their app. “Idea Management” is neutral enough to fit a suggestion box, a challenge or an improvement program, which matters because customers have asked for the app name to match their own program.',
-        'It is longer than Microsoft’s guidance and uses the whole 4,000-character manifest allowance. The guidelines list “exceed 500 words” as a must-fix; a 547-word listing is live, and this one is about 555. If a reviewer objects, cut the synonym phrases and the language list first.',
+        'It is longer than Microsoft’s guidance and uses the whole 4,000-character manifest allowance. The guidelines list “exceed 500 words” as a must-fix; a 547-word listing is live, and this one is about 550. If a reviewer objects, cutting the 24 language names to six brings it close to 500.',
         'Several sentences are written for the store’s literal search (idea hub, idea portal, idea box, employee voice, idea tracking). They read as lists. That is a deliberate trade of polish for coverage.',
         'The short description carries “idea management software”, “AI and automation”, “prioritize” and “employee ideas” in 77 characters. It no longer lists the collect, rate and track steps; those are in the body.',
         'Use cases are named in the words people search for, one mention each. That gets the listing into those result sets; it does not by itself win them.',
@@ -208,7 +208,9 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'Four claims rest on confirmation from the Ideanote team, not on the public pages we read: Saudi Arabia hosting, AI scoring, tagging and sentiment analysis, like-threshold automations, and automatic ROI. Make sure the security page and help docs say the same before submitting, because reviewers and buyers will check.',
         '“GDPR compliant” follows the wording on ideanote.io. The security page is more careful (“maps its privacy program to GDPR requirements”). Use the phrase your legal team accepts.',
         '“Easy-to-use” is a claim a reviewer could ask to be supported. Competitors use it freely.',
-        'The description names IKEA, Toyota, Thoughtworks and Veeam, whose logos are on ideanote.io. Confirm each has agreed to be named in a store listing, or remove the line.',
+        'The description names IKEA, Toyota and Veeam and cites two results from ideanote.io case studies: Enreach (1,500+ ideas) and Usiminas ($15 million potential impact). Confirm the figures are current and that each customer agrees to be named in a store listing.',
+        'No free plan is mentioned. Three competitors advertise a free tier and the current listing says “unpaid plan available”. If Ideanote has one, add it to “What you need”; it is the clearest remaining gap.',
+        '“Gamification” is left out. Three competitors use the word, but Ideanote has leaderboards and no points or badges.',
         '“Free trial” and “book a demo” are in the copy because five competitor listings use “free trial”. Confirm the trial is free of charge.',
         'There is no video yet. Microsoft recommends one, and the large listings we checked all have one.',
         'The short description opens with “Idea management”, which also appears in the name. Microsoft says a summary should not repeat the name. A reviewer could flag it; a fallback is “Collect, rate and track employee ideas with AI, automation and impact reporting.”',
@@ -227,7 +229,7 @@ Used by teams at IKEA, Toyota and Veeam. Enreach collected 1,500+ ideas; Usimina
 ## Use cases
 Innovation managers, operations leaders and team leads manage ideas with Ideanote:
 - **Idea management.** One idea management platform, idea hub and idea portal to collect, develop, shortlist and track employee ideas.
-- **Employee suggestion box.** A digital suggestion box or idea box for employee feedback and employee engagement. Collections can accept anonymous ideas, so people feel heard.
+- **Employee suggestion box.** A digital suggestion box or idea box for employee ideas, employee feedback and employee engagement. Collections can accept anonymous ideas, so people feel heard.
 - **Innovation challenges.** Idea challenges, idea campaigns and hackathons for brainstorming, ideation and crowdsourcing around one question.
 - **Continuous improvement.** Lean and kaizen programs that collect cost-saving ideas from frontline teams.
 - **Innovation management.** Innovation management software with an idea pipeline, stage gates, a portfolio and trend management, plus open innovation with customers and partners.
@@ -235,7 +237,7 @@ Innovation managers, operations leaders and team leads manage ideas with Ideanot
 ## Managing ideas your way, start to finish
 - **Collect.** Ask a question such as "How can we make onboarding faster?" in a customizable form. Colleagues submit and share ideas, comment and vote with likes.
 - **Rate.** Reviewers score and rank ideas against your criteria, so the best ideas rise.
-- **Decide.** Move ideas through your own phases on a kanban board, transparent to everyone, with idea tracking and a named owner.
+- **Decide.** Move ideas through your own phases on a kanban board, transparent, with idea tracking and a named owner.
 
 ## AI and automation
 - **AI, when you want it.** Optional AI scores and tags each idea, catches duplicates and translates ideas into each reader's language. Admins control each AI feature.
@@ -331,6 +333,7 @@ ${NEED}`,
         { tag: 'Observed', text: '**Marketplace search is literal, not semantic.** “Staff proposals” and “suggestion scheme” return nothing, and “gather proposals from staff” returns apps with “Gather” in the name. Word forms are treated separately: “manage ideas” returns 28 apps, “managing ideas” 11 and “ideas management” 40. So a synonym only counts if the exact words are in the listing. Search inside the Teams client was not tested and may differ.', src: [] },
         { tag: 'Observed', text: '**Small result sets a single mention can enter.** Idea tracking (1 app), idea hub (1), innovation hub (1), idea box (2), idea board (2), idea portal (2), suggestion system (2), idea challenge (3), innovation challenge (3), trend management (4, none of them idea tools), hackathon (1), kaizen (2), and intrapreneurship (none). The description now contains idea hub, idea portal, idea box, idea tracking, idea challenges, trend management, intrapreneurship and employee voice.', src: [] },
         { tag: 'Observed', text: '**Words most competitor listings use that the proposal lacked:** customizable, share, efficiency, adoption, shortlist, easy, voting, reports, real-time, secure, leaderboards and enterprise. All are now in. Left out on purpose: “empower”, “culture”, “gamification” and “points”, which are either filler or describe features Ideanote does not have.', src: [] },
+        { tag: 'Observed', text: '**Line-by-line comparison with twelve direct competitors, Miro and Polly.** Ahead of every direct competitor: security and data residency (none makes these claims), a plain “What you need” section, Teams-specific mechanics, and AI that admins control. Behind, now changed: quantified customer results (two published Ideanote results added), the Teams section (moved to second place, as Miro groups by Microsoft surface), a pain-first opening (Polly’s pattern), and “onboarding and support included”. Still behind: free-plan clarity, ratings and video.', src: [] },
         { tag: 'Unknown', text: 'How the search box inside the Teams client ranks results for a given tenant, how many characters of an excerpt it shows, how fields are weighted, and whether a listing update itself affects ranking. We inspected the public Marketplace only.', src: [] },
       ],
     },
