@@ -37,18 +37,34 @@ const layouts = {
   pipe: (s) => `<div class="tiles">${s.tiles.map((t, i) => `<div class="b${i === s.hl ? ' hl' : ''}" style="padding:.4cqw 1cqw"><strong style="font-size:3.4cqw">${esc(t[0])}</strong>${esc(t[1])}</div>`).join('')}</div>${layouts.board(s)}`,
   check: (s) => `<div class="ck"><div class="ckr ckh"><span></span><span class="o1"></span><span class="o2"></span><span class="me">${MARK.replace('class="wf-mark"', '')}Ideanote</span></div><div class="ckb">${s.rows.map((t) => `<div class="ckr"><span>${esc(t)}</span><span class="o1"><i class="no"></i></span><span class="o2"><i class="no"></i></span><span class="me"><i class="yes">✓</i></span></div>`).join('')}</div></div>`,
   channel: (s) => `<div class="scene">
-    <div class="strip">Customer Success <span>Posts</span><strong>Ideas</strong> ＋</div>
+    <div class="strip">Operations <span>Posts</span><strong>${esc(s.collection)}</strong> ＋</div>
     <div class="ask">${esc(s.question)}<b>＋ Add idea</b></div>
     <div class="focus"><small>Maya Chen</small>${esc(s.idea)}<span>♡ 21</span></div></div>`,
   reply: (s) => `<div class="mobile"><b>Microsoft Teams</b>
     <div class="alert">${MARK} Ideanote</div>Priya commented on your idea<b>${esc(s.idea)}</b></div>
     <div class="focus response"><small>${esc(s.idea)}</small>
     <b>Priya Shah</b>${esc(s.comment)}</div>`,
-  pipeline: (s) => `<div class="scene">
-    <div class="strip">Customer Success <strong>Board</strong><span>Analytics</span></div>
-    <div class="pipeline">${s.phases.map(([phase, idea, result]) =>
-      `<div><b>${esc(phase)}</b><div class="ticket">${esc(idea)}<small>${esc(result)}</small></div></div>`
-    ).join('')}</div></div>`,
+  pipeline: ({ collection, phases, implemented, total, savingsByMonthK }) => {
+    const savings = savingsByMonthK.reduce((sum, value) => sum + value, 0);
+    const peak = Math.max(...savingsByMonthK);
+    return `<div class="collage">
+      <div class="progress-window">
+        <i style="--share:${implemented / total * 100}%" aria-hidden="true"></i>
+        <div><b>${implemented} of ${total}</b>Ideas implemented</div>
+      </div>
+      <div class="savings-window">
+        <div><b>$${savings}k</b>Total savings</div>
+        <div class="trend" aria-hidden="true">${savingsByMonthK.map(value =>
+          `<i style="height:${value / peak * 100}%"></i>`).join('')}</div>
+      </div>
+      <div class="board-window">
+        <div class="board-title">${esc(collection)}<span>Kanban</span></div>
+        <div class="pipeline">${phases.map(([phase, idea, result]) =>
+          `<div><b>${esc(phase)}</b><div class="ticket">${esc(idea)}<small>${esc(result)}</small></div></div>`
+        ).join('')}</div>
+      </div>
+    </div>`;
+  },
   route: (s) => `<div class="workflow">
     <svg class="wires" viewBox="0 0 900 400" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true">
       <path d="M190 99v53m-8-10 8 10 8-10M365 252h40"/>

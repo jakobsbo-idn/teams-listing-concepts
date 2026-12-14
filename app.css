@@ -250,11 +250,26 @@ dialog::backdrop{background:rgba(20,20,24,.72)}
 .story .alert{gap:1cqw;margin:4cqw 0 2cqw;font-weight:bold}
 .story .response{position:absolute;right:0;top:5cqw;width:57cqw;margin:0;font-size:3.65cqw;font-weight:500;line-height:1.25;padding:3.5cqw}
 .story .response b{display:block;margin:2.4cqw 0 .6cqw}
-.story .pipeline{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:1.6cqw;padding:3cqw 2cqw;background:#f4f4f2;min-height:35cqw}
-.story .pipeline b{display:block;font-size:2.9cqw;margin:0 0 1.8cqw .5cqw}
-.story .ticket{display:flex;flex-direction:column;justify-content:space-between;height:21cqw;background:white;border:.22cqw solid #aaa;border-radius:1.3cqw;padding:1.8cqw;font-size:3cqw;font-weight:650;letter-spacing:-.03em}
+/* Three separate captures, with the Kanban board in front of Analytics. */
+.collage{position:relative}
+.collage>div{position:absolute;background:white;border:.22cqw solid #999;border-radius:1.8cqw;box-shadow:0 .7cqw 1.6cqw #0001}
+.collage .progress-window,.collage .savings-window{display:flex;align-items:center;justify-content:space-between;height:22cqw;padding:1.1cqw 2.8cqw 10.1cqw;font-size:2.55cqw}
+.collage .progress-window{left:.7cqw;top:1cqw;width:42.3cqw;transform:rotate(-3deg)}
+.collage .savings-window{right:.7cqw;top:1cqw;width:44.3cqw;transform:rotate(3deg)}
+.collage .progress-window b,.collage .savings-window b{display:block;font-size:5.4cqw;letter-spacing:-.05em}
+.collage .progress-window i{width:10cqw;height:10cqw;border-radius:50%;background:radial-gradient(closest-side,white 59%,transparent 60%),conic-gradient(#292929 var(--share),#dcdcdc 0)}
+.collage .trend{display:flex;align-items:flex-end;gap:.8cqw;width:20cqw;height:8.7cqw}
+.collage .trend i{flex:1;background:#aaa;border-radius:.35cqw .35cqw 0 0}
+.collage .trend i:last-child{background:#292929}
+.collage .board-window{top:14cqw;left:6cqw;width:78cqw;border-color:#292929;box-shadow:0 -1cqw 3cqw #0002;overflow:hidden}
+.collage .board-title{display:flex;align-items:center;justify-content:space-between;padding:1.3cqw 2.2cqw;font-size:3.35cqw;font-weight:700;letter-spacing:-.03em}
+.collage .board-title span{font-size:2.45cqw;font-weight:500;letter-spacing:0}
+.collage .board-title span::before{content:"";display:inline-block;width:2.2cqw;height:2cqw;vertical-align:-.1cqw;margin-right:.8cqw;background:repeating-linear-gradient(90deg,currentColor 0 .55cqw,transparent .55cqw .82cqw)}
+.story .pipeline{display:grid;grid-template-columns:1fr 1fr 1.16fr;gap:1.4cqw;padding:1.3cqw 2cqw 1.8cqw;background:#eee}
+.story .pipeline b{display:block;font-size:2.65cqw;margin:0 0 1.1cqw .3cqw}
+.story .ticket{display:flex;flex-direction:column;justify-content:space-between;height:13cqw;background:white;border:.2cqw solid #bbb;border-radius:1.2cqw;padding:1.3cqw;font-size:2.8cqw;font-weight:650;letter-spacing:-.025em}
 .story .pipeline>div:last-child .ticket{background:#292929;color:white;border-color:#292929}
-.story .ticket small{font-size:2.35cqw;color:inherit;margin:0}
+.story .ticket small{font-size:2.3cqw;color:inherit;margin:0}
 /* Workflow diagram. The connector canvas has the same 90 × 40 proportions as the stage below. */
 .wf.automation{background:#242424;color:#fff}
 .automation .wf-mark path{fill:currentColor}

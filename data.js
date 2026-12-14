@@ -49,6 +49,8 @@ const ALL_FINE = ['States the account requirement, admin approval, a limitation 
 const RATING = '3.5 out of 5 · 21 ratings';
 const foot = (cats) => [['Publisher', 'Ideanote ApS'], ['Works with', 'Microsoft Teams'], ['Categories', cats], ['Pricing', 'Free plan · scales with users']];
 
+const collection = 'Cost-Saving Ideas';
+const idea = 'Reuse shipping boxes';
 window.DATA = {
   date: '14 December 2026',
   start: 'b',
@@ -200,7 +202,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'The app name is also what existing users see in their Teams app bar. Check how the longer name truncates before changing it.',
         'The name now uses a hyphen, as the current category leader does. We have not tested whether a hyphen changes how search matches “idea management”.',
         'Frame 2 enlarges a sample comment beside a mobile Teams alert. Confirm the delivery surface, wording and tap destination in the client. Capture the comment on the idea if the alert only shows a preview.',
-        'Frame 3 uses sample data. Capture a board with real phases, ratings and owners. Use a configured impact field or a dashboard detail for the result.',
+        'Frame 3 is a collage of three separate captures. Use the Cost-Saving Ideas board and two Analytics charts for that collection. Configure a realized savings field and use demo data for all three views.',
         'Frame 4 groups workflow steps for readability. Verify the AI summary and classification, routing condition and personal Teams notification in a working automation before capture.',
         'Frame 5 still implies a comparison through the two narrow columns. For submission, use the actual workspace with its navigation visible if the comparison or lack of product UI poses a validation risk.',
         'Keep the full buyer checklist for review. Confirm what “AI and Copilot MCP” covers before using it in store copy.',
@@ -233,7 +235,7 @@ Innovation managers, operations leaders and team leads manage ideas with Ideanot
 - **Innovation management.** Innovation management software with an idea pipeline, stage gates, a portfolio and trend management, plus open innovation with customers and partners.
 
 ## Managing ideas your way, start to finish
-- **Collect.** Ask a question such as "How can we make onboarding faster?" in a customizable form. Colleagues submit and share ideas, comment and vote with likes.
+- **Collect.** Ask a question such as "How can we cut waste and costs?" in a customizable form. Colleagues submit and share ideas, comment and vote with likes.
 - **Rate.** Reviewers score and rank ideas against your criteria, so the best rise.
 - **Decide.** Move ideas through your own phases on a kanban board, transparent, with idea tracking and a named owner.
 
@@ -250,17 +252,18 @@ Secure and enterprise-ready: SOC 2 Type II audited and GDPR compliant, with data
 The interface follows each person's Teams language and is available in 24 languages: Arabic (right-to-left), Chinese (Simplified and Traditional), Czech, Danish, Dutch, English, Finnish, French, French (Canada), German, Greek, Hungarian, Italian, Norwegian, Polish, Portuguese (Brazil), Slovak, Slovenian, Spanish, Swedish, Thai, Turkish and Vietnamese.
 ${NEED}`,
       shots: [
-        { kind: 'channel', h: 'Collect ideas in Microsoft Teams', question: 'How can we onboard customers faster?', idea: 'Self-serve onboarding checklist',
-          job: 'Ask a question in a Teams channel and show one employee’s suggestion.', say: 'People can contribute where they already work.', see: 'The Ideas tab and the checklist Maya suggested.' },
-        { kind: 'reply', h: 'See what happens to your idea', idea: 'Self-serve onboarding checklist', comment: 'Maya, we’ll test your checklist with 10 customers on Monday.',
+        { kind: 'channel', h: 'Collect ideas in Microsoft Teams', collection, question: 'How can we cut waste and costs?', idea,
+          job: 'Ask a question in a Teams channel and show one employee’s suggestion.', say: 'People can contribute where they already work.', see: 'The Cost-Saving Ideas tab and Maya’s suggestion to reuse boxes.' },
+        { kind: 'reply', h: 'See what happens to your idea', idea, comment: 'Maya, we’ll try reusing boxes for internal shipments on Monday.',
           job: 'Show Maya getting a personal Teams alert and reading Priya’s reply.', say: 'A contributor can hear who picked up the idea and what happens next.', see: 'Priya’s comment gives a concrete next step and a date. The text is an example.' },
         { kind: 'pipeline', h: 'Track ideas from review to impact',
-          phases: [['In review', 'Welcome video', 'Score · 4.2 / 5'], ['In pilot', 'Live Q&A sessions', 'Owner · Priya Shah'], ['Implemented', 'Self-serve onboarding checklist', 'Setup time down 20%']],
-          job: 'Show how reviewers score ideas, assign owners and track results through their own phases.', say: 'A team can prioritize ideas, see who is responsible and report what changed.', see: 'Maya’s checklist is now implemented. The board and impact figures are illustrative.' },
+          collection, phases: [['In review', 'LED lighting', 'Score · 4.2 / 5'], ['In pilot', 'Bulk orders', 'Owner · Leo'], ['Implemented', idea, '$12k saved']],
+          implemented: 12, total: 24, savingsByMonthK: [6, 9, 14, 12, 19, 24],
+          job: 'Show how ideas move through review and what the collection delivers.', say: 'Teams track individual ideas on a Kanban board and report progress and savings in Analytics.', see: 'Maya’s idea saved $12k in this example. The two charts behind the board cover the whole collection. These are separate views with sample data.' },
         { kind: 'route', h: 'Build your innovation machine',
-          summary: 'Give new customers a setup checklist.', category: 'Onboarding',
-          routes: [['Onboarding', 'Priya', 'Customer Success'], ['Billing', 'Leo', 'Finance']],
-          job: 'Show how AI and automation turn a new idea into a summary and a Teams notification for the right reviewer.', say: 'AI summarizes and categorizes the idea. Routing rules decide who gets a personal notification in Teams.', see: 'Follow the solid line. Maya’s checklist goes to Priya in Customer Success. Billing ideas take the other path.' },
+          summary: 'Reuse boxes for internal shipments.', category: 'Shipping',
+          routes: [['Shipping', 'Priya', 'Operations'], ['Billing', 'Leo', 'Finance']],
+          job: 'Show how AI and automation turn a new idea into a summary and a Teams notification for the right reviewer.', say: 'AI summarizes and categorizes the idea. Routing rules decide who gets a personal notification in Teams.', see: 'Follow the solid line. Maya’s idea goes to Priya in Operations. Billing ideas take the other path.' },
         { kind: 'check', h: 'Full idea management in Teams', rows: ['Challenges and suggestion boxes', 'Voting and custom review criteria', 'AI summaries and routing rules', 'Impact and ROI dashboards', 'Microsoft sign-in and permissions', '24 languages and regional hosting'],
           details: ['Fully featured idea management', 'Channel tabs and submission forms', 'Full workspace in the Teams sidebar', 'Desktop and mobile', 'Microsoft sign-in, no invitations', 'Custom Teams notifications', 'Scheduled reminders', 'Visual automation builder', 'Optional AI scoring, tagging and duplicates', 'AI and Copilot MCP', '24 languages, including Arabic right-to-left', 'Anonymous ideas', 'Your own phases and criteria', 'Impact and ROI dashboards', 'Hosting in the EU, US, Canada, UAE and KSA'],
           job: 'Show what the full workspace adds beyond collecting suggestions.', say: 'Run challenges, evaluate ideas, automate reviews and measure impact inside Teams.', see: 'Scan down the Ideanote column. The full buyer checklist is below for reference.' },
@@ -292,7 +295,7 @@ ${NEED}`,
 <li><b>Length follows the phrases, not the other way round.</b> Across ten categories, longer descriptions do not rank better; the query in the name and exact phrases in the body do. The proposal runs slightly past Microsoft’s 500-word rule, which longer live listings show is not enforced, and every added word carries a phrase customers or searchers use.</li>
 <li><b>The formatting will render in both places.</b> Microsoft asks for Markdown in the app manifest and HTML in Partner Center. Today the Marketplace listing holds Markdown, so its headings, bullets and links show as asterisks and brackets. The proposal comes in both formats.</li>
 <li><b>Three unverified claims are gone:</b> the customer count, “built in collaboration with Microsoft” and the free-plan line.</li>
-<li><b>Five screenshots, one job each:</b> collecting in a channel, a Teams alert on a phone, a board from review to impact, an AI workflow that routes ideas and alerts reviewers, and the full Teams workspace checklist.</li>
+<li><b>Five screenshots, one job each:</b> collecting in a channel, a Teams alert on a phone, a Kanban board in front of two Analytics charts, an AI workflow that routes ideas and alerts reviewers, and the full Teams workspace checklist.</li>
 </ul>
 <h3>How to read the result</h3>
 <ul>
@@ -376,7 +379,7 @@ ${NEED}`,
         { tag: 'Challenge', text: '**Keep the brand-only name.** The earlier note supports this with Miro, Mural, Polly and Workday, which are famous brands. It also argues that a title can do category work for an unknown brand. Ideanote is the unknown-brand case, and the category leader is titled “Ideas - Employee Ideas”. The proposal pairs the brand with the category.', src: [] },
         { tag: 'Challenge', text: '**Three images.** The note says no frame shows what happens after submission, then keeps three frames. Microsoft allows five and most galleries reviewed use five. The proposal uses all five to follow one idea from question to outcome, with the mobile reply second and a capability recap last.', src: [S.check] },
         { tag: 'Challenge', text: '**Consumer app-store evidence.** The headline result (10 to 20 percent more downloads from new screenshots) comes from a consumer habit tracker. A Teams install usually passes through an admin and needs a paid workspace. The same note cites a developer whose listing changes made no measurable difference at low volume, which is closer to Ideanote’s position.', src: [] },
-        { tag: 'Challenge', text: '**“Where could we cut costs?” as the lead example.** It comes from the current listing, not from customers, and can read as austerity to the employees who are asked to contribute. The proposal leads with a question about speed: “How can we make onboarding faster?”', src: [] },
+        { tag: 'Challenge', text: '**How to ask for savings.** A broad request to cut costs can sound like austerity. The Cost-Saving Ideas collection asks about waste and shows an employee suggesting a specific change to packaging.', src: [] },
         { tag: 'Challenge', text: '**“The only fully-featured idea management app in Microsoft Teams.”** Not used. Microsoft treats unverified claims as a must-fix and bars comparisons with other offers, and at least one competitor makes a similar “number one” claim. The provable part is used instead: “The full workspace runs in Teams: ideas, analytics and settings.”', src: [S.valid] },
         { tag: 'Challenge', text: '**“The most powerful workflow builder.”** Not used, for the same reason: a superlative needs a source. The listing shows it instead, by naming what the builder does (triggers, conditions, actions) and giving it a screenshot shared with optional AI.', src: [S.valid] },
         { tag: 'Challenge', text: '**What it leaves out.** Search behavior, the 3.5 rating, the admin as an audience, price clarity when most competitors hide pricing, and the fact that the current description makes claims we could not verify.', src: [S.rank] },
@@ -387,7 +390,7 @@ ${NEED}`,
       title: 'What buyers ask, and where the listing answers it',
       html: '<p class="sub" style="margin-bottom:10px">From two pieces of Ideanote research: a Teams product review and an internal reading of sales, onboarding and email conversations. Themes are paraphrased; the excerpts stay internal. The sample was targeted, so it shows what buyers ask, not how many ask it. Its central point: buyers say “works in Teams” and mean a place to work, a way to get updates, or an assumption about sign-in.</p>',
       items: [
-        { tag: 'Observed', text: '**What buyers want from the process.** From a semantic search of customer-side speech in sales and support meetings, checked against a keyword pass. The main pain is that nothing happens after an idea is submitted: buyers describe a black hole or a void, no follow-up, manual routing and tracking, and no numbers for leadership. Two groups follow from it. Organizations with a running program need the tool to match their own gates, approvers and per-unit workflows. Organizations without one say they lack structure and want a basic flow: collect, route to the right manager or committee, evaluate, communicate back, implement. The third screenshot shows scores, owners and results across phases. The fourth shows how AI and automation can handle the work between submission and review. This is a qualitative reading of a targeted sample, not a count of demand.', src: [] },
+        { tag: 'Observed', text: '**What buyers want from the process.** From a semantic search of customer-side speech in sales and support meetings, checked against a keyword pass. The main pain is that nothing happens after an idea is submitted: buyers describe a black hole or a void, no follow-up, manual routing and tracking, and no numbers for leadership. Two groups follow from it. Organizations with a running program need the tool to match their own gates, approvers and per-unit workflows. Organizations without one say they lack structure and want a basic flow: collect, route to the right manager or committee, evaluate, communicate back, implement. The third screenshot shows review, ownership and implementation on the board, with separate charts for progress and savings. The fourth shows how AI and automation can handle the work between submission and review. This is a qualitative reading of a targeted sample, not a count of demand.', src: [] },
         { tag: 'Observed', text: '**Adoption is the reason buyers ask for Teams.** They worry employees will not switch to another platform, and some workforces use little besides Teams on a phone. Answered by the second section, “No new tool for employees to adopt”, and by the mobile screenshot.', src: [S.review] },
         { tag: 'Observed', text: '**“Keep the author informed, whatever the outcome.”** Buyers want contributors to hear back even when an idea is declined. Answered in the first paragraph and by the second screenshot, which shows a reviewer explaining the next step.', src: [S.review, S.notif] },
         { tag: 'Observed', text: '**“Will the notification actually appear in Teams?”** Buyers ask to see it, so the second sketch calls for a personal Teams alert. The copy does not promise it replaces email: some people were surprised to get both, and some rely on email.', src: [S.review, S.notif] },
