@@ -198,10 +198,10 @@ This app may contain AI-generated content. If you have any objections or feedbac
       foot: foot('Collaboration, Productivity'),
       warn: [
         'The app name is also what existing users see in their Teams app bar. Check how the longer name truncates before changing it.',
-        'Frame 2 shows Similar Idea Detection and translation. Both depend on workspace AI switches; capture them in a workspace where they are on.',
+        'Frame 2 shows AI scoring, Similar Idea Detection and translation. All depend on workspace AI switches; capture them in a workspace where they are on.',
         'Frame 4 must be captured in the Teams mobile client, with a real alert that opens the idea.',
-        'Frame 5 shows value figures. Ideanote does not calculate ROI by itself: expected and realized value are number fields a customer adds and charts. Capture a real dashboard built that way, with sample data.',
-        'Saudi Arabia is not listed as a hosting region. Ideanote documents the EU, US, Canada and UAE, plus single-tenant and on-premises options, so the copy names only those four.',
+        'Frame 5 shows ROI. It is automatic once expected and realized value are set up, so capture a workspace where that setup exists, with sample data.',
+        'Four claims rest on confirmation from the Ideanote team, not on the public pages we read: Saudi Arabia hosting, AI scoring, tagging and sentiment analysis, like-threshold automations, and automatic ROI. Make sure the security page and help docs say the same before submitting, because reviewers and buyers will check.',
         'There is no video yet. Microsoft recommends one, and the large listings we checked all have one.',
         'The short description opens with “Idea management”, which also appears in the name. Microsoft says a summary should not repeat the name. A reviewer could flag it; a fallback is “Collect, rate and track employee ideas with AI, automation and impact reporting.”',
         'Microsoft’s Teams guidance suggests around 1,000 characters for the long description; Partner Center says most users read 300 to 500 words. This one follows the second.',
@@ -214,7 +214,7 @@ Innovation managers, operations leaders and team leads use Ideanote for:
 - **Employee suggestion box.** An always-on digital suggestion box for employee ideas, feedback and engagement, anonymous if you choose.
 - **Innovation challenges.** Idea campaigns, hackathons and crowdsourcing around one question.
 - **Continuous improvement.** Lean and kaizen programs, cost-saving ideas and frontline ideas.
-- **Innovation management.** One pipeline from idea generation and brainstorming to open innovation with customers and partners.
+- **Innovation management.** From idea generation and brainstorming to open innovation with customers and partners.
 
 ## How it works
 - **Collect.** Ask a question such as "How can we make onboarding faster?" Colleagues add ideas, comment and vote with likes.
@@ -222,13 +222,13 @@ Innovation managers, operations leaders and team leads use Ideanote for:
 - **Decide.** Accept or reject ideas in review, then assign the accepted ones to an owner.
 
 ## AI, automation and notifications
-- **AI.** Similar Idea Detection flags matching ideas before a duplicate is submitted. AI suggests ideas to start a collection and translates ideas and comments into each reader's language. Admins choose which AI features are on.
-- **Automations.** Move ideas between phases, update status and send scheduled reminders. Describe the workflow you want and AI builds it.
+- **AI.** AI scores and tags ideas, analyzes sentiment, flags similar ideas before a duplicate is submitted, and translates ideas and comments into each reader's language. Admins choose which AI features are on.
+- **Automations.** Move an idea to review when it reaches 10 likes, update status and send scheduled reminders. Describe the workflow you want and AI builds it.
 - **Notifications.** Contributors can get a Teams notification when their idea gets a comment, a like or a new status. Automations can notify reviewers about new ideas.
 
 ## Measure impact
 - **Impact dashboard.** See ideas by phase, completed ideas by goal, and top opportunities by rating and likes.
-- **Value.** Add number fields for expected and realized value, and chart both over time.
+- **ROI.** Set up expected and realized value once, and ROI is tracked automatically from then on.
 - **Engagement.** See who takes part in each collection, and export the data to Excel.
 
 ## In Microsoft Teams
@@ -236,22 +236,22 @@ Innovation managers, operations leaders and team leads use Ideanote for:
 - **Personal app.** Open the whole workspace from the Teams sidebar.
 
 ## Regions and languages
-Host your workspace in the EU, the US, Canada or the UAE, with AI processing in the same region. Ideanote is SOC 2 Type II audited and supports SSO and SCIM.
+Host your workspace in the EU, the US, Canada, the UAE or Saudi Arabia, with AI processing in the same region. Ideanote is SOC 2 Type II audited and supports SSO and SCIM.
 
 The interface follows each person's Teams language and is available in 24 languages: Arabic (right-to-left), Chinese (Simplified and Traditional), Czech, Danish, Dutch, English, Finnish, French, French (Canada), German, Greek, Hungarian, Italian, Norwegian, Polish, Portuguese (Brazil), Slovak, Slovenian, Spanish, Swedish, Thai, Turkish and Vietnamese.
 ${NEED}`,
       shots: [
         { h: 'Collect employee ideas in the channel your team already uses', kind: 'form', bar: 'Customer Success · Posts · Files · **Ideas**', q: 'How can we make onboarding faster?', fields: ['Self-serve onboarding checklist · 21 likes', 'Record the kickoff call for new admins · 12 likes'], btn: '+ Add your idea', note: 'a question, in a tab', job: 'The place: a clear question and real ideas in a channel tab the team already has.', say: 'Idea management happens inside Teams, in a channel people already open every day.', see: 'The question. It shows what kind of thing belongs here.' },
-        { h: 'AI spots similar ideas and translates them for everyone', kind: 'card', bar: 'Customer Success · **Ideas** · New idea', title: 'Self-serve onboarding checklist', lines: 1, chips: ['*Similar idea found', 'See translation', '8 comments'], under: 'Marco: Lo probamos con cuentas enterprise. · Translated: We tried this for enterprise accounts.', note: 'AI at work', job: 'AI: a duplicate is caught before it is submitted, and a comment in another language is readable.', say: 'AI does useful, specific work here: fewer duplicates, and no language barrier between colleagues.', see: 'The “Similar idea found” label on the idea.' },
-        { h: 'Rate, decide and let automations move ideas forward', kind: 'board', bar: 'Customer Success · **Ideas**', cols: [{ n: 'Discuss', cards: ['', ''] }, { n: 'Rate', cards: [''] }, { n: 'Review', cards: [''] }, { n: 'Act', cards: ['Onboarding checklist · 4.2 · Priya'] }, { n: 'Done', cards: ['', ''] }], note: 'moved and assigned by an automation', job: 'The decision: the whole pipeline, with our idea scored, accepted and assigned without manual chasing.', say: 'Every idea ends in a decision and an owner, and automations do the moving and reminding.', see: 'The one highlighted idea in the Act column, with its score and owner.' },
+        { h: 'AI scores ideas, spots duplicates and translates for everyone', kind: 'card', bar: 'Customer Success · **Ideas** · New idea', title: 'Self-serve onboarding checklist', lines: 1, chips: ['*Similar idea found', 'AI score 82', 'See translation'], under: 'Marco: Lo probamos con cuentas enterprise. · Translated: We tried this for enterprise accounts.', note: 'AI at work', job: 'AI: the idea is scored, a duplicate is caught before it is submitted, and a comment in another language is readable.', say: 'AI does useful, specific work here: a first score, fewer duplicates, and no language barrier between colleagues.', see: 'The “Similar idea found” label on the idea.' },
+        { h: 'Rate, decide and let automations move ideas forward', kind: 'board', bar: 'Customer Success · **Ideas**', cols: [{ n: 'Discuss', cards: ['', ''] }, { n: 'Rate', cards: [''] }, { n: 'Review', cards: [''] }, { n: 'Act', cards: ['Onboarding checklist · 4.2 · Priya'] }, { n: 'Done', cards: ['', ''] }], note: 'moved at 10 likes by an automation', job: 'The decision: the whole pipeline, with our idea scored, accepted and assigned without manual chasing.', say: 'Every idea ends in a decision and an owner, and automations do the moving and reminding.', see: 'The one highlighted idea in the Act column, with its score and owner.' },
         { h: 'Keep the person who submitted the idea informed', kind: 'phones', bar: '', screens: [{ t: 'Activity', items: ['*Your idea was accepted', 'Priya commented on your idea'] }, { t: 'Idea', items: ['*Self-serve onboarding checklist', 'Accepted · Assigned to Priya'] }], job: 'The reply, on a phone: a Teams alert that opens the idea and shows what was decided.', say: 'Contributors hear back in Teams, on the device they actually use.', see: 'The alert “Your idea was accepted”.' },
-        { h: 'Measure the impact of every idea', kind: 'stats', bar: 'Ideanote · **Analytics** · Impact', tiles: [['38', 'Ideas'], ['9', 'Completed'], ['$84k', 'Realized value']], hl: 2, rows: ['Goal: faster onboarding · expected $70k · realized $84k', 'Top opportunities by rating and likes'], note: 'the number a sponsor asks for', job: 'The result: ideas, completions and value against a goal, in one dashboard.', say: 'The program produces results a sponsor can report, tied to a goal.', see: 'Realized value.' },
+        { h: 'Measure the impact of every idea', kind: 'stats', bar: 'Ideanote · **Analytics** · Impact', tiles: [['38', 'Ideas'], ['9', 'Completed'], ['$84k', 'Realized value']], hl: 2, rows: ['Goal: faster onboarding · expected $70k · realized $84k · ROI 4.2x', 'Top opportunities by rating and likes'], note: 'the number a sponsor asks for', job: 'The result: ideas, completions and value against a goal, in one dashboard.', say: 'The program produces results a sponsor can report, tied to a goal.', see: 'Realized value.' },
       ],
       serp: {
         q: 'Search: idea management', webq: 'idea management app for microsoft teams',
         webTitle: 'Ideanote Idea Management | Microsoft Marketplace', webSnip: 'Idea management software with AI and automation: collect, rate and track ideas.',
         aiq: 'Which idea management tools work inside Microsoft Teams?',
-        ai: '==Ideanote is idea management software that runs inside Microsoft Teams.== Employees submit ideas to a shared collection, colleagues discuss and rate them against criteria, and managers accept and assign them. AI detects similar ideas and translates content, automations move ideas between phases, and an Impact dashboard reports results. Workspaces can be hosted in the EU, US, Canada or UAE, and the interface supports 24 languages including Arabic. It requires a paid Ideanote workspace; a trial is available.',
+        ai: '==Ideanote is idea management software that runs inside Microsoft Teams.== Employees submit ideas to a shared collection, colleagues discuss and rate them against criteria, and managers accept and assign them. AI scores, tags and translates ideas and detects duplicates, automations move ideas between phases, and an Impact dashboard reports ROI. Workspaces can be hosted in the EU, US, Canada, UAE or Saudi Arabia, and the interface supports 24 languages including Arabic. It requires a paid Ideanote workspace; a trial is available.',
         aiNote: 'Category and place are in the first sentence, and each later section states plain facts (regions, languages, requirements) that a model can quote. The same sentences should appear on ideanote.io, which assistants can fetch.',
       },
     },
@@ -404,11 +404,12 @@ ${NEED}`,
         { tag: 'Documented', text: 'Setup needs an existing Ideanote workspace, connected by an Owner, once per Microsoft tenant. Pricing is one plan priced by number of users, with a trial workspace on request.', src: [S.help, S.price] },
         { tag: 'Documented', text: 'In the product: collections around a question, custom forms, optional or full anonymity per collection, comments and likes, rating against weighted criteria, review with accept or reject, assignment, analytics for engagement and impact, Excel export, Similar Idea Detection.', src: [S.help] },
         { tag: 'Documented', text: '**AI.** Similar Idea Detection while someone fills in the form; idea suggestions and draft autofill; translation of ideas and comments; AI steps inside automations; building an automation or a chart from a written request. Admins switch AI features on or off, and on a regional deployment AI processing stays in the region.', src: [S.sec] },
-        { tag: 'Documented', text: '**Automations.** A trigger plus actions, with conditions, delays and branches. Triggers include a new idea, a phase or status change, a completed rating or review, a like, a schedule and a manual run. Actions include moving ideas between phases, changing status, commenting, sending email or notifications and calling other systems. There is no built-in “when an idea reaches N likes” threshold, so the copy does not promise one.', src: [S.custom, S.pa] },
-        { tag: 'Documented', text: '**Impact.** New workspaces start with Overview, Engagement and Impact dashboards. Impact shows ideas by phase, collections and completed ideas by goal, and top opportunities by rating and likes. Financial value is not calculated automatically: customers add number fields for expected and realized value and chart them.', src: [] },
-        { tag: 'Documented', text: '**Regions.** The EU, US, Canada and UAE, plus single-tenant and on-premises hosting. Saudi Arabia appears on the security page only as a regulation to consider when choosing a region, not as a region.', src: [S.sec] },
+        { tag: 'Confirmed', text: '**Confirmed by the Ideanote team, beyond the pages we read:** AI scoring, tagging and sentiment analysis work. An automation can act on a threshold, such as an idea reaching a number of likes, by adding a filter condition to a trigger. ROI is calculated automatically once expected and realized value are set up. Saudi Arabia is a supported hosting region.', src: [] },
+        { tag: 'Documented', text: '**Automations.** A trigger plus actions, with conditions, delays and branches. Triggers include a new idea, a phase or status change, a completed rating or review, a like, a schedule and a manual run. Actions include moving ideas between phases, changing status, commenting, sending email or notifications and calling other systems. A threshold such as “when an idea reaches 10 likes” is a like trigger with a filter condition.', src: [S.custom, S.pa] },
+        { tag: 'Documented', text: '**Impact.** New workspaces start with Overview, Engagement and Impact dashboards. Impact shows ideas by phase, collections and completed ideas by goal, and top opportunities by rating and likes. Financial value needs a one-time setup of expected and realized value fields; after that, ROI is tracked automatically.', src: [] },
+        { tag: 'Documented', text: '**Regions.** The EU, US, Canada and UAE are listed on the security page, plus single-tenant and on-premises hosting. Saudi Arabia is supported according to the Ideanote team; the security page does not list it yet.', src: [S.sec] },
         { tag: 'Documented', text: '**Languages.** 24 interface languages, with a right-to-left interface for Arabic. Inside Teams, the interface follows the person’s Teams language.', src: [] },
-        { tag: 'Unknown', text: 'Left out because we could not verify them: a customer count, a free plan, a trial length, a message action or meeting integration, a built-in channel post, points or badges, Saudi hosting, AI scoring or tagging, automatic ROI calculation, and any certification beyond the SOC 2 Type II stated on the security page.', src: [S.sec] },
+        { tag: 'Unknown', text: 'Left out because we could not verify them: a customer count, a free plan, a trial length, a message action or meeting integration, a built-in channel post, points or badges, and any certification beyond the SOC 2 Type II stated on the security page.', src: [S.sec] },
       ],
     },
   ],
