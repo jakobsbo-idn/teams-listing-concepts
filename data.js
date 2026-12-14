@@ -35,7 +35,7 @@ const S = {
 
 const NEED = `
 ## What you need
-- An Ideanote workspace. Free plan available; paid plans are priced by users, with onboarding and support. [Get started free or book a demo](https://ideanote.io/pricing).
+- An Ideanote workspace. Free plan, then fair pricing that scales with your number of users, support included. [Get started free or book a demo](https://ideanote.io/pricing).
 - A workspace Owner connects your Microsoft 365 tenant once; your Teams admin may need to approve the app.
 - Colleagues sign in with their Microsoft work account, with no import or invitation.
 
@@ -47,7 +47,7 @@ const ALL_WARN = [
 ];
 const ALL_FINE = ['States the account requirement, admin approval, a limitation and a help link, as validation requires. First mention reads “Microsoft Teams”.'];
 const RATING = '3.5 out of 5 · 21 ratings';
-const foot = (cats) => [['Publisher', 'Ideanote ApS'], ['Works with', 'Microsoft Teams'], ['Categories', cats], ['Pricing', 'Free plan available']];
+const foot = (cats) => [['Publisher', 'Ideanote ApS'], ['Works with', 'Microsoft Teams'], ['Categories', cats], ['Pricing', 'Free plan · scales with users']];
 
 window.DATA = {
   date: '14 December 2026',
