@@ -54,13 +54,13 @@ window.DATA = {
   start: 'b',
   publisher: 'Ideanote ApS',
   limits: { name: 30, short: 80, long: 4000, words: 500, shots: 5 },
-  lede: 'Same product, same verified facts, three different promises: a suggestion box, idea management software, and innovation challenges. Each concept is a complete listing with a title, descriptions, keywords and four screenshot sketches, shown next to today’s listing. We recommend testing concept B first; the reasoning is further down.',
+  lede: 'One proposal, shown next to today’s listing: name the category, show one idea travelling from a question to a decision, and answer the questions buyers and IT admins actually ask. The target is first place for “idea management” in Teams app search, where Ideanote is 4th today.',
   cardNote: 'Observed in Marketplace’s page code: a card with a rating clamps the excerpt to about one line, so only the first few words are sure to show.',
   webNote: 'Observed: the page title is the listing title plus “| Microsoft Marketplace” and the meta description is the short description. Search engines can rewrite both.',
 
   concepts: [
     {
-      id: 'current', tab: 'Current', tabSub: 'Live listing, baseline',
+      id: 'current', tab: 'Current', tabSub: 'Live listing',
       name: 'Ideanote',
       short: 'Collect, develop and manage ideas with goal-driven innovation.',
       ratingLine: RATING,
@@ -174,183 +174,97 @@ This app may contain AI-generated content. If you have any objections or feedbac
     },
 
     {
-      id: 'a', tab: 'A', tabSub: 'The employee suggestion box',
-      name: 'Ideanote Suggestion Box',
-      short: 'Employee suggestion box where ideas get discussed, decided on and followed up.',
-      ratingLine: RATING,
-      kicker: 'Acquisition hypothesis', hyp: 'People look for a “suggestion box” long before they look for “idea management”. Meet them with the familiar word and a better outcome.',
-      audience: 'Team leads, HR and operations managers in small and mid-sized organizations. Often the first person to try the app, starting with one channel.',
-      intent: '“Suggestion box”, “employee suggestion box”, “anonymous suggestions”, “employee feedback”. Marketplace search returns only **five** Teams apps for “suggestion box” and Ideanote is not among them.',
-      trade: [
-        'Widest reach, least qualified. Searchers may expect a free form or a low-cost HR add-on; Ideanote needs a paid workspace and an Owner to connect it.',
-        'A mismatch could add poor ratings to a 3.5 average. The description states price model and setup early to filter.',
-        '“Suggestion box” undersells rating, automation and analytics. Buyers running a formal program may pass.',
-        'The store name is what every customer’s employees see in Teams. An organization running an innovation program would see “Suggestion Box” on its app. Customers have asked to rename the app to match their own program.',
-        'Suggestion-box competitors post to channels and answer through a bot. Ideanote notifies individuals, and channel posts need Power Automate, so this audience may find it missing something they expect.',
-      ],
-      metaNote: 'Marketplace listings carry three keywords. The rest of the vocabulary sits naturally in the description.',
-      kw: ['suggestion box', 'employee ideas', 'idea management'],
-      cats: 'Collaboration, Human resources, Productivity (confirm names in Partner Center)',
-      foot: foot('Collaboration, Human resources'),
-      warn: [...ALL_WARN, 'Anonymous submission is a per-collection setting, and likes are never anonymous. Frame 2 must show the real control.'],
-      fine: ALL_FINE,
-      long: `Ideanote is an employee suggestion box for Microsoft Teams. Colleagues add ideas in the channel where they already work, and each idea stays visible with its comments, likes and status until someone decides what happens to it.
-
-## Good ideas shouldn't get lost in chat
-Someone suggests a fix in a thread on Monday. By Thursday it has scrolled out of sight and nobody remembers who was going to look into it. Ideanote gives suggestions a place of their own: a tab in the same channel, where each idea keeps its discussion and a visible next step.
-
-## What your team can do
-- **Ask a question.** Add a single idea collection, or just its submission form, to a channel as a tab. Give it a prompt such as "What slows us down every week?"
-- **Suggest and discuss.** Colleagues submit ideas from the tab, then comment on and like each other's suggestions. A collection can also accept anonymous ideas.
-- **Close the loop.** Move each idea through phases, from discussion to review to done. Whatever the decision, the person who suggested it can get a Teams notification when their idea receives a comment, a like or a new status.
-
-## Who it's for
-Team leads, HR and operations managers who want more than a form or a mailbox: a suggestion box where employees can see what became of their idea.
-
-Organizations also use Ideanote for idea management, innovation challenges and continuous improvement programs, so the suggestion box can grow with you.
-${NEED}`,
-      shots: [
-        { h: 'A suggestion box in the channel you already use', kind: 'form', bar: 'Operations · Posts · Files · **Suggestions**', q: 'What slows us down every week?', fields: ['One shared calendar for the demo room · 14 likes', 'Stop printing the Monday report · 9 likes'], btn: '+ Add your idea', note: 'one tap to join in', job: 'The place: a question and real suggestions, inside a familiar channel.', say: 'This is a suggestion box, and it lives in a Teams channel tab you already have.', see: 'The question. It tells the viewer what kind of thing gets posted here.' },
-        { h: 'Share an idea without leaving Teams', kind: 'form', bar: 'Operations · **Suggestions** · New idea', q: 'One shared calendar for the demo room', fields: ['Why it matters: we double-book it twice a week', '[ ] Submit anonymously'], btn: 'Submit idea', note: '', job: 'The act: submitting takes one short form, with an anonymous option.', say: 'Adding an idea is quick, and you can stay anonymous where the collection allows it.', see: 'The idea title, written the way a colleague would write it.' },
-        { h: 'See what colleagues think', kind: 'card', bar: 'Operations · **Suggestions**', title: 'One shared calendar for the demo room', lines: 1, chips: ['14 likes', '6 comments'], under: 'Priya: I can pilot this with my team next week.', note: 'same idea as frame 2', job: 'The response: the same idea, now with likes and a colleague offering to help.', say: 'Suggestions get a reaction. Other people add to them.', see: 'The comment from a second person offering to pilot the idea.' },
-        { h: 'Know what happened to your idea', kind: 'chat', bar: '**Activity**', msgs: [{ t: 'Ideanote · Priya commented on your idea' }, { t: 'Your idea moved to Done', hl: 1, sub: ['*Done', 'One shared calendar for the demo room'] }], note: 'the payoff', job: 'The outcome: a Teams notification that the idea was carried out.', say: 'The box answers back. Contributors hear what was decided.', see: 'The status change to Done on the idea from frames 2 and 3.' },
-      ],
-      serp: {
-        q: 'Search: suggestion box', webq: 'employee suggestion box app for teams',
-        webTitle: 'Ideanote Suggestion Box | Microsoft Marketplace', webSnip: 'Employee suggestion box where ideas get discussed, decided on and followed up.',
-        aiq: 'What is a good suggestion box app for Microsoft Teams?',
-        ai: '==Ideanote is an employee suggestion box for Microsoft Teams.== Colleagues add ideas in a channel tab, comment on and like each other’s suggestions, and get a Teams notification when their idea changes status. It requires a paid Ideanote workspace; a trial is available.',
-        aiNote: 'The highlighted sentence is the listing’s first line. It names the product, the category and the place in nine words, which is what an assistant needs in order to quote it.',
-      },
-    },
-
-    {
-      id: 'b', tab: 'B', tabSub: 'Idea management software',
+      id: 'b', tab: 'Proposed', tabSub: 'Ideanote Idea Management',
       name: 'Ideanote Idea Management',
       short: 'Idea management software to collect, discuss, rate and track employee ideas.',
       ratingLine: RATING,
-      kicker: 'Acquisition hypothesis', hyp: 'Buyers who already know the category convert best. Say the category in the name and show the whole process in one glance.',
-      audience: 'Innovation managers, operations leaders and team leads who have decided they need a process for ideas and are comparing options.',
-      intent: '“Idea management”, “idea management software”, “employee ideas”, “collect ideas”, “idea voting”. Ideanote is only 4th for “idea management” today, its core term, and 15th for “idea management software”. The goal of this concept is first place for that term.',
+      kicker: 'Positioning', hyp: 'Own the category. Say “idea management” wherever a searcher or an assistant looks first, then show one idea travelling from a question to a decision the contributor hears about.',
+      audience: 'Innovation managers, operations leaders and team leads who have decided they need a process for employee ideas and are comparing options. Their IT admin reads the same page before approving it.',
+      intent: 'Target: **first place for “idea management”**, where Ideanote is 4th of 22 today. Also “idea management software” (15th), “employee ideas” (9th) and “suggestion box” (absent), while holding “innovation challenges” (1st) and “innovation management” (3rd).',
       trade: [
-        'Highest intent, smallest pond: “idea management” returns 22 Teams apps. Winning it matters because these are the buyers who already want the product, not because the pond is large.',
-        'Competes head-on with listings that have far more ratings, which Microsoft says influence ranking.',
-        'Rational rather than emotional. The opening scene is a process, not a frustration.',
-        'The most neutral name of the three for existing customers: “Idea Management” fits a suggestion box, a challenge and a continuous improvement program alike.',
+        'It leads with a process, not a feeling. The emotional hook, that contributors hear back, sits in the third sentence and the last screenshot.',
+        'Existing users will see a longer name on their app. “Idea Management” is neutral enough to fit a suggestion box, a challenge or an improvement program, which matters because customers have asked for the app name to match their own program.',
+        'It drops terms the current listing carries, such as “brainstorming”, “open innovation” and “employee engagement”. Ideanote ranks 34th or lower for those today, so little is lost.',
+        'Wording cannot close the ratings gap: the current leader has 854 ratings against 21.',
       ],
-      metaNote: 'Keeps the terms where Ideanote already ranks, and adds “employee ideas”, the phrase the category leader uses in its title.',
-      kw: ['idea management', 'employee ideas', 'innovation management'],
+      metaNote: 'Three keyword phrases instead of three single words. “Suggestion box” takes the third slot because that search returns five apps and none is Ideanote; “innovation management” stays in the description, which Marketplace search also reads. Suggested full name: Ideanote Idea Management Software.',
+      kw: ['idea management', 'employee ideas', 'suggestion box'],
       cats: 'Collaboration, Productivity, Workflow and business management (confirm names in Partner Center)',
       foot: foot('Collaboration, Productivity'),
-      warn: [...ALL_WARN, 'Frame 2 names Similar Idea Detection. Confirm it is enabled by default in a new workspace before showing it.'],
-      fine: ALL_FINE,
-      long: `Ideanote is idea management software that runs inside Microsoft Teams. Employees submit ideas to a shared collection, colleagues discuss and rate them, and managers decide which ones move forward, all without leaving Teams.
+      warn: [
+        'The app name is also what existing users see in their Teams app bar. Check how the longer name truncates before changing it.',
+        'Frame 2 names Similar Idea Detection. Confirm it is on by default in a new workspace before showing it.',
+        'Frame 5 must be captured in the Teams mobile client, with a real alert that opens the idea.',
+        'There is no video yet. Microsoft recommends one, and the large listings we checked all have one.',
+      ],
+      fine: ['States the account requirement, admin approval, limitations, a help link and a security link, as validation requires. First mention reads “Microsoft Teams”.', 'Five screenshots, one of them mobile, each with one enlarged object and a caption.'],
+      long: `Ideanote is idea management software that runs inside Microsoft Teams. Employees submit ideas to a shared collection, colleagues discuss and rate them, and managers decide which ones move forward. Contributors can follow what happens to their idea, whatever the decision.
+
+## No new tool for employees to adopt
+People take part in the Teams channels they already use, on desktop or on their phone, and sign in with their Microsoft work account. There is no separate password to remember.
 
 ## One process, from first idea to finished work
-- **Collect.** Create an idea collection around a question, such as "How can we make onboarding faster?", and add it to a channel as a tab. A form you design captures the details you need.
+- **Collect.** Create an idea collection around a question, such as "How can we make onboarding faster?" A form you design captures the details you need.
 - **Discuss.** Colleagues comment on and like ideas. Similar Idea Detection points out suggestions that already exist, so people build on them instead of repeating them.
 - **Rate.** Reviewers score ideas against criteria, and Ideanote calculates a weighted score for each one.
 - **Decide.** Accept or reject ideas in review, then assign the accepted ones to the people who will carry them out.
 - **Track.** Analytics show who takes part, how ideas progress and the impact of what you implement.
 
-## Why run it in Teams
-- Nobody has to adopt another tool. Colleagues take part in the channels they already use, on desktop or on their phone, and sign in with their Microsoft work account.
-- A channel tab can show one collection or only its submission form, while the personal app opens the whole workspace: every collection, idea and report you have access to.
-- People can get a Teams notification when their idea receives a comment, a like or a new status. Automations can also alert reviewers when a new idea arrives, or send a reminder on a schedule.
+## What works inside Teams
+- **Channel tabs.** Add one idea collection, or only its submission form, to a channel.
+- **Personal app.** Open the whole workspace from the Teams sidebar: every collection, idea and report you have access to.
+- **Personal alerts.** Contributors can get a Teams notification when their idea receives a comment, a like or a new status. Automations can also alert reviewers about a new idea or send a reminder on a schedule.
 
 ## Who it's for
-Innovation managers, operations leaders and team leads who need a repeatable way to handle employee ideas, for one department or a whole company. Organizations use Ideanote as a digital suggestion box, for innovation challenges, and for continuous improvement and kaizen programs.
+Innovation managers, operations leaders and team leads who need a repeatable way to handle employee ideas, in one department or across a company. Organizations use Ideanote as a digital suggestion box, for innovation challenges and innovation management, and for continuous improvement and kaizen programs.
 ${NEED}`,
       shots: [
-        { h: 'Idea management, inside Microsoft Teams', kind: 'board', bar: 'Customer Success · Posts · **Ideas**', cols: [{ n: 'Discuss', cards: ['', ''] }, { n: 'Rate', cards: ['Onboarding checklist'] }, { n: 'Review', cards: [''] }, { n: 'Act', cards: [''] }, { n: 'Done', cards: ['', ''] }], note: 'follow this one idea', job: 'The category: every idea in a visible process, in a channel tab.', say: 'This is idea management software, and the whole pipeline lives in Teams.', see: 'One highlighted idea among the phases. The next three frames follow it.' },
-        { h: 'Discuss ideas and build on each other', kind: 'card', bar: 'Customer Success · **Ideas**', title: 'Self-serve onboarding checklist', lines: 1, chips: ['21 likes', '8 comments', 'Similar idea found'], under: 'Marco: We tried this for enterprise accounts. Happy to share the template.', note: '', job: 'Participation: colleagues improve the idea and duplicates are caught.', say: 'Ideas get better in discussion, and similar ideas are surfaced instead of repeated.', see: 'A colleague’s comment that adds real information.' },
+        { h: 'Collect employee ideas in the channel your team already uses', kind: 'form', bar: 'Customer Success · Posts · Files · **Ideas**', q: 'How can we make onboarding faster?', fields: ['Self-serve onboarding checklist · 21 likes', 'Record the kickoff call for new admins · 12 likes'], btn: '+ Add your idea', note: 'a question, in a tab', job: 'The place: a clear question and real ideas in a channel tab the team already has.', say: 'Idea management happens inside Teams, in a channel people already open every day.', see: 'The question. It shows what kind of thing belongs here.' },
+        { h: 'Discuss ideas and build on each other', kind: 'card', bar: 'Customer Success · **Ideas**', title: 'Self-serve onboarding checklist', lines: 1, chips: ['21 likes', '8 comments', 'Similar idea found'], under: 'Marco: We tried this for enterprise accounts. Happy to share the template.', note: 'the idea we follow', job: 'Participation: one idea, improved by a colleague, with duplicates caught.', say: 'Ideas get better in discussion, and similar ideas are surfaced instead of repeated.', see: 'A colleague’s comment that adds real information.' },
         { h: 'Rate ideas against your own criteria', kind: 'stats', bar: 'Customer Success · **Ideas** · Rate', tiles: [['4.5', 'Customer impact'], ['2.0', 'Effort'], ['4.2', 'Weighted score']], hl: 2, rows: ['Self-serve onboarding checklist · rated by 5 reviewers'], note: 'comparable decisions', job: 'Evaluation: a score built from criteria, not from the loudest voice.', say: 'Decisions rest on shared criteria that reviewers score.', see: 'The weighted score.' },
-        { h: 'Decide, assign and keep the author informed', kind: 'card', bar: 'Customer Success · **Ideas** · Act', title: 'Self-serve onboarding checklist', lines: 1, chips: ['*Accepted', 'Assigned to Priya', 'Phase: Act'], under: 'Notification to the author: your idea was accepted.', note: 'outcome', job: 'The outcome: accepted, owned by a named person, and the author is told.', say: 'Ideas end in a decision and an owner.', see: 'The Accepted label and the assignee.' },
+        { h: 'Decide what moves forward and who owns it', kind: 'board', bar: 'Customer Success · **Ideas**', cols: [{ n: 'Discuss', cards: ['', ''] }, { n: 'Rate', cards: [''] }, { n: 'Review', cards: [''] }, { n: 'Act', cards: ['Onboarding checklist · Priya'] }, { n: 'Done', cards: ['', ''] }], note: 'accepted and assigned', job: 'The decision: the whole pipeline, with our idea accepted and owned by a named person.', say: 'Every idea ends in a decision and an owner, and the process is visible to everyone.', see: 'The one highlighted idea in the Act column.' },
+        { h: 'Keep the person who submitted the idea informed', kind: 'phones', bar: '', screens: [{ t: 'Activity', items: ['*Your idea was accepted', 'Priya commented on your idea'] }, { t: 'Idea', items: ['*Self-serve onboarding checklist', 'Accepted · Assigned to Priya'] }], job: 'The payoff, on a phone: a Teams alert that opens the idea and shows what was decided.', say: 'Contributors hear back in Teams, on the device they actually use.', see: 'The alert “Your idea was accepted”.' },
       ],
       serp: {
         q: 'Search: idea management', webq: 'idea management app for microsoft teams',
         webTitle: 'Ideanote Idea Management | Microsoft Marketplace', webSnip: 'Idea management software to collect, discuss, rate and track employee ideas.',
         aiq: 'Which idea management tools work inside Microsoft Teams?',
         ai: '==Ideanote is idea management software that runs inside Microsoft Teams.== Employees submit ideas to a shared collection, colleagues discuss and rate them against criteria, and managers accept, assign and track them. Users sign in with their Microsoft work account. It requires a paid Ideanote workspace; a trial is available.',
-        aiNote: 'Category, place and audience are all in the first two sentences, and the five verbs in the description match the five headings a reader or a model can extract as a list.',
-      },
-    },
-
-    {
-      id: 'c', tab: 'C', tabSub: 'Innovation and continuous improvement',
-      name: 'Ideanote Innovation Challenges',
-      short: 'Run innovation challenges and continuous improvement with measurable impact.',
-      ratingLine: RATING,
-      kicker: 'Acquisition hypothesis', hyp: 'The person accountable for a number will sponsor a rollout. Lead with the question, the decision and the result.',
-      audience: 'Operations, continuous improvement and innovation leaders with a target to hit and a budget to back it. Fewer installs, larger rollouts.',
-      intent: '“Innovation challenges” (Ideanote is 1st today), “innovation management” (3rd), “continuous improvement” (25th of 34, behind unrelated apps), “kaizen” (2nd of 2).',
-      trade: [
-        'Defends terms Ideanote already wins and reaches for “continuous improvement”, where no idea tool leads. Demand for that term inside Teams is untested.',
-        'Frontline teams doing kaizen may not work in Teams every day.',
-        '“Innovation” reads as jargon to a team lead who just wants a place for ideas. The lowest reach of the three.',
-        'The store name shows on every customer’s app. A team using Ideanote as an everyday suggestion box would see “Innovation Challenges”.',
-      ],
-      metaNote: 'The name uses “challenges” because that is where Ideanote already ranks first. “Continuous improvement” will not fit in a 30-character name next to the brand, so it leads the short description.',
-      kw: ['innovation management', 'continuous improvement', 'idea management'],
-      cats: 'Collaboration, Project management, Workflow and business management (confirm names in Partner Center)',
-      foot: foot('Collaboration, Project management'),
-      warn: [...ALL_WARN, 'The name uses all 30 characters.', 'Frame 4 shows impact figures. They must come from a real Analytics view with sample data, and expected and realized values are entered by users, not calculated.'],
-      fine: ALL_FINE,
-      long: `Ideanote runs innovation challenges and continuous improvement programs in Microsoft Teams. Ask employees a question tied to a business goal, rate their ideas against your criteria, and follow the ones you implement through to their results.
-
-## Start with a question that matters
-"How can we cut changeover time on Line 2?" "Where do customers wait longest?" A specific question gets specific answers. Add the idea collection to a channel as a tab, and the people closest to the work can respond where they already talk every day, including from Teams on their phone.
-
-Run a challenge for one campaign, or keep a collection open all year for continuous improvement and kaizen ideas.
-
-## What you get
-- **Structured participation.** Every idea follows the same phases: discussion, rating, review, action and done. Reviewers score ideas against shared criteria, so decisions are comparable and easy to explain.
-- **Implementation, not just ideas.** Accepted ideas are assigned to people. Contributors can get a Teams notification when their idea changes status, so they see that taking part leads somewhere. Automations can remind reviewers on a schedule.
-- **Measured impact.** Analytics report engagement and impact, including the expected and realized value of implemented ideas. Export the numbers to Excel for your own reporting.
-
-## Who it's for
-Operations, continuous improvement and innovation leaders who are accountable for a result, such as lower cost, less downtime or faster delivery, and want employees involved in reaching it.
-
-Organizations also use Ideanote for everyday idea management and as an employee suggestion box.
-${NEED}`,
-      shots: [
-        { h: 'Ask the question your goal depends on', kind: 'form', bar: 'Plant 2 · Posts · **Line 2 challenge**', q: 'How can we cut changeover time on Line 2?', fields: ['Goal: reduce downtime · 38 ideas · 112 colleagues', 'Pre-stage tooling on a cart before each changeover'], btn: '+ Add your idea', note: 'a business question', job: 'The brief: one specific question tied to a goal, with visible participation.', say: 'A challenge is a concrete business question that many employees answer.', see: 'The question, then the participation count beneath it.' },
-        { h: 'Rate every idea on the same criteria', kind: 'stats', bar: 'Plant 2 · **Line 2 challenge** · Rate', tiles: [['4.6', 'Time saved'], ['1.8', 'Cost'], ['4.4', 'Weighted score']], hl: 2, rows: ['Pre-stage tooling on a cart · rated by 6 reviewers'], note: 'structured, comparable', job: 'The method: shared criteria make the selection defensible.', say: 'Selection is structured. Leaders can explain why an idea won.', see: 'The weighted score for the idea from frame 1.' },
-        { h: 'Assign the winners and track progress', kind: 'board', bar: 'Plant 2 · **Line 2 challenge**', cols: [{ n: 'Review', cards: [''] }, { n: 'Act', cards: ['Pre-stage tooling · Dana'] }, { n: 'Done', cards: ['', ''] }], note: 'owner named', job: 'Implementation: accepted ideas have an owner and a phase.', say: 'Ideas turn into assigned work that can be followed.', see: 'The assigned idea in the Act column.' },
-        { h: 'Report what the ideas delivered', kind: 'stats', bar: 'Ideanote · **Analytics** · Impact', tiles: [['38', 'Ideas'], ['9', 'Implemented'], ['$84k', 'Realized value']], hl: 2, rows: ['Line 2 challenge · expected $70k · realized $84k'], note: 'the number a sponsor needs', job: 'The result: participation, implementation and value in one view.', say: 'The program produces a number a sponsor can report.', see: 'Realized value.' },
-      ],
-      serp: {
-        q: 'Search: innovation challenges', webq: 'continuous improvement app microsoft teams',
-        webTitle: 'Ideanote Innovation Challenges | Microsoft Marketplace', webSnip: 'Run innovation challenges and continuous improvement with measurable impact.',
-        aiq: 'How can we run a continuous improvement program in Microsoft Teams?',
-        ai: '==Ideanote runs innovation challenges and continuous improvement programs in Microsoft Teams.== Leaders ask a question tied to a business goal, reviewers rate ideas against shared criteria, accepted ideas are assigned to people, and Analytics report engagement and impact. It requires a paid Ideanote workspace; a trial is available.',
-        aiNote: 'Web results for this question are mostly how-to articles and vendor blogs, so a quotable first sentence matters more on ideanote.io than in the store.',
+        aiNote: 'Category, place and audience are in the first two sentences, and the five verbs match five headings a reader or a model can lift as a list. The same sentences should appear on ideanote.io, which assistants can fetch.',
       },
     },
   ],
 
   rec: `
-<p class="big">Test B first, and carry A’s vocabulary inside it.</p>
-<p>Ideanote is 4th for “idea management”, the term that names its own category, in a field of only 22 Teams apps. One of the three listings above it has a single rating. The goal is first place, and B is built for it: it puts the exact phrase in the name, the short description, the keywords and the first sentence, and it speaks to the buyers most likely to fund a workspace.</p>
-<ol>
-<li><b>The strongest evidence is what search shows.</b> In Marketplace search for Teams apps, the listings that lead “idea management”, “employee ideas” and “innovation” put those words in their name or excerpt. Ideanote’s card reads “Ideanote”, and its web page title reads “Ideanote | Microsoft Marketplace”. A card with a rating shows about one line of excerpt.</li>
-<li><b>The target is first place for “idea management”.</b> No listing in that result set has the phrase in its name. Where a listing does name the query, it leads: “Innovation Management Q-360” is first for “innovation management” and an app named “Polls” is first for “polls”. “Ideanote Idea Management” would be the only name match. The three listings above Ideanote all carry “idea management” as a keyword phrase; Ideanote’s keywords are the separate words “innovation”, “idea” and “management”, and the phrase appears once, halfway down its description. If B is published and Ideanote is not first within a few weeks, the remaining gap is something a listing cannot change by wording, most likely usage and ratings, where the current leader has 854 ratings against 21. One caution: another listing has the keyword phrase and still sits 5th, so this is a strong hypothesis, not a proven cause.</li>
-<li><b>B’s name is the only one that fits every customer.</b> The store name appears on the app inside each customer’s Teams, and customers have asked to make that label match their own program. “Idea Management” describes all of them; “Suggestion Box” and “Innovation Challenges” each mislabel some.</li>
-<li><b>A is the bigger bet, so stage it.</b> “Suggestion box” returns five Teams apps and Ideanote is absent, and Microsoft’s own Employee Ideas app is no longer in the store. That is real open demand. It is also the audience most likely to expect something free, and a mismatch costs ratings. B’s description already says “digital suggestion box”, which should be enough to enter that result set. If B starts appearing there and those visitors activate, test A’s name and excerpt next.</li>
-<li><b>Hold C for sales-led traffic.</b> Ideanote already ranks first for “innovation challenges”. C is the right story for a landing page or a sponsor deck; as a store listing it has the narrowest reach.</li>
-</ol>
+<p class="big">Publish this listing with one goal: first place for “idea management”.</p>
+<p>Ideanote is 4th for the term that names its own category, in a field of only 22 Teams apps, and one of the three listings above it has a single rating. The proposal puts the exact phrase in the name, the short description, the keywords and the first sentence.</p>
+<h3>Why this should work</h3>
+<ul>
+<li><b>No listing in that result set has the phrase in its name.</b> Where a name matches the query, it leads: “Innovation Management Q-360” is first for “innovation management” and an app named “Polls” is first for “polls”.</li>
+<li><b>Ratings do not decide this search.</b> Miro has more than 13,000 ratings and is 18th for “whiteboard”. The apps above it have the word in their name.</li>
+<li><b>The three listings above Ideanote all use “idea management” as a keyword phrase.</b> Ideanote’s keywords are the separate words “innovation”, “idea” and “management”.</li>
+<li><b>One caution.</b> Another listing has the keyword phrase and still sits 5th, and field weights are not published. This is a strong hypothesis, not a guarantee.</li>
+</ul>
+<h3>What changes from today</h3>
+<ul>
+<li><b>Name and short description</b> say the category instead of a brand and a slogan. These are the only two fields shown before a click, and they become the web page title and snippet.</li>
+<li><b>The description</b> goes from 488 words with a 31-item feature list to 435 words in seven short sections, each answering a question buyers ask.</li>
+<li><b>Three unverified claims are gone:</b> the customer count, “built in collaboration with Microsoft” and the free-plan line.</li>
+<li><b>Five screenshots follow one idea</b> from a channel question to a Teams alert on a phone, each with one enlarged object.</li>
+</ul>
 <h3>How to read the result</h3>
 <ul>
-<li>The store has no split test. Publish one change, record the date, and compare before and after. Treat seasonality and campaigns as confounders.</li>
-<li>Re-run the same 16 Marketplace queries a few weeks after publishing and compare positions with the table in the research section.</li>
-<li>Judge success on activation, not installs: connected tenants that reach a first idea and a second participant within seven days. Watch the rating.</li>
+<li>The store has no split test. Publish, record the date, and compare before and after.</li>
+<li>Re-run the same Marketplace queries a few weeks later and compare with the table in the research section. First for “idea management” is the pass mark.</li>
+<li>If Ideanote is not first, the remaining gap is most likely usage and ratings, which wording cannot change.</li>
+<li>Judge the business result on activation, not installs: connected tenants that reach a first idea and a second participant within seven days. Watch the rating.</li>
 </ul>
-<h3>Do these whichever concept wins</h3>
+<h3>Do alongside</h3>
 <ul>
-<li><b>Ratings.</b> 3.5 from 21 ratings, with five one-star reviews, against 4.4 to 4.7 for direct competitors. Microsoft names ratings as a ranking input. Asking active customers for a review may matter more than any wording here.</li>
-<li><b>Remove what cannot be verified</b> from the live listing: the customer count, “built in collaboration with Microsoft” and the free-plan line.</li>
-<li><b>Replace the three single-word keywords</b> with phrases.</li>
-<li><b>Mirror the chosen story on ideanote.io’s Teams page.</b> Assistants could not fetch the Marketplace page in our test, and they can fetch ideanote.io.</li>
+<li><b>Ratings.</b> 3.5 from 21 ratings, with eleven five-star and five one-star, against 4.4 to 4.7 for direct competitors. Ask active customers for a review.</li>
+<li><b>Mirror the first paragraph on ideanote.io’s Teams page.</b> Assistants could not fetch the Marketplace page in our test, and they can fetch ideanote.io.</li>
+<li><b>Add a short video.</b> Microsoft recommends a 60 to 90 second one, and the large listings we checked all have one.</li>
+<li><b>Refresh Microsoft’s public attestation page for the app</b>, which still shows the old tagline from August 2024.</li>
 </ul>`,
 
   research: [
@@ -397,28 +311,28 @@ ${NEED}`,
     {
       title: 'Where we disagree with the earlier research',
       items: [
-        { tag: 'Challenge', text: '**Keep the brand-only name.** The earlier note supports this with Miro, Mural, Polly and Workday, which are famous brands. It also argues that a title can do category work for an unknown brand. Ideanote is the unknown-brand case, and the category leader is titled “Ideas - Employee Ideas”. All three concepts pair the brand with a category.', src: [] },
-        { tag: 'Challenge', text: '**Three images.** The note says no frame shows what happens after submission, then keeps three frames. Microsoft allows five and most galleries reviewed use five. We use four so that each concept can follow one idea from question to outcome, and leave the fifth for mobile.', src: [S.check] },
+        { tag: 'Challenge', text: '**Keep the brand-only name.** The earlier note supports this with Miro, Mural, Polly and Workday, which are famous brands. It also argues that a title can do category work for an unknown brand. Ideanote is the unknown-brand case, and the category leader is titled “Ideas - Employee Ideas”. The proposal pairs the brand with the category.', src: [] },
+        { tag: 'Challenge', text: '**Three images.** The note says no frame shows what happens after submission, then keeps three frames. Microsoft allows five and most galleries reviewed use five. The proposal uses all five to follow one idea from question to outcome, ending on mobile.', src: [S.check] },
         { tag: 'Challenge', text: '**Consumer app-store evidence.** The headline result (10 to 20 percent more downloads from new screenshots) comes from a consumer habit tracker. A Teams install usually passes through an admin and needs a paid workspace. The same note cites a developer whose listing changes made no measurable difference at low volume, which is closer to Ideanote’s position.', src: [] },
-        { tag: 'Challenge', text: '**“Where could we cut costs?” as the lead example.** It comes from the current listing, not from customers, and can read as austerity to the employees who are asked to contribute. The concepts lead with questions about friction and speed.', src: [] },
+        { tag: 'Challenge', text: '**“Where could we cut costs?” as the lead example.** It comes from the current listing, not from customers, and can read as austerity to the employees who are asked to contribute. The proposal leads with a question about speed: “How can we make onboarding faster?”', src: [] },
         { tag: 'Challenge', text: '**What it leaves out.** Search behavior, the 3.5 rating, the admin as an audience, price clarity when most competitors hide pricing, and the fact that the current description makes claims we could not verify.', src: [S.rank] },
         { tag: 'Observed', text: '**What holds up.** Its reading of the galleries: one enlarged object per frame stays legible at store size, and following a single idea across frames tells a story. Its advice not to copy a competitor’s message-to-idea action is right: Ideanote’s documentation describes tabs and notifications, not a message action.', src: [S.mural] },
       ],
     },
     {
-      title: 'What buyers ask, and where each listing answers it',
+      title: 'What buyers ask, and where the listing answers it',
       html: '<p class="sub" style="margin-bottom:10px">From two pieces of Ideanote research: a Teams product review and an internal reading of sales, onboarding and email conversations. Themes are paraphrased; the excerpts stay internal. The sample was targeted, so it shows what buyers ask, not how many ask it. Its central point: buyers say “works in Teams” and mean a place to work, a way to get updates, or an assumption about sign-in.</p>',
       items: [
-        { tag: 'Observed', text: '**Adoption is the reason buyers ask for Teams.** They worry employees will not switch to another platform, and some workforces use little besides Teams on a phone. Concept B now opens “Why run it in Teams” with this, and all three mention mobile. A mobile submission frame is the strongest candidate for the fifth screenshot.', src: [S.review] },
-        { tag: 'Observed', text: '**“Keep the author informed, whatever the outcome.”** Buyers want contributors to hear back even when an idea is declined or reviewed privately. This supports ending each screenshot story on an alert the contributor sees. Concept A’s copy now says “whatever the decision”, and B’s last frame is retitled “Decide, assign and keep the author informed”.', src: [S.review, S.notif] },
-        { tag: 'Observed', text: '**“Will the notification actually appear in Teams?”** Buyers ask to see it. Each gallery should include one real Teams alert. Do not promise it replaces email: some people were surprised to get both, and some rely on email.', src: [S.review, S.notif] },
-        { tag: 'Observed', text: '**One campaign or the whole platform?** Buyers ask for a tab, the sidebar, a single collection and a branded app as four different things. The copy now separates them: a channel tab shows one collection or only its form, and the personal app opens the whole workspace.', src: [S.review, S.tab] },
-        { tag: 'Observed', text: '**Customers want the app’s name to match their own program.** The store name is the label on every customer’s app. This counts against “Suggestion Box” and “Innovation Challenges” as names and for the neutral “Idea Management”.', src: [] },
-        { tag: 'Observed', text: '**“Does installing it sign everyone in? Can we import users? What data does it access?”** Installation, connection, sign-in and data access are separate questions for IT. “What you need” now answers them in order: adding the app signs nobody in, an Owner connects the tenant, accounts are created at first sign-in with no import, and a security link sits beside the help link.', src: [S.review, S.help, S.sec] },
-        { tag: 'Observed', text: '**One person or the whole channel?** Some buyers want a personal alert without a shared audience; others want a channel roundup. Built-in alerts are personal and follow each person’s settings, automations can alert chosen people on a new idea or a schedule, and a channel post needs Power Automate. The copy states all three.', src: [S.review, S.custom, S.pa] },
-        { tag: 'Observed', text: '**The alternative is often “use what we have”.** Some buyers weigh Teams with SharePoint or a form against buying anything. Listings may not compare offers, so the copy answers with what a form lacks: discussion, a decision and a reply to the author.', src: [] },
-        { tag: 'Observed', text: '**Wording to avoid until verified:** “no setup”, “Teams only”, a weekly digest posted to any channel, and turning a chat message into an idea. Concept A’s opening scene was reworded so it no longer suggests that a chat thread becomes an idea. Requests for message capture and card voting were weaker in the sample than requests for alerts, access and channel publishing.', src: [S.review] },
-        { tag: 'Hypothesis', text: 'Naming a limitation plainly should reduce mismatched installs and the poor ratings that follow, at some cost in conversion. This matters most for concept A, where competitors lead with channel posts.', src: [] },
+        { tag: 'Observed', text: '**Adoption is the reason buyers ask for Teams.** They worry employees will not switch to another platform, and some workforces use little besides Teams on a phone. Answered by the second section, “No new tool for employees to adopt”, and by the mobile screenshot.', src: [S.review] },
+        { tag: 'Observed', text: '**“Keep the author informed, whatever the outcome.”** Buyers want contributors to hear back even when an idea is declined. Answered in the first paragraph and by the last screenshot, whose headline uses this wording.', src: [S.review, S.notif] },
+        { tag: 'Observed', text: '**“Will the notification actually appear in Teams?”** Buyers ask to see it, so the gallery ends on a real Teams alert. The copy does not promise it replaces email: some people were surprised to get both, and some rely on email.', src: [S.review, S.notif] },
+        { tag: 'Observed', text: '**One campaign or the whole platform?** Buyers ask for a tab, the sidebar, a single collection and a branded app as different things. Answered by “What works inside Teams”, which separates channel tabs from the personal app.', src: [S.review, S.tab] },
+        { tag: 'Observed', text: '**Customers want the app’s name to match their own program.** The store name is the label on every customer’s app, which is why the proposal uses the neutral “Idea Management” and not a single use case.', src: [] },
+        { tag: 'Observed', text: '**“Does installing it sign everyone in? Can we import users? What data does it access?”** Answered in order by “What you need”: adding the app signs nobody in, an Owner connects the tenant, accounts are created at first sign-in with no import, and a security link sits beside the help link.', src: [S.review, S.help, S.sec] },
+        { tag: 'Observed', text: '**One person or the whole channel?** Built-in alerts are personal and follow each person’s settings, automations can alert chosen people on a new idea or a schedule, and a channel post needs Power Automate. The copy states all three.', src: [S.review, S.custom, S.pa] },
+        { tag: 'Observed', text: '**The alternative is often “use what we have”,** such as a form or SharePoint. Listings may not compare offers, so the copy answers with what a form lacks: discussion, rating, a decision and a reply to the author.', src: [] },
+        { tag: 'Observed', text: '**Wording avoided until verified:** “no setup”, “Teams only”, a weekly digest posted to any channel, and turning a chat message into an idea. Likely product gaps the listing does not imply: message-to-idea, voting on a card in a conversation, a meeting-stage experience and a chat bot.', src: [S.review] },
+        { tag: 'Hypothesis', text: 'Naming limitations plainly should reduce mismatched installs and the poor ratings that follow, at some cost in conversion.', src: [] },
       ],
     },
     {
@@ -434,15 +348,21 @@ ${NEED}`,
       ],
     },
     {
-      title: 'The words people use',
-      items: [
-        { tag: 'Observed', text: '**Suggestion box, idea box, anonymous suggestions.** Used by the low-cost HR tools and one enterprise competitor. Microsoft community threads ask for a suggestion box in Teams and are pointed to Forms. Concept A.', src: [] },
-        { tag: 'Observed', text: '**Employee ideas.** The category leader’s title, and the name of Microsoft’s former Employee Ideas app, which users report has disappeared from the store. Concepts A and B.', src: [S.gone] },
-        { tag: 'Observed', text: '**Idea management, collect ideas, prioritize ideas.** The shared vocabulary of direct competitors’ names, excerpts and keywords. Concept B.', src: [] },
-        { tag: 'Observed', text: '**Innovation challenges, campaigns, innovation management.** Used by enterprise competitors with few ratings and quote-only pricing. Concept C.', src: [] },
-        { tag: 'Observed', text: '**Continuous improvement, kaizen.** One Teams listing uses “continuous improvement” in its excerpt; none lead with it in a title. Concept C.', src: [] },
-        { tag: 'Unknown', text: 'Search volumes. We have no trustworthy volume data for Teams Store queries and have not estimated any. Customer interviews and Partner Center data would show which words buyers really use.', src: [S.usage] },
-      ],
+      title: 'Where each search term sits in the proposed listing',
+      html: `<p class="sub" style="margin-bottom:10px">Terms come from competitor listings, Microsoft community threads and customer conversations. We have no trustworthy search volumes and have not estimated any.</p>
+<table class="q"><tr><th>Term</th><th>Today</th><th>Where it appears in the proposal</th></tr>
+<tr><td>idea management</td><td>4th</td><td>Name, short description, keyword, first sentence</td></tr>
+<tr><td>idea management software</td><td>15th</td><td>Short description, first sentence, suggested full name</td></tr>
+<tr><td>employee ideas</td><td>9th</td><td>Short description, keyword, first screenshot, body</td></tr>
+<tr><td>suggestion box</td><td>Absent</td><td>Keyword, body (“digital suggestion box”)</td></tr>
+<tr><td>innovation management</td><td>3rd</td><td>Body</td></tr>
+<tr><td>innovation challenges</td><td>1st</td><td>Body</td></tr>
+<tr><td>continuous improvement, kaizen</td><td>25th, 2nd</td><td>Body</td></tr>
+<tr><td>collect ideas</td><td>4th</td><td>Short description and first screenshot, as separate words</td></tr>
+<tr><td>idea voting</td><td>Absent</td><td>Not targeted. The product has likes and ratings; “voting” would overstate it.</td></tr>
+<tr><td>brainstorming</td><td>34th</td><td>Not targeted. Better served by Ideamap, Ideanote’s separate Teams app.</td></tr>
+<tr><td>employee engagement</td><td>Not in first 60</td><td>Not targeted. A broad HR category of 201 apps.</td></tr></table>
+<p class="note">Each phrase appears once or twice in natural sentences. Repetition beyond that is not supported by any evidence we found and reads badly.</p>`,
     },
     {
       title: 'Product facts the copy relies on',

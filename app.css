@@ -173,3 +173,11 @@ dialog::backdrop{background:rgba(20,20,24,.72)}
 .cl1,.cl2{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
 .cl1{-webkit-line-clamp:1}.cl2{-webkit-line-clamp:2}
 .cl1,.cl2,.st-short,.tile p{overflow-wrap:anywhere}
+
+.wf .ph.wide{width:27cqw}
+.wf .ph .b{font-size:2.2cqw;padding:.8cqw 1cqw}
+.wf .ph .hl{font-size:2.4cqw}
+.cmp{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cmp .wf{max-width:420px}
+.wf.m .wf-win{border:0}
+.wf.m .wf-rail,.wf.m .wf-bar{display:none}
