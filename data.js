@@ -268,7 +268,7 @@ ${NEED}`,
           job: 'Show how AI and automation turn a new idea into a summary and a Teams notification for the right reviewer.', say: 'AI summarizes and categorizes the idea. Routing rules decide who gets a personal notification in Teams.', see: 'Follow the solid line. Maya’s idea goes to Priya in Operations. Billing ideas take the other path.' },
         { kind: 'check', h: 'Full idea management in Teams',
           rows: [
-            'Full workspace in the Teams sidebar',
+            'Fully featured idea management workspace',
             'Channel tabs and submission forms',
             'Desktop and mobile access',
             'Challenges and suggestion boxes',
