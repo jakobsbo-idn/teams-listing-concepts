@@ -26,6 +26,9 @@ const S = {
   notif: ['Ideanote help: notifications', 'https://ideanote.io/help/notifications'],
   custom: ['Ideanote help: custom notifications', 'https://ideanote.io/help/custom-notifications'],
   pa: ['ideanote.io: Power Automate', 'https://ideanote.io/feature/microsoft-power-automate'],
+  html: ['Partner Center: supported HTML tags', MS + 'partner-center/marketplace-offers/supported-html-tags'],
+  pcheck: ['Partner Center: publishing checklist', MS + 'partner-center/marketplace-offers/checklist'],
+  mdq: ['Microsoft Q&A: Markdown in the manifest description', MS + 'answers/questions/1852279/long-description-in-teams-app-manifest-json-with-m'],
   mural: ['Microsoft: Mural on Teams', 'https://www.microsoft.com/en-us/microsoft-365/blog/2023/04/10/4-ways-isvs-like-mural-increase-revenue-and-retain-customers-on-microsoft-teams/'],
   usage: ['Partner Center: Teams apps usage', MS + 'partner-center/insights/teams-apps-usage'],
 };
@@ -77,7 +80,7 @@ window.DATA = {
       cats: 'Collaboration, Productivity · Industry: Manufacturing & Mobility',
       foot: [['Publisher', 'Ideanote ApS'], ['Works with', 'Microsoft Teams'], ['Categories', 'Collaboration, Productivity'], ['Pricing', 'Additional purchases required']],
       warn: [
-        'The description is written in Markdown, but the store field takes HTML. It contains no heading, bold, list or link tags, so the asterisks and bracketed links show as plain characters, as in this preview.',
+        'The Marketplace copy of the description is Markdown in a field that takes HTML. It has no heading, bold, list or link tags, so asterisks and bracketed links show as plain characters on the web, as in this preview. Inside Teams, which reads the manifest, the same Markdown should render.',
         '“2.000+ other businesses”: we could not find this count on Ideanote’s current website. Verify or remove.',
         '“Built in collaboration with Microsoft”: no public basis found, and validation rejects wording that implies co-branding.',
         '“Unpaid plan available”: the current pricing page shows one paid plan and a trial, no free plan.',
@@ -197,8 +200,10 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'Frame 2 names Similar Idea Detection. Confirm it is on by default in a new workspace before showing it.',
         'Frame 5 must be captured in the Teams mobile client, with a real alert that opens the idea.',
         'There is no video yet. Microsoft recommends one, and the large listings we checked all have one.',
+        'The short description opens with “Idea management”, which also appears in the name. Microsoft says a summary should not repeat the name. A reviewer could flag it; a fallback is “Collect, discuss, rate and track employee ideas, from first suggestion to decision.”',
+        'Microsoft’s Teams guidance suggests around 1,000 characters for the long description; Partner Center says most users read 300 to 500 words. This one follows the second.',
       ],
-      fine: ['Formatted as HTML (headings, lists, bold, links), which is what renders in the store. The copy-ready markup is below the preview.', 'States the account requirement, admin approval, limitations, a help link and a security link, as validation requires. First mention reads “Microsoft Teams”.', 'Five screenshots, one of them mobile, each with one enlarged object and a caption.'],
+      fine: ['Supplied in both formats Microsoft asks for: Markdown for the manifest and HTML for Partner Center, using only documented tags. Both are below the preview.', 'States the account requirement, admin approval, limitations, a help link and a security link, as validation requires. First mention reads “Microsoft Teams”.', 'Five screenshots, one of them mobile, each with one enlarged object and a caption.'],
       long: `Ideanote is idea management software that runs inside Microsoft Teams. Employees submit ideas to a shared collection, colleagues discuss and rate them, and managers decide which ones move forward. Contributors can follow what happens to their idea, whatever the decision.
 
 ## No new tool for employees to adopt
@@ -250,7 +255,7 @@ ${NEED}`,
 <ul>
 <li><b>Name and short description</b> say the category instead of a brand and a slogan. These are the only two fields shown before a click, and they become the web page title and snippet.</li>
 <li><b>The description</b> goes from 488 words with a 31-item feature list to 435 words in seven short sections, each answering a question buyers ask.</li>
-<li><b>The formatting will render.</b> Today’s description is Markdown in a field that takes HTML, so its headings, bullets and links show as asterisks and brackets. The proposal is supplied as HTML.</li>
+<li><b>The formatting will render in both places.</b> Microsoft asks for Markdown in the app manifest and HTML in Partner Center. Today the Marketplace listing holds Markdown, so its headings, bullets and links show as asterisks and brackets. The proposal comes in both formats.</li>
 <li><b>Three unverified claims are gone:</b> the customer count, “built in collaboration with Microsoft” and the free-plan line.</li>
 <li><b>Five screenshots follow one idea</b> from a channel question to a Teams alert on a phone, each with one enlarged object.</li>
 </ul>
@@ -284,7 +289,11 @@ ${NEED}`,
         { tag: 'Observed', text: 'A Marketplace result card shows icon, name, publisher, excerpt and rating. The page code clamps the excerpt to roughly one line when a rating is present. The web page title is the listing name plus “| Microsoft Marketplace”, and the meta description is the short description.', src: [S.list] },
         { tag: 'Observed', text: 'For “idea management” the order is Ideas - Employee Ideas (854 ratings), Ideawake (1 rating), Brightidea (214), then Ideanote (21). All three above carry “idea management” as a keyword phrase, and Ideawake also has it in its short description. Ideanote has neither.', src: [S.list] },
         { tag: 'Observed', text: 'Ratings do not decide position in this search. Miro has more than 13,000 ratings and “whiteboard” as a keyword, yet is 18th for “whiteboard”; the apps above it have the word in their name. Polly is 4th for “poll” and 22nd for “polls”, where an app named “Polls” leads.', src: [] },
-        { tag: 'Observed', text: 'Ideanote’s description markup contains only paragraph tags, with headings, bullets and links typed as Markdown (asterisks and square brackets). The listings with visible structure use HTML: headings, bold, lists and links appear as tags in Sideways 6, Ideawake, IdeaScale, Miro and Polly. Brightidea, Hives and Viima use plain paragraphs. One other listing has the same literal-asterisk problem.', src: [S.list, S.pc] },
+        { tag: 'Documented', text: 'The description is authored twice. For the app manifest, Microsoft’s Teams guidance says “Use Markdown to format your description.” For the Partner Center listing, it asks for “a long description of your app with HTML formatting” and warns that there is no preview, so formatting mistakes can mean another review. The two must match.', src: [S.valid, S.pcheck] },
+        { tag: 'Documented', text: 'Supported HTML tags for Marketplace descriptions: bold, italics, line breaks, paragraphs, bulleted and numbered lists, and headings h1 to h6. Links are not in that table, but validation asks for hyperlinked help and sign-up details and several live listings use link tags.', src: [S.html, S.valid] },
+        { tag: 'Observed', text: 'Ideanote’s Marketplace description contains only paragraph tags, with headings, bullets and links typed as Markdown. The listings with visible structure use HTML tags there: Sideways 6, Ideawake, IdeaScale, Miro and Polly. Brightidea, Hives and Viima use plain paragraphs. One other listing has the same literal-asterisk problem.', src: [S.list] },
+        { tag: 'Observed', text: 'Microsoft staff have confirmed that Markdown links in a manifest description render in Teams. The Teams admin center did not render them until a late-2024 update for store apps. We did not view Ideanote’s listing inside a Teams client.', src: [S.mdq] },
+        { tag: 'Documented', text: 'Microsoft sends people an email with a review link soon after they acquire an app, and advises asking for a rating inside the product once users have explored it, not too often.', src: [S.pc] },
         { tag: 'Hypothesis', text: 'Words in the name and excerpt weigh more than words in the body. The listings that lead generic queries have the query in their name or excerpt, and a listing with one rating outranks Ideanote for “idea management”. Field weights are not published, so this stays a hypothesis until a change is tested.', src: [] },
         { tag: 'Unknown', text: 'How the search box inside the Teams client ranks results for a given tenant, how many characters of an excerpt it shows, how fields are weighted, and whether a listing update itself affects ranking. We inspected the public Marketplace only.', src: [] },
       ],
