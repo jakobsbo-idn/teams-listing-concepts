@@ -197,3 +197,8 @@ dialog::backdrop{background:rgba(20,20,24,.72)}
 .wf .ckr .y{font-size:2.3cqw;line-height:1}
 .wf.m .wf-win{margin:0 2.5cqw}
 .wf .ckr{padding:.75cqw 0;grid-template-columns:1fr 5.5cqw 6.5cqw}
+.wf .ckr{grid-template-columns:8.5cqw 7cqw 1fr;column-gap:1cqw}
+.wf .ckr span:nth-child(n+2){text-align:center}
+.wf .ckr span:first-child{text-align:center;overflow:visible}
+.wf .ckr span:last-child{text-align:left;white-space:nowrap;overflow:hidden}
+.wf .ckh span{font-size:1.8cqw}
