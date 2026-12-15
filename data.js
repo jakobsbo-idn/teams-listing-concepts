@@ -219,7 +219,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
       fine: ['Supplied in both formats Microsoft asks for: Markdown for the manifest and HTML for Partner Center, using only documented tags. Both are below the preview.', 'States the account requirement, admin approval, limitations, a help link and a security link, as validation requires. First mention reads “Microsoft Teams”.', 'Five screenshots, one of them mobile, each with a caption. The first sentence and the language list satisfy the audience and language-dependency rules.'],
       long: `Ideanote gives you a complete idea management workspace right inside Microsoft Teams. Collect ideas, choose which ones to pursue and track their impact without switching apps.
 
-You can also connect a Teams channel to an idea collection. Link your Operations channel to Cost-Saving Ideas, for example, so teammates can suggest ways to cut costs right where they work.
+Looking for ways to cut costs? Connect your Cost-Saving Ideas collection to the Operations channel so your team can share suggestions right there.
 
 Used by teams at IKEA, Toyota and PwC. Enreach collected 1,500+ ideas; Usiminas identified $15 million in potential impact.
 
