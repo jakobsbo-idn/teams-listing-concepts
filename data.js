@@ -188,7 +188,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
       trade: [
         'The opening names the category, then shows how employees can follow their ideas. The second screenshot shows a reply in Teams.',
         'Existing users will see a longer name on their app. “Idea Management” is neutral enough to fit a suggestion box, a challenge or an improvement program, which matters because customers have asked for the app name to match their own program.',
-        'It is longer than Microsoft’s guidance and uses nearly the whole 4,000-character manifest allowance. The guidelines list “exceed 500 words” as a must-fix; a 547-word listing is live, and this one is about 550. If a reviewer objects, cutting the 24 language names to six brings it close to 500.',
+        'It is longer than Microsoft’s guidance and uses nearly the whole 4,000-character manifest allowance. The guidelines list “exceed 500 words” as a must-fix; a 547-word listing is live, and this one is about 550. If a reviewer objects, cutting the 22 language names to six brings it close to 500.',
         'Several sentences are written for the store’s literal search (idea hub, idea portal, idea box, employee voice, idea tracking). They read as lists. That is a deliberate trade of polish for coverage.',
         'The short description carries “idea management software”, “AI and automation”, “prioritize” and “employee ideas” in 77 characters. It no longer lists the collect, rate and track steps; those are in the body.',
         'Use cases are named in the words people search for, one mention each. That gets the listing into those result sets; it does not by itself win them.',
@@ -249,7 +249,7 @@ Reports and dashboards show progress against each goal, with insights, trends, g
 ## Enterprise, privacy and languages
 Secure and enterprise-ready: SOC 2 Type II audited and GDPR compliant, with data residency in the EU, the US, Canada, the UAE or Saudi Arabia and AI processing in the same region. Includes single sign-on (SSO), SCIM, roles and permissions, and integrations through Microsoft Power Automate and Zapier.
 
-The interface follows each person's Teams language and is available in 24 languages: Arabic (right-to-left), Chinese (Simplified and Traditional), Czech, Danish, Dutch, English, Finnish, French, French (Canada), German, Greek, Hungarian, Italian, Norwegian, Polish, Portuguese (Brazil), Slovak, Slovenian, Spanish, Swedish, Thai, Turkish and Vietnamese.
+Ideanote uses your Teams language. Supported languages include Arabic (right-to-left), Chinese, Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hungarian, Italian, Norwegian, Polish, Portuguese (Brazil), Slovak, Slovenian, Spanish, Swedish, Thai, Turkish and Vietnamese.
 ${NEED}`,
       shots: [
         { kind: 'home', h: 'Collect ideas in Microsoft Teams', brand: 'ACME Inc.',
@@ -281,7 +281,7 @@ ${NEED}`,
             'Scheduled reminders',
             'Microsoft sign-in without invitations',
             'Roles and permissions',
-            '24 languages, including right-to-left Arabic',
+            '20+ languages, including right-to-left Arabic',
             'Hosting in the EU, US, Canada, UAE and KSA',
             'AI and Copilot MCP',
           ],
@@ -291,7 +291,7 @@ ${NEED}`,
         q: 'Search: idea management', webq: 'idea management app for microsoft teams',
         webTitle: 'Ideanote - Idea Management | Microsoft Marketplace', webSnip: 'Idea management software with AI and automation to prioritize employee ideas.',
         aiq: 'Which idea management tools work inside Microsoft Teams?',
-        ai: '==Ideanote is idea management software that runs inside Microsoft Teams.== Employees submit ideas to a shared collection, colleagues discuss and rate them against criteria, and managers accept and assign them. AI scores and tags ideas, catches duplicates and shows content in each reader’s language, automations move ideas between phases, and an Impact dashboard reports ROI. Workspaces can be hosted in the EU, US, Canada, UAE or Saudi Arabia, and the interface supports 24 languages including Arabic. It requires a paid Ideanote workspace; a trial is available.',
+        ai: '==Ideanote is idea management software that runs inside Microsoft Teams.== Employees submit ideas to a shared collection, colleagues discuss and rate them against criteria, and managers accept and assign them. AI scores and tags ideas, catches duplicates and shows content in each reader’s language, automations move ideas between phases, and an Impact dashboard reports ROI. Workspaces can be hosted in the EU, US, Canada, UAE or Saudi Arabia, and the interface supports over 20 languages including Arabic. It requires a paid Ideanote workspace; a trial is available.',
         aiNote: 'Category and place are in the first sentence, and each later section states plain facts (regions, languages, requirements) that a model can quote. The same sentences should appear on ideanote.io, which assistants can fetch.',
       },
     },
