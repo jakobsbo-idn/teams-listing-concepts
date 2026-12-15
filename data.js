@@ -34,10 +34,12 @@ const S = {
 };
 
 const NEED = `
-## What you need
-- An Ideanote workspace. Free plan, then fair pricing that scales with your number of users, support included. [Get started free or book a demo](https://ideanote.io/pricing).
-- A workspace Owner connects your Microsoft 365 tenant once; your Teams admin may need to approve the app.
-- Colleagues sign in with their Microsoft work account, with no import or invitation.
+## What could your team improve this week?
+Ask in a Teams channel, then pick one idea to try together.
+
+[Request a trial workspace](https://ideanote.io/contact) or [book a demo](https://ideanote.io/demo). [Pricing](https://ideanote.io/pricing) depends on team size and includes support.
+
+**Already using Ideanote?** Your workspace owner connects Ideanote to Microsoft 365 once. Your Teams admin may need to approve the app. Then everyone can sign in with their Microsoft work account without waiting for an invite.
 
 [Setup guide](https://ideanote.io/help/integrations-microsoft-teams-overview) · [Security](https://ideanote.io/security) · [Support](https://help.ideanote.io)`;
 
@@ -47,7 +49,7 @@ const ALL_WARN = [
 ];
 const ALL_FINE = ['States the account requirement, admin approval, a limitation and a help link, as validation requires. First mention reads “Microsoft Teams”.'];
 const RATING = '3.5 out of 5 · 21 ratings';
-const foot = (cats) => [['Publisher', 'Ideanote ApS'], ['Works with', 'Microsoft Teams'], ['Categories', cats], ['Pricing', 'Free plan · scales with users']];
+const foot = (cats) => [['Publisher', 'Ideanote ApS'], ['Works with', 'Microsoft Teams'], ['Categories', cats], ['Pricing', 'Based on team size · trial available']];
 
 const collection = 'Cost-Saving Ideas';
 const idea = 'Reuse shipping boxes';
@@ -210,8 +212,6 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'Four claims rest on confirmation from the Ideanote team, not on the public pages we read: Saudi Arabia hosting, AI scoring, tagging and sentiment analysis, like-threshold automations, and automatic ROI. Make sure the security page and help docs say the same before submitting, because reviewers and buyers will check.',
         '“GDPR compliant” follows the wording on ideanote.io. The security page is more careful (“maps its privacy program to GDPR requirements”). Use the phrase your legal team accepts.',
         'The description names IKEA, Toyota and Veeam and cites two results from ideanote.io case studies: Enreach (1,500+ ideas) and Usiminas ($15 million potential impact). Confirm the figures are current and that each customer agrees to be named in a store listing.',
-        'The free plan is now advertised, as three competitors do. Make sure ideanote.io/pricing shows it, since that is where the link goes.',
-        '“Free trial” and “book a demo” are in the copy because five competitor listings use “free trial”. Confirm the trial is free of charge.',
         'There is no video yet. Microsoft recommends one, and the large listings we checked all have one.',
         'The short description opens with “Idea management”, which also appears in the name. Microsoft says a summary should not repeat the name. A reviewer could flag it; a fallback is “Collect, rate and track employee ideas with AI, automation and impact reporting.”',
         'Microsoft’s Teams guidance suggests around 1,000 characters for the long description; Partner Center says most users read 300 to 500 words. This one follows the second.',
@@ -362,7 +362,7 @@ ${NEED}`,
         { tag: 'Observed', text: '**Marketplace search is literal, not semantic.** “Staff proposals” and “suggestion scheme” return nothing, and “gather proposals from staff” returns apps with “Gather” in the name. Word forms are treated separately: “manage ideas” returns 28 apps, “managing ideas” 11 and “ideas management” 40. So a synonym only counts if the exact words are in the listing. Search inside the Teams client was not tested and may differ.', src: [] },
         { tag: 'Observed', text: '**Small result sets a single mention can enter.** Idea tracking (1 app), idea hub (1), innovation hub (1), idea box (2), idea board (2), idea portal (2), suggestion system (2), idea challenge (3), innovation challenge (3), trend management (4, none of them idea tools), hackathon (1), kaizen (2), and intrapreneurship (none). The description now contains idea hub, idea portal, idea box, idea tracking, idea challenges, trend management, intrapreneurship and employee voice.', src: [] },
         { tag: 'Observed', text: '**Words most competitor listings use that the proposal lacked:** customizable, share, efficiency, adoption, shortlist, easy, voting, reports, real-time, secure, leaderboards and enterprise. All are now in. Left out on purpose: “empower”, “culture”, “gamification” and “points”, which are either filler or describe features Ideanote does not have.', src: [] },
-        { tag: 'Observed', text: '**Line-by-line comparison with twelve direct competitors, Miro and Polly.** Ahead of every direct competitor: security and data residency (none makes these claims), a plain “What you need” section, Teams-specific mechanics, and AI that admins control. Behind, now changed: quantified customer results (two published Ideanote results added), the Teams section (moved to second place, as Miro groups by Microsoft surface), a pain-first opening (Polly’s pattern), and “onboarding and support included”. Still behind: ratings and video.', src: [] },
+        { tag: 'Observed', text: '**Line-by-line comparison with twelve direct competitors, Miro and Polly.** Ahead of every direct competitor: security and data residency (none makes these claims), clear setup instructions, Teams-specific mechanics, and AI that admins control. Behind, now changed: quantified customer results (two published Ideanote results added), the Teams section (moved to second place, as Miro groups by Microsoft surface), a pain-first opening (Polly’s pattern), and “onboarding and support included”. Still behind: ratings and video.', src: [] },
         { tag: 'Unknown', text: 'How the search box inside the Teams client ranks results for a given tenant, how many characters of an excerpt it shows, how fields are weighted, and whether a listing update itself affects ranking. We inspected the public Marketplace only.', src: [] },
       ],
     },
@@ -415,7 +415,7 @@ ${NEED}`,
         { tag: 'Observed', text: '**“Will the notification actually appear in Teams?”** Buyers ask to see it, so the second sketch calls for a personal Teams alert. The copy does not promise it replaces email: some people were surprised to get both, and some rely on email.', src: [S.review, S.notif] },
         { tag: 'Observed', text: '**One campaign or the whole platform?** Buyers ask for a tab, the sidebar, a single collection and a branded app as different things. The first screenshot shows a branded workspace in the personal app. The description also explains channel tabs.', src: [S.review, S.tab] },
         { tag: 'Observed', text: '**Customers want the app’s name to match their own program.** The cover carries the program identity while the Teams sidebar still shows Ideanote. The example makes no promise about changing the app name or icon.', src: [] },
-        { tag: 'Observed', text: '**“Does installing it sign everyone in? Can we import users? What data does it access?”** Answered in order by “What you need”: adding the app signs nobody in, an Owner connects the tenant, accounts are created at first sign-in with no import, and a security link sits beside the help link.', src: [S.review, S.help, S.sec] },
+        { tag: 'Observed', text: '**“Does installing it sign everyone in? Can we import users? What data does it access?”** The closing paragraph explains who connects the workspace and how colleagues sign in. The security link sits beside the help link.', src: [S.review, S.help, S.sec] },
         { tag: 'Observed', text: '**One person or the whole channel?** Built-in alerts are personal and follow each person’s settings, automations can alert chosen people on a new idea or a schedule, and a channel post needs Power Automate. The copy states all three.', src: [S.review, S.custom, S.pa] },
         { tag: 'Observed', text: '**The alternative is often “use what we have”,** such as a form or SharePoint. Listings may not compare offers, so the copy answers with what a form lacks: discussion, rating, a decision and a reply to the author.', src: [] },
         { tag: 'Observed', text: '**Wording avoided until verified:** “no setup”, “Teams only”, a weekly digest posted to any channel, and turning a chat message into an idea. Likely product gaps the listing does not imply: message-to-idea, voting on a card in a conversation, a meeting-stage experience and a chat bot.', src: [S.review] },
