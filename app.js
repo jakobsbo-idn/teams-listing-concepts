@@ -148,7 +148,7 @@ function render() {
   const c = C();
   $('#seg').innerHTML = D.concepts.map((k) => `<button role="tab" aria-selected="${k.id === cur}" data-c="${k.id}">${esc(k.tab)}<small>${esc(k.tabSub)}</small></button>`).join('');
   $('#store').innerHTML = `<div class="store">
-    <div class="st-head"><div class="icon">i</div><div><p class="st-name">${esc(c.name)}</p><p class="st-pub">${esc(D.publisher)}</p><p class="st-short">${esc(c.short)}</p><p class="st-meta">${esc(c.ratingLine)}</p></div><button class="add" tabindex="-1">Add</button></div>
+    <div class="st-head"><div class="icon">${MARK}</div><div><p class="st-name">${esc(c.name)}</p><p class="st-pub">${esc(D.publisher)}</p><p class="st-short">${esc(c.short)}</p><p class="st-meta">${esc(c.ratingLine)}</p></div><button class="add" tabindex="-1">Add</button></div>
     <div class="st-tabs"><span>Overview</span><span>Reviews</span><span>Permissions</span></div>
     <div class="gal">${c.shots.map((s, i) => `<button data-shot="${i}" aria-label="Enlarge screenshot ${i + 1}">${wf(s)}</button>`).join('')}</div>
     <div class="st-body"><div class="desc${open ? '' : ' clamp'}">${md(c.long, c.raw)}</div><button class="more" id="more">${open ? 'Show less' : 'Read the full description'}</button></div>
@@ -163,8 +163,8 @@ function render() {
     <div class="block"><h3>Submission check</h3><table class="counts">${counts(c)}</table><ul class="warns">${warns.length ? warns.map((w) => `<li>${inline(w)}</li>`).join('') : ''}${(c.fine || []).map((w) => `<li class="fine">${inline(w)}</li>`).join('')}</ul></div>`;
   const s = c.serp;
   $('#serp').innerHTML = `
-    <div class="surf"><p class="label">Teams Store search result <span class="ill">Illustrative</span></p><span class="q">${esc(s.q)}</span><div class="tile"><div class="icon s">i</div><div><b>${esc(c.name)}</b><small>${esc(D.publisher)}</small><p class="cl2">${esc(c.short)}</p></div></div><p class="note">Name and short description do all the work here. Screenshots are not visible yet.</p></div>
-    <div class="surf"><p class="label">Microsoft Marketplace card <span class="ill">Illustrative</span></p><span class="q">${esc(s.q)}</span><div class="tile"><div class="icon s">i</div><div><b>${esc(c.name)}</b><small>By ${esc(D.publisher)} · Teams</small><p class="cl1">${esc(c.short)}</p><small style="margin-top:6px">${esc(c.ratingLine)}</small></div></div><p class="note">${esc(D.cardNote)}</p></div>
+    <div class="surf"><p class="label">Teams Store search result <span class="ill">Illustrative</span></p><span class="q">${esc(s.q)}</span><div class="tile"><div class="icon s">${MARK}</div><div><b>${esc(c.name)}</b><small>${esc(D.publisher)}</small><p class="cl2">${esc(c.short)}</p></div></div><p class="note">Name and short description do all the work here. Screenshots are not visible yet.</p></div>
+    <div class="surf"><p class="label">Microsoft Marketplace card <span class="ill">Illustrative</span></p><span class="q">${esc(s.q)}</span><div class="tile"><div class="icon s">${MARK}</div><div><b>${esc(c.name)}</b><small>By ${esc(D.publisher)} · Teams</small><p class="cl1">${esc(c.short)}</p><small style="margin-top:6px">${esc(c.ratingLine)}</small></div></div><p class="note">${esc(D.cardNote)}</p></div>
     <div class="surf"><p class="label">Web search result <span class="ill">Illustrative</span></p><span class="q">${esc(s.webq)}</span><p class="g-url">marketplace.microsoft.com › product › WA200003876</p><p class="g-t">${esc(s.webTitle)}</p><p class="g-s">${esc(s.webSnip)}</p><p class="note">${esc(D.webNote)}</p></div>
     <div class="surf"><p class="label">AI assistant answer <span class="ill">Illustrative, not real output</span></p><span class="q">${esc(s.aiq)}</span><p class="ai">${inline(s.ai).replace(/==(.+?)==/g, '<mark>$1</mark>')}</p><p class="note">${esc(s.aiNote)}</p></div>`;
   $('#cmp').innerHTML = D.concepts.map((k) => `<article data-c="${k.id}" class="${k.id === cur ? 'on' : ''}"><span class="tag">${esc(k.tab)} · ${esc(k.tabSub)}</span><h3>${esc(k.name)}</h3><p class="sh">${esc(k.short)}</p><p class="op">${esc(opening(k))}</p>${wf(k.shots[0])}</article>`).join('');
@@ -172,7 +172,10 @@ function render() {
 
 function lightbox() {
   const c = C(), s = c.shots[shot];
+  syncView();
   $('#lbwf').innerHTML = wf(s);
+  $('#lb').append($('#views'));
+  expanded=true;
   $('#lbnote').innerHTML = `<div><b>What it should communicate</b>${esc(s.say)}</div><div><b>Notice first</b>${esc(s.see)}</div>`;
   if (s.kind === 'check') $('#lbnote').insertAdjacentHTML('beforeend',
     `<details><summary>Read the full checklist</summary><ul>${s.rows.map(t => `<li>${esc(t)}</li>`).join('')}</ul></details>`);
@@ -181,7 +184,7 @@ function lightbox() {
 
 document.addEventListener('click', (e) => {
   const pick = e.target.closest('[data-c]'), sh = e.target.closest('[data-shot]');
-  if (pick) { const jump = pick.tagName === 'ARTICLE'; cur = pick.dataset.c; open = false; history.replaceState(null, '', '#c=' + cur); render(); if (jump) $('#listing').scrollIntoView(); }
+  if (pick) { const jump = pick.tagName === 'ARTICLE'; shot = 0; cur = pick.dataset.c; open = false; syncView(); render(); if (jump) $('#listing').scrollIntoView(); }
   else if (sh) { shot = +sh.dataset.shot; lightbox(); $('#lb').showModal(); }
   else if (e.target.id === 'more') { open = !open; render(); }
   else if (e.target.dataset.copy) { navigator.clipboard.writeText($('#' + e.target.dataset.copy).textContent).then(() => { e.target.textContent = 'Copied'; }); }
@@ -199,6 +202,193 @@ $('#date').textContent = D.date;
 $('#lede').textContent = D.lede;
 $('#recbody').innerHTML = D.rec;
 $('#res').innerHTML = D.research.map((g, i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(g.title)}</summary><div>${g.html || ''}${(g.items || []).map((f) => `<div class="f"><span class="t ${f.tag}">${f.tag}</span><div>${inline(f.text)}<br>${(f.src || []).map(([t, u]) => `<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`).join('')}</div></div>`).join('')}</div></details>`).join('');
-render();
-if (H.get('shot')) { shot = Math.min(C().shots.length, +H.get('shot') || 1) - 1; lightbox(); $('#lb').showModal(); }
+// Compare the Teams desktop listing with the original review at the same slide.
+const params = new URLSearchParams(location.search);
+let inTeams = params.get('variant') !== 'review' && (params.has('variant') || !location.hash || H.has('c'));
+let tab = 'Overview', added = false, expanded = false;
+const tabs = ['Overview', 'Reviews', 'Details', 'Permissions', 'Discover more apps'];
+const glyph = name => `<svg class="ms-icon" aria-hidden="true"><use href="#ms-${name}"/></svg>`;
+const logo = MARK.replace('wf-mark', 'ms-logo');
+const apps = [
+  ['Ideanote','Collaboration'], ['Polly','Productivity'], ['Miro','Collaboration'],
+  ['Power BI','Microsoft'], ['Trello','Productivity'], ['Excel','Microsoft'],
+  ['GitHub','Productivity'], ['OneNote','Microsoft'], ['Forms','Education']
+];
+const categories = ['Featured','Popular on Teams',"Editor’s picks","What’s new",'Best selling','Microsoft','Education','Productivity','Collaboration'];
+function catalog(){
+  $('#catalog').innerHTML = `
+    <div class="ms-bar"><span class="ms-brand">T</span>
+      ${glyph('chevron_left')}${glyph('chevron_right')}
+      <label>${glyph('search')}<input placeholder="Search" aria-label="Search Teams"></label>
+      ${glyph('more_horizontal')}<span class="ms-user">JB</span>
+    </div>
+    <div class="ms-rail">${['Activity','Chat','Teams','Calendar','Calls','OneDrive','','Apps'].map((name,i)=>
+      `<button data-rail="${name || 'More apps'}" title="${name || 'More apps'}">${glyph(['alert','chat','people_team','calendar_ltr','call','cloud','more_horizontal','apps'][i])}${name}</button>`).join('')}</div>
+    <div class="ms-side"><strong>Apps</strong>
+      <label><input type="search" placeholder="Search apps and more" aria-label="Search apps and more">${glyph('search')}</label>
+      <b>${glyph('apps')} Apps</b>
+      ${categories.map((name,i)=>`${i===5?'<strong>Categories</strong>':''}<button data-cat="${i}">${name}</button>`).join('')}
+      <b>${glyph('laptop')} Devices</b><b>${glyph('puzzle_piece')} Workflows</b>
+      <button data-cat="9">${glyph('apps_list')} Manage your apps</button>
+    </div>
+    <div class="ms-results"></div>`;
+  results();
+}
+function results(query='',category=0){
+  const list = apps.filter(([name,type],i)=> (category===9 ? added && !i : category<5 || type===categories[category]) &&
+    (i ? name : C().name+' '+C().short).toLowerCase().includes(query.toLowerCase().trim()));
+  document.querySelectorAll('[data-cat]').forEach(b=>b.ariaPressed=String(+b.dataset.cat===category));
+  const card = ([name,type])=>{
+    const i=apps.findIndex(a=>a[0]===name);
+    return `<button class="ms-card" data-app="${i}">${i?`<span style="background:${['','#2464bc','#f9cc38','#e4ac12','#0875ce','#12764b','#222','#7934aa','#008474'][i]}">${name[0]}</span>`:logo}
+      <div><b>${i?name:esc(C().name)}</b><small>${i?type:esc(D.publisher)}</small></div><em>${!i&&added?'Open':'Add'}</em></button>`;
+  };
+  const home=!query && !category;
+  $('.ms-results').innerHTML = `${home?`<div class="ms-banner"><div>Add apps to increase<br>your productivity<small>Find new ways to save time and effort.</small></div>
+    <div>${[2,3,5,6].map(i=>card(apps[i])).join('')}</div></div>`:''}
+    <strong>${query?'Search results':home?'Built for your org':categories[category]||'Manage your apps'}</strong>
+    ${home?'<small>Created and approved by your organization’s technology team</small>':''}
+    <div class="ms-grid">${list.map(card).join('') || (category===9?'No apps added in this preview.':'No apps found.')}</div>
+    ${home?'<strong>Popular in your org</strong><div class="ms-grid">'+apps.slice(1,7).map(card).join('')+'</div>':''}`;
+}
+function syncView(){
+  const url = new URL(location.href);
+  url.searchParams.set('variant',inTeams?'teams':'review');
+  url.hash = 'c='+C().id+(expanded || $('#lb').open ? '&shot='+(shot+1):'');
+  history.replaceState(null,'',url);
+}
+function gallery(){
+  const slides=C().shots;
+  $('#ms-gallery').innerHTML = `<div class="ms-stage">
+    <button data-step="-1" aria-label="Previous screenshot">${glyph('chevron_left')}</button>
+    <button class="ms-slide" data-action="zoom" aria-label="${expanded?'Shrink':'Enlarge'} screenshot ${shot+1}">${wf(slides[shot])}</button>
+    <button data-step="1" aria-label="Next screenshot">${glyph('chevron_right')}</button></div>
+    <div class="ms-dots">${slides.map((s,i)=>`<button data-dot="${i}" aria-label="Screenshot ${i+1}" aria-pressed="${shot===i}"></button>`).join('')}</div>`;
+}
+function panel(){
+  const c=C();
+  const [rating, count] = c.ratingLine.split(' out of 5 · ');
+  const content = {
+    Overview:`<div id="ms-gallery"></div><div class="desc"><b>${esc(c.short)}</b>${md(c.long,c.raw)}</div>`,
+    Reviews:`<b>${esc(c.ratingLine)}</b><p>Individual reviews are unavailable in this prototype.</p>`,
+    Details:c.foot.map(([k,v])=>`<p><b>${esc(k)}</b><br>${esc(v)}</p>`).join(''),
+    Permissions:'<b>App permissions</b><p>Open the live Teams listing to review the permissions requested by Ideanote.</p>',
+    'Discover more apps':'<button class="ms-primary" data-action="close">Browse apps</button>'
+  };
+  $('#detail').innerHTML = `<button class="ms-close" data-action="close" aria-label="Close listing">${glyph('dismiss')}</button>
+    <div class="ms-head">${logo}<div><div id="app-name">${esc(c.name)}</div>
+      <div class="ms-pub">${esc(D.publisher)} <button data-tab="Reviews"><span class="ms-stars"><span>${glyph('star').repeat(5)}</span><span style="width:${Number(rating)*20}%">${glyph('star').repeat(5)}</span></span><b>${esc(rating)}</b> (${esc(count)})</button></div>
+      <div class="ms-actions"><button class="ms-primary" data-action="add">${added?'Open':'Add'}</button>
+      <button data-tab="Details">View plans</button><button aria-label="Copy preview link" data-action="share">${glyph('share')}${glyph('chevron_down')}</button></div></div></div>
+    <div class="ms-tabs">${tabs.map(t=>`<button data-tab="${t}" aria-pressed="${tab===t}">${t}</button>`).join('')}</div>
+    <div class="ms-content">${content[tab]}</div>`;
+  if(tab==='Overview') gallery();
+}
+function showView(){
+  $('#teams').hidden=!inTeams;
+  $('#review').hidden=inTeams;
+  document.querySelectorAll('[data-view]').forEach(b=>b.ariaPressed=String((b.dataset.view==='teams')===inTeams));
+  if(inTeams){
+    catalog();
+    tab='Overview';
+    $('#shade').hidden=false;
+    $('#catalog').inert=true;
+    panel();
+    $('#detail').classList.toggle('zoom',expanded);
+  } else if(expanded){
+    lightbox();
+    $('#lb').showModal();
+  }
+}
+function zoom(on){
+  expanded=on;
+  $('#detail').classList.toggle('zoom',on);
+  gallery();
+  syncView();
+}
+function move(i){
+  shot=(i+C().shots.length)%C().shots.length;
+  const active=document.activeElement;
+  gallery();
+  if(active.dataset.step) $(`[data-step="${active.dataset.step}"]`).focus({preventScroll:true});
+  if(active.dataset.dot) $(`[data-dot="${shot}"]`).focus({preventScroll:true});
+  syncView();
+}
+let timeout;
+function notice(message){
+  let el=$('#ms-notice');
+  if(!el){ el=document.createElement('div'); el.id='ms-notice'; el.role='status'; $('#teams').append(el); }
+  el.textContent=message;
+  clearTimeout(timeout);
+  timeout=setTimeout(()=>el.remove(),2600);
+}
+function closeListing(){
+  if(expanded) return zoom(false);
+  $('#shade').hidden=true;
+  $('#catalog').inert=false;
+  $('[data-app="0"]')?.focus({preventScroll:true});
+}
+$('#views').onclick=e=>{
+  if(!e.target.dataset.view) return;
+  if(e.target.ariaPressed==='true') return;
+  inTeams=e.target.dataset.view==='teams';
+  if($('#lb').open) $('#lb').close();
+  showView();
+  syncView();
+};
+$('#catalog').oninput=e=>results(e.target.value);
+$('#teams').onclick=async e=>{
+  if(e.target.id==='shade') return closeListing();
+  const b=e.target.closest('button');
+  if(!b) return;
+  const {step,dot,action,app,rail,cat,tab:next}=b.dataset;
+  if(step) move(shot+Number(step));
+  if(dot!==undefined) move(+dot);
+  if(next){tab=next; panel(); $(`.ms-tabs [data-tab="${tab}"]`).focus();}
+  if(action==='close') closeListing();
+  if(action==='zoom') zoom(!expanded);
+  if(action==='share'){
+    syncView();
+    try{await navigator.clipboard.writeText(location.href);notice('Preview link copied');}
+    catch{notice('Copy the preview link from your address bar.');}
+  }
+  if(action==='add'){
+    if(added){notice('Opening the app is unavailable in this preview.');}
+    else {added=true;b.textContent='Open';notice('Added in this preview only');results();}
+  }
+  if(app==='0'){tab='Overview';panel();$('#shade').hidden=false;$('#catalog').inert=true;$('.ms-close').focus();}
+  else if(app || (rail && rail!=='Apps')) notice('This preview covers the Ideanote listing only.');
+  if(cat!==undefined || rail==='Apps'){document.querySelectorAll('#catalog input').forEach(i=>i.value='');results('',Number(cat)||0);}
+};
+document.addEventListener('keydown',e=>{
+  if(!inTeams || $('#shade').hidden) return;
+  if(e.key==='Escape') closeListing();
+  if(tab==='Overview' && e.key.startsWith('Arrow') && ['ArrowLeft','ArrowRight'].includes(e.key)){
+    e.preventDefault();move(shot+(e.key==='ArrowRight'?1:-1));
+  }
+});
+let touch;
+$('#detail').addEventListener('touchstart',e=>{touch=e.target.closest('.ms-stage') && e.touches[0];});
+$('#detail').addEventListener('touchend',e=>{
+  if(!touch) return;
+  const dx=touch.clientX-e.changedTouches[0].clientX;
+  if(Math.abs(dx)>Math.max(45,Math.abs(touch.clientY-e.changedTouches[0].clientY))) move(shot+Math.sign(dx));
+  touch=null;
+});
+$('#lb').onclose=()=>{
+  document.body.append($('#views'));
+  if(!inTeams){expanded=false;syncView();}
+};
+function loadSelection(hash){
+  cur=hash.get('c')||D.start;
+  shot=Math.max(0,Math.min(C().shots.length,parseInt(hash.get('shot'),10)||1)-1);
+  expanded=hash.has('shot');
+  render();
+  showView();
+}
+window.addEventListener('hashchange',()=>{
+  const hash=new URLSearchParams(location.hash.slice(1));
+  if(hash.has('c')) loadSelection(hash);
+});
+loadSelection(H);
 })();
