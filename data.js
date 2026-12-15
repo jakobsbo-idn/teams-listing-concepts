@@ -186,7 +186,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
       audience: 'Innovation managers, operations leaders and team leads who have decided they need a process for employee ideas and are comparing options. Their IT admin reads the same page before approving it.',
       intent: 'Target: **first place for “idea management”**, where Ideanote is 4th of 22 today. Also “idea management software” (15th), “employee ideas” (9th) and “suggestion box” (absent), while holding “innovation challenges” (1st) and “innovation management” (3rd).',
       trade: [
-        'It leads with the category, then the pain: ideas get lost after submission. The same promise returns in the second screenshot.',
+        'The opening names the category, then shows how employees can follow their ideas. The second screenshot shows a reply in Teams.',
         'Existing users will see a longer name on their app. “Idea Management” is neutral enough to fit a suggestion box, a challenge or an improvement program, which matters because customers have asked for the app name to match their own program.',
         'It is longer than Microsoft’s guidance and uses nearly the whole 4,000-character manifest allowance. The guidelines list “exceed 500 words” as a must-fix; a 547-word listing is live, and this one is about 550. If a reviewer objects, cutting the 24 language names to six brings it close to 500.',
         'Several sentences are written for the store’s literal search (idea hub, idea portal, idea box, employee voice, idea tracking). They read as lists. That is a deliberate trade of polish for coverage.',
@@ -209,7 +209,6 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'Confirm what “AI and Copilot MCP” covers before submitting frame 5. This line is still unverified.',
         'Four claims rest on confirmation from the Ideanote team, not on the public pages we read: Saudi Arabia hosting, AI scoring, tagging and sentiment analysis, like-threshold automations, and automatic ROI. Make sure the security page and help docs say the same before submitting, because reviewers and buyers will check.',
         '“GDPR compliant” follows the wording on ideanote.io. The security page is more careful (“maps its privacy program to GDPR requirements”). Use the phrase your legal team accepts.',
-        '“Easy-to-use” is a claim a reviewer could ask to be supported. Competitors use it freely.',
         'The description names IKEA, Toyota and Veeam and cites two results from ideanote.io case studies: Enreach (1,500+ ideas) and Usiminas ($15 million potential impact). Confirm the figures are current and that each customer agrees to be named in a store listing.',
         'The free plan is now advertised, as three competitors do. Make sure ideanote.io/pricing shows it, since that is where the link goes.',
         '“Free trial” and “book a demo” are in the copy because five competitor listings use “free trial”. Confirm the trial is free of charge.',
@@ -218,7 +217,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'Microsoft’s Teams guidance suggests around 1,000 characters for the long description; Partner Center says most users read 300 to 500 words. This one follows the second.',
       ],
       fine: ['Supplied in both formats Microsoft asks for: Markdown for the manifest and HTML for Partner Center, using only documented tags. Both are below the preview.', 'States the account requirement, admin approval, limitations, a help link and a security link, as validation requires. First mention reads “Microsoft Teams”.', 'Five screenshots, one of them mobile, each with a caption. The first sentence and the language list satisfy the audience and language-dependency rules.'],
-      long: `Ideanote is easy-to-use idea management software that runs natively inside Microsoft Teams. Too often, employee ideas get lost after they are submitted. With Ideanote, people share ideas in channels they already use, reviewers evaluate and prioritize ideas, and authors can get updates in Teams.
+      long: `Ideanote is idea management software built for Microsoft Teams. Share an idea in your team’s channel and see what happens next. You’ll get a notification in Teams when someone comments on your idea or changes its status.
 
 Used by teams at IKEA, Toyota and Veeam. Enreach collected 1,500+ ideas; Usiminas identified $15 million in potential impact.
 
