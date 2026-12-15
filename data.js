@@ -211,7 +211,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'Confirm what “AI and Copilot MCP” covers before submitting frame 5. This line is still unverified.',
         'Four claims rest on confirmation from the Ideanote team, not on the public pages we read: Saudi Arabia hosting, AI scoring, tagging and sentiment analysis, like-threshold automations, and automatic ROI. Make sure the security page and help docs say the same before submitting, because reviewers and buyers will check.',
         '“GDPR compliant” follows the wording on ideanote.io. The security page is more careful (“maps its privacy program to GDPR requirements”). Use the phrase your legal team accepts.',
-        'The description names IKEA, Toyota and Veeam and cites two results from ideanote.io case studies: Enreach (1,500+ ideas) and Usiminas ($15 million potential impact). Confirm the figures are current and that each customer agrees to be named in a store listing.',
+        'The description names IKEA, Toyota and PwC and cites two results from ideanote.io case studies: Enreach (1,500+ ideas) and Usiminas ($15 million potential impact). Confirm the figures are current and that each customer agrees to be named in a store listing.',
         'There is no video yet. Microsoft recommends one, and the large listings we checked all have one.',
         'The short description opens with “Idea management”, which also appears in the name. Microsoft says a summary should not repeat the name. A reviewer could flag it; a fallback is “Collect, rate and track employee ideas with AI, automation and impact reporting.”',
         'Microsoft’s Teams guidance suggests around 1,000 characters for the long description; Partner Center says most users read 300 to 500 words. This one follows the second.',
@@ -221,7 +221,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
 
 You can also connect a Teams channel to an idea collection. Link your Operations channel to Cost-Saving Ideas, for example, so teammates can suggest ways to cut costs right where they work.
 
-Used by teams at IKEA, Toyota and Veeam. Enreach collected 1,500+ ideas; Usiminas identified $15 million in potential impact.
+Used by teams at IKEA, Toyota and PwC. Enreach collected 1,500+ ideas; Usiminas identified $15 million in potential impact.
 
 ## In Microsoft Teams
 - **Workspace.** Open your branded workspace on desktop or mobile.
