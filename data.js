@@ -35,13 +35,11 @@ const S = {
 
 const NEED = `
 ## What could your team improve this week?
-Ask in a Teams channel, then pick one idea to try together.
+Click **Add** to bring Ideanote into Microsoft Teams. Ask your team for ideas and pick one to try together.
 
-[Request a trial workspace](https://ideanote.io/contact) or [book a demo](https://ideanote.io/demo). [Pricing](https://ideanote.io/pricing) depends on team size and includes support.
+**Workspace setup.** Your workspace owner connects Ideanote to Microsoft 365 once. Your Teams admin may need to approve the app. Everyone can then sign in with their Microsoft work account.
 
-**Already using Ideanote?** Your workspace owner connects Ideanote to Microsoft 365 once. Your Teams admin may need to approve the app. Then everyone can sign in with their Microsoft work account without waiting for an invite.
-
-[Setup guide](https://ideanote.io/help/integrations-microsoft-teams-overview) · [Security](https://ideanote.io/security) · [Support](https://help.ideanote.io)`;
+[Pricing](https://ideanote.io/pricing) · [Book a demo](https://ideanote.io/demo) · [Setup guide](https://ideanote.io/help/integrations-microsoft-teams-overview) · [Security](https://ideanote.io/security) · [Support](https://help.ideanote.io)`;
 
 const ALL_WARN = [
   'The app name is also what existing users see in their Teams app bar. Check how a longer name truncates before changing it.',
