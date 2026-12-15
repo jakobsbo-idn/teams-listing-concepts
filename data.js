@@ -228,15 +228,7 @@ Used by teams at IKEA, Toyota and PwC. Enreach collected 1,500+ ideas; Usiminas 
 - **Channel tabs.** Show the full collection or just the submission form.
 - **Notifications.** Get personal alerts for comments, likes and status changes. Posting updates to a channel requires Power Automate.
 
-## Use cases
-Innovation managers, operations leaders and team leads manage ideas with Ideanote:
-- **Idea management.** One idea management platform, idea hub and idea portal to collect, develop, shortlist and track employee ideas.
-- **Employee suggestion box.** A digital suggestion box or idea box for employee ideas, employee feedback and employee engagement. Collections can accept anonymous ideas, so people feel heard.
-- **Innovation challenges.** Idea challenges, idea campaigns and hackathons for brainstorming, ideation and crowdsourcing around one question.
-- **Continuous improvement.** Lean and kaizen programs that collect cost-saving ideas from frontline teams.
-- **Innovation management.** Innovation management software with an idea pipeline, stage gates, a portfolio and trend management, plus open innovation with customers and partners.
-
-## Managing ideas your way, start to finish
+## Decide which ideas to act on
 - **Collect.** Ask a question such as "How can we cut waste and costs?" in a customizable form. Colleagues submit and share ideas, comment and vote with likes.
 - **Rate.** Reviewers score and rank ideas against your criteria, so the best rise.
 - **Decide.** Move ideas through your own phases on a kanban board, transparent, with idea tracking and a named owner.
@@ -247,6 +239,14 @@ Innovation managers, operations leaders and team leads manage ideas with Ideanot
 
 ## Measure impact
 Reports and dashboards show progress against each goal, with insights, trends, gamification and leaderboards on engagement. Set up expected and realized value once, and ROI is tracked automatically.
+
+## Use cases
+Innovation managers, operations leaders and team leads manage ideas with Ideanote:
+- **Idea management.** One idea management platform, idea hub and idea portal to collect, develop, shortlist and track employee ideas.
+- **Employee suggestion box.** A digital suggestion box or idea box for employee ideas, employee feedback and employee engagement. Collections can accept anonymous ideas, so people feel heard.
+- **Innovation challenges.** Idea challenges, idea campaigns and hackathons for brainstorming, ideation and crowdsourcing around one question.
+- **Continuous improvement.** Lean and kaizen programs that collect cost-saving ideas from frontline teams.
+- **Innovation management.** Innovation management software with an idea pipeline, stage gates, a portfolio and trend management, plus open innovation with customers and partners.
 
 ## Enterprise, privacy and languages
 Secure and enterprise-ready: SOC 2 Type II audited and GDPR compliant, with data residency in the EU, the US, Canada, the UAE or Saudi Arabia and AI processing in the same region. Includes single sign-on (SSO), SCIM, roles and permissions, and integrations through Microsoft Power Automate and Zapier.
