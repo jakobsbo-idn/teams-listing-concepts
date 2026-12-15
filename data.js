@@ -37,9 +37,9 @@ const NEED = `
 ## What could your team improve this week?
 Click **Add** to bring Ideanote into Microsoft Teams. Ask your team for ideas and pick one to try together.
 
-**Workspace setup.** Your workspace owner connects Ideanote to Microsoft 365 once. Your Teams admin may need to approve the app. Everyone can then sign in with their Microsoft work account.
+Your Teams admin [may need to approve the app](https://ideanote.io/help/install-microsoft-teams-app#does-it-need-to-approve-ideanote-before-i-can-add-it-in-microsoft-teams). Once your workspace owner connects Ideanote to Microsoft 365, sign in with your work account.
 
-[Pricing](https://ideanote.io/pricing) · [Book a demo](https://ideanote.io/demo) · [Setup guide](https://ideanote.io/help/integrations-microsoft-teams-overview) · [Security](https://ideanote.io/security) · [Support](https://help.ideanote.io)`;
+[Pricing](https://ideanote.io/pricing) · [Book a demo](https://ideanote.io/demo) · [Setup guide](https://ideanote.io/help/install-microsoft-teams-app) · [Security](https://ideanote.io/security) · [Support](https://help.ideanote.io)`;
 
 const ALL_WARN = [
   'The app name is also what existing users see in their Teams app bar. Check how a longer name truncates before changing it.',
