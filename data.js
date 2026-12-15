@@ -226,7 +226,7 @@ Used by teams at IKEA, Toyota and PwC. Enreach collected 1,500+ ideas; Usiminas 
 ## In Microsoft Teams
 - **Workspace.** Open your branded workspace on desktop or mobile.
 - **Channel tabs.** Show the full collection or just the submission form.
-- **Notifications.** Get personal alerts for comments, likes and status changes. Posting updates to a channel requires Power Automate.
+- **Notifications.** Choose who gets notified and when. Set up custom workflows to alert reviewers when new ideas arrive or send weekly reminders.
 
 ## Decide which ideas to act on
 - **Collect.** Ask a question such as "How can we cut waste and costs?" in a customizable form. Colleagues submit and share ideas, comment and vote with likes.
@@ -418,7 +418,7 @@ ${NEED}`,
         { tag: 'Observed', text: '**One campaign or the whole platform?** Buyers ask for a tab, the sidebar, a single collection and a branded app as different things. The first screenshot shows a branded workspace in the personal app. The description also explains channel tabs.', src: [S.review, S.tab] },
         { tag: 'Observed', text: '**Customers want the app’s name to match their own program.** The cover carries the program identity while the Teams sidebar still shows Ideanote. The example makes no promise about changing the app name or icon.', src: [] },
         { tag: 'Observed', text: '**“Does installing it sign everyone in? Can we import users? What data does it access?”** The closing paragraph explains who connects the workspace and how colleagues sign in. The security link sits beside the help link.', src: [S.review, S.help, S.sec] },
-        { tag: 'Observed', text: '**One person or the whole channel?** Built-in alerts are personal and follow each person’s settings, automations can alert chosen people on a new idea or a schedule, and a channel post needs Power Automate. The copy states all three.', src: [S.review, S.custom, S.pa] },
+        { tag: 'Observed', text: '**Who gets notified and when?** Ideanote workflows can notify selected people when an idea arrives or send reminders on a schedule.', src: [S.review, S.custom] },
         { tag: 'Observed', text: '**The alternative is often “use what we have”,** such as a form or SharePoint. Listings may not compare offers, so the copy answers with what a form lacks: discussion, rating, a decision and a reply to the author.', src: [] },
         { tag: 'Observed', text: '**Wording avoided until verified:** “no setup”, “Teams only”, a weekly digest posted to any channel, and turning a chat message into an idea. Likely product gaps the listing does not imply: message-to-idea, voting on a card in a conversation, a meeting-stage experience and a chat bot.', src: [S.review] },
         { tag: 'Hypothesis', text: 'Naming limitations plainly should reduce mismatched installs and the poor ratings that follow, at some cost in conversion.', src: [] },
@@ -460,7 +460,7 @@ ${NEED}`,
       title: 'Product facts the copy relies on',
       items: [
         { tag: 'Documented', text: 'Inside Teams: a personal app with the workspace; channel tabs for a specific idea collection, all collections, all ideas, idea creation, analytics or the feed; sign-in with a Microsoft work account without an invitation once the tenant is connected; desktop and mobile.', src: [S.help, S.tab] },
-        { tag: 'Documented', text: 'Built-in Teams notifications are personal activity alerts for comments, replies, likes, status changes and phase changes, delivered according to each person’s settings. Automations can send a notification to chosen people on a new idea, on a schedule or on demand. Posting to a channel goes through Power Automate.', src: [S.notif, S.custom, S.pa] },
+        { tag: 'Documented', text: 'Built-in Teams notifications are personal activity alerts for comments, replies, likes, status changes and phase changes, delivered according to each person’s settings. Automations can send a notification to chosen people on a new idea, on a schedule or on demand.', src: [S.notif, S.custom] },
         { tag: 'Documented', text: 'Setup needs an existing Ideanote workspace, connected by an Owner, once per Microsoft tenant. Pricing is one plan priced by number of users, with a trial workspace on request.', src: [S.help, S.price] },
         { tag: 'Documented', text: 'In the product: collections around a question, custom forms, optional or full anonymity per collection, comments and likes, rating against weighted criteria, review with accept or reject, assignment, analytics for engagement and impact, Excel export, Similar Idea Detection.', src: [S.help] },
         { tag: 'Documented', text: '**AI.** Similar Idea Detection while someone fills in the form; idea suggestions and draft autofill; translation of ideas and comments; AI steps inside automations; building an automation or a chart from a written request. Admins switch AI features on or off, and on a regional deployment AI processing stays in the region.', src: [S.sec] },
