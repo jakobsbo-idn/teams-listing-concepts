@@ -188,7 +188,7 @@ This app may contain AI-generated content. If you have any objections or feedbac
       audience: 'Innovation managers, operations leaders and team leads who have decided they need a process for employee ideas and are comparing options. Their IT admin reads the same page before approving it.',
       intent: 'Target: **first place for “idea management”**, where Ideanote is 4th of 22 today. Also “idea management software” (15th), “employee ideas” (9th) and “suggestion box” (absent), while holding “innovation challenges” (1st) and “innovation management” (3rd).',
       trade: [
-        'The opening names the category, then shows how employees can follow their ideas. The second screenshot shows a reply in Teams.',
+        'The opening leads with the full workspace in Teams. The channel example uses the Cost-Saving Ideas collection from the first screenshot.',
         'Existing users will see a longer name on their app. “Idea Management” is neutral enough to fit a suggestion box, a challenge or an improvement program, which matters because customers have asked for the app name to match their own program.',
         'It is longer than Microsoft’s guidance and uses nearly the whole 4,000-character manifest allowance. The guidelines list “exceed 500 words” as a must-fix; a 547-word listing is live, and this one is about 550. If a reviewer objects, cutting the 22 language names to six brings it close to 500.',
         'Several sentences are written for the store’s literal search (idea hub, idea portal, idea box, employee voice, idea tracking). They read as lists. That is a deliberate trade of polish for coverage.',
@@ -217,14 +217,16 @@ This app may contain AI-generated content. If you have any objections or feedbac
         'Microsoft’s Teams guidance suggests around 1,000 characters for the long description; Partner Center says most users read 300 to 500 words. This one follows the second.',
       ],
       fine: ['Supplied in both formats Microsoft asks for: Markdown for the manifest and HTML for Partner Center, using only documented tags. Both are below the preview.', 'States the account requirement, admin approval, limitations, a help link and a security link, as validation requires. First mention reads “Microsoft Teams”.', 'Five screenshots, one of them mobile, each with a caption. The first sentence and the language list satisfy the audience and language-dependency rules.'],
-      long: `Ideanote is idea management software built for Microsoft Teams. Share an idea in your team’s channel and see what happens next. You’ll get a notification in Teams when someone comments on your idea or changes its status.
+      long: `Ideanote gives you a complete idea management workspace right inside Microsoft Teams. Collect ideas, choose which ones to pursue and track their impact without switching apps.
+
+You can also connect a Teams channel to an idea collection. Link your Operations channel to Cost-Saving Ideas, for example, so teammates can suggest ways to cut costs right where they work.
 
 Used by teams at IKEA, Toyota and Veeam. Enreach collected 1,500+ ideas; Usiminas identified $15 million in potential impact.
 
 ## In Microsoft Teams
-- **Channel tab.** Add one idea collection, or only its submission form, to a channel.
-- **Personal app.** Open your branded idea collections, ideas and analytics in Teams on desktop or mobile.
-- **Notifications.** Real-time Teams notifications for comments, likes and status changes, plus custom notifications from automations. Notifications are personal; posting to a channel requires Power Automate.
+- **Workspace.** Open your branded workspace on desktop or mobile.
+- **Channel tabs.** Show the full collection or just the submission form.
+- **Notifications.** Get personal alerts for comments, likes and status changes. Posting updates to a channel requires Power Automate.
 
 ## Use cases
 Innovation managers, operations leaders and team leads manage ideas with Ideanote:
@@ -291,7 +293,7 @@ ${NEED}`,
         q: 'Search: idea management', webq: 'idea management app for microsoft teams',
         webTitle: 'Ideanote - Idea Management | Microsoft Marketplace', webSnip: 'Idea management software with AI and automation to prioritize employee ideas.',
         aiq: 'Which idea management tools work inside Microsoft Teams?',
-        ai: '==Ideanote is idea management software that runs inside Microsoft Teams.== Employees submit ideas to a shared collection, colleagues discuss and rate them against criteria, and managers accept and assign them. AI scores and tags ideas, catches duplicates and shows content in each reader’s language, automations move ideas between phases, and an Impact dashboard reports ROI. Workspaces can be hosted in the EU, US, Canada, UAE or Saudi Arabia, and the interface supports over 20 languages including Arabic. It requires a paid Ideanote workspace; a trial is available.',
+        ai: '==Ideanote gives you a complete idea management workspace right inside Microsoft Teams.== Employees submit ideas to a shared collection, colleagues discuss and rate them against criteria, and managers accept and assign them. AI scores and tags ideas, catches duplicates and shows content in each reader’s language, automations move ideas between phases, and an Impact dashboard reports ROI. Workspaces can be hosted in the EU, US, Canada, UAE or Saudi Arabia, and the interface supports over 20 languages including Arabic. It requires a paid Ideanote workspace; a trial is available.',
         aiNote: 'Category and place are in the first sentence, and each later section states plain facts (regions, languages, requirements) that a model can quote. The same sentences should appear on ideanote.io, which assistants can fetch.',
       },
     },
@@ -439,7 +441,7 @@ ${NEED}`,
       html: `<p class="sub" style="margin-bottom:10px">Terms come from competitor listings, Microsoft community threads and customer conversations. We have no trustworthy search volumes and have not estimated any.</p>
 <table class="q"><tr><th>Term</th><th>Today</th><th>Where it appears in the proposal</th></tr>
 <tr><td>idea management</td><td>4th</td><td>Name, short description, keyword, three times in the body</td></tr>
-<tr><td>idea management software</td><td>15th</td><td>First sentence, suggested full name</td></tr>
+<tr><td>idea management software</td><td>15th</td><td>Short description</td></tr>
 <tr><td>employee ideas</td><td>9th</td><td>Short description, keyword, first screenshot, three times in the body</td></tr>
 <tr><td>suggestion box, employee suggestion box</td><td>Absent</td><td>Keyword, first use case</td></tr>
 <tr><td>innovation management</td><td>3rd</td><td>Use case heading</td></tr>
